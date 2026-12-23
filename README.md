@@ -1,6 +1,6 @@
 # Rising now
 
-US Google searches that are going up, refreshed hourly and published on GitHub Pages.
+Google searches that are going up in India, refreshed hourly and published on GitHub Pages.
 
 ## Publish
 

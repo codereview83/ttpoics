@@ -2,7 +2,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { parseFeed, findRising, WINDOW_HOURS } from './trends.mjs';
 
-const GEO = 'US';
+const GEO = 'IN';
 const FEED = `https://trends.google.com/trending/rss?geo=${GEO}`;
 const data = new URL('../data/', import.meta.url);
 
@@ -22,7 +22,8 @@ async function download(tries = 3) {
 
 async function readHistory() {
   try {
-    return JSON.parse(await readFile(new URL('history.json', data), 'utf8'));
+    const saved = JSON.parse(await readFile(new URL('history.json', data), 'utf8'));
+    return saved.geo === GEO ? saved.topics : {}; // never compare against another country
   } catch (err) {
     if (err.code === 'ENOENT') return {}; // first run
     throw err;
@@ -36,7 +37,7 @@ if (!feed.length) throw new Error('The feed had no topics; its format may have c
 const now = Date.now();
 const { rising, history } = findRising(feed, await readHistory(), now);
 await mkdir(data, { recursive: true });
-await writeFile(new URL('history.json', data), JSON.stringify(history, null, 1) + '\n');
+await writeFile(new URL('history.json', data), JSON.stringify({ geo: GEO, topics: history }, null, 1) + '\n');
 await writeFile(new URL('trends.json', data), JSON.stringify(
   { updatedAt: now, geo: GEO, windowHours: WINDOW_HOURS, checked: feed.length, topics: rising }, null, 1) + '\n');
 console.log(`Checked ${feed.length} topics, kept ${rising.length} rising.`);
