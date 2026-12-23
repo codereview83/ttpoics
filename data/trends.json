@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798050942115,
+ "updatedAt": 1798051206664,
  "geo": "US",
  "windowHours": 3,
  "checked": 10,
@@ -28,7 +28,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 18264
+   "perHour": 17116
   },
   {
    "title": "lebron james defends cooper flagg",
@@ -54,7 +54,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 10772
+   "perHour": 9982
   },
   {
    "title": "louisiana vs jax state",
@@ -73,14 +73,14 @@
      "source": "CBS Sports"
     },
     {
-     "title": "Louisiana Ragin' Cajuns vs Jacksonville State Gamecocks Prediction, 12/23/2026 College Football Picks, Best Bets & Odds",
-     "url": "https://www.docsports.com/free-picks/football/2026/louisiana-ragin-cajuns-vs-jacksonville-state-gamecocks-prediction-12-23-2026-college-football-picks-best-bets-odds.html",
-     "source": "Doc's Sports"
+     "title": "Louisiana seeks tenth win in New Orleans Bowl rematch vs Jacksonville State",
+     "url": "https://www.klfy.com/sports/cajun-nation/louisiana-ragin-cajuns-new-orleans-bowl/",
+     "source": "KLFY.com"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 10000
+   "perHour": 9963
   },
   {
    "title": "uconn vs villanova",
@@ -106,7 +106,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 1681
+   "perHour": 1496
   },
   {
    "title": "prince harry",
@@ -132,7 +132,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 1681
+   "perHour": 1496
   },
   {
    "title": "wagner basketball",
@@ -158,7 +158,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 1313
+   "perHour": 1197
   },
   {
    "title": "olympiacos fc",
@@ -184,7 +184,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 840
+   "perHour": 748
   },
   {
    "title": "heated rivalry season 2",
@@ -210,7 +210,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 457
+   "perHour": 428
   },
   {
    "title": "heston kjerstad",
@@ -236,7 +236,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 336
+   "perHour": 299
   },
   {
    "title": "spacex stock for kids",
@@ -262,7 +262,7 @@
    ],
    "status": "new",
    "from": null,
-   "perHour": 263
+   "perHour": 239
   }
  ]
 }
