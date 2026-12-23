@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6f5; --ink: #17211d; --soft: #56635d; --line: #d3dad6; --up: #b93810; --bar: #f0c9b8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #131a17; --ink: #e9efec; --soft: #9daba4; --line: #2d3833; --up: #ff9069; --bar: #6b3421; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 860px; padding: 48px 20px 32px;
+  background: var(--bg); color: var(--ink);
+  font: 16px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+h1 { margin: 0; font-size: clamp(2.4rem, 8vw, 4rem); line-height: 1; letter-spacing: -.035em; font-weight: 800; }
+header p { margin: 10px 0 0; font-size: 1.1rem; }
+#status { font-size: .92rem; color: var(--soft); }
+#status.stale { color: var(--up); font-weight: 600; }
+#topics { list-style: none; margin: 36px 0 0; padding: 0; }
+#topics > li {
+  display: grid; grid-template-columns: 1fr 76px; gap: 4px 20px;
+  padding: 22px 0; border-top: 1px solid var(--line);
+}
+h2 { margin: 0; font-size: 1.4rem; line-height: 1.25; letter-spacing: -.01em; overflow-wrap: anywhere; }
+h2::first-letter { text-transform: uppercase; }
+.thumb { grid-column: 2; grid-row: 1 / span 3; width: 76px; height: 76px; object-fit: cover; border-radius: 6px; }
+.facts { margin: 0; color: var(--soft); font-size: .95rem; font-variant-numeric: tabular-nums; }
+.facts strong { color: var(--up); }
+.bar { height: 6px; margin: 6px 0; border-radius: 3px; background: linear-gradient(90deg, var(--bar), var(--up)); min-width: 6px; }
+.news { grid-column: 1 / -1; list-style: none; margin: 6px 0 0; padding: 0; font-size: .95rem; }
+.news li { margin-top: 6px; }
+.news span { color: var(--soft); }
+a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--soft); }
+a:hover { color: var(--up); }
+a:focus-visible { outline: 2px solid var(--up); outline-offset: 3px; }
+#message { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--line); }
+footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="US search topics that are rising right now, checked every hour.">
+  <title>Rising now: US search trends</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 25 13 15l6 5L28 7' fill='none' stroke='%23d6451b' stroke-width='5'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rising now</h1>
+    <p>US Google searches that are climbing, fastest first.</p>
+    <p id="status" role="status">Loading…</p>
+  </header>
+  <main>
+    <ol id="topics"></ol>
+    <p id="message" hidden></p>
+  </main>
+  <footer>
+    <p>Source: Google Trends. Search counts are Google's rounded minimums, and speed is that count divided by hours since the topic took off.</p>
+  </footer>
+  <noscript>This page needs JavaScript to show the topics.</noscript>
+  <script src="app.js"></script>
+</body>
+</html>
