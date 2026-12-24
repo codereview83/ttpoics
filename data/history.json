@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "dada movie review": {
-   "traffic": 100,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798050000000,
-   "status": "new",
-   "from": null
-  },
-  "ബെന് സ്റ്റോക്സ്": {
-   "traffic": 100,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798050000000,
-   "status": "new",
-   "from": null
-  },
-  "simon cowell": {
-   "traffic": 100,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798049400000,
-   "status": "new",
-   "from": null
-  },
-  "olympiacos vs aek": {
-   "traffic": 200,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798048800000,
-   "status": "new",
-   "from": null
-  },
-  "ahaan panday": {
-   "traffic": 200,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798048800000,
-   "status": "new",
-   "from": null
-  },
-  "emily in paris": {
-   "traffic": 200,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798047600000,
-   "status": "new",
-   "from": null
-  },
-  "koffee with karan": {
-   "traffic": 2000,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798047000000,
-   "status": "new",
-   "from": null
-  },
-  "tamanna bhatia": {
-   "traffic": 200,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798047000000,
-   "status": "new",
-   "from": null
-  },
-  "sebi recruitment": {
-   "traffic": 10000,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798046400000,
-   "status": "new",
-   "from": null
-  },
-  "galatasaray vs muş 1984 muşspor": {
-   "traffic": 1000,
-   "lastSeen": 1798051357476,
-   "grewAt": 1798046400000,
-   "status": "new",
-   "from": null
-  },
   "sydney sweeney": {
    "traffic": 100,
    "lastSeen": 1798069463918,
@@ -278,6 +208,76 @@
    "traffic": 500,
    "lastSeen": 1798120639318,
    "grewAt": 1798119000000,
+   "status": "new",
+   "from": null
+  },
+  "gavaskar": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798141200000,
+   "status": "new",
+   "from": null
+  },
+  "bank of india": {
+   "traffic": 500,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140600000,
+   "status": "new",
+   "from": null
+  },
+  "karan johar": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140600000,
+   "status": "new",
+   "from": null
+  },
+  "christmas carols": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140600000,
+   "status": "new",
+   "from": null
+  },
+  "sec": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140600000,
+   "status": "new",
+   "from": null
+  },
+  "merry christmas wishes 2026": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140600000,
+   "status": "new",
+   "from": null
+  },
+  "shimla weather": {
+   "traffic": 500,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798140000000,
+   "status": "new",
+   "from": null
+  },
+  "ক্রিসমাস": {
+   "traffic": 200,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798139400000,
+   "status": "new",
+   "from": null
+  },
+  "instagram video": {
+   "traffic": 200,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798139400000,
+   "status": "new",
+   "from": null
+  },
+  "vrushakarma ott release": {
+   "traffic": 100,
+   "lastSeen": 1798142388091,
+   "grewAt": 1798139400000,
    "status": "new",
    "from": null
   }

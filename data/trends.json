@@ -1,107 +1,29 @@
 {
- "updatedAt": 1798120639318,
+ "updatedAt": 1798142388091,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "भारत बनाम श्रीलंका",
-   "traffic": 20000,
-   "startedAt": 1798119000000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjoQxZJ59-pm0ciUgtafqK9HBEC9zyauZ29TsRDgOVi-cNSHV5dlPYIidpPew",
-   "news": [
-    {
-     "title": "भारत के लिए ऐतिहासिक होगा आज का मुकाबला, इंग्लैंड और ऑस्ट्रेलिया के बाद ऐसा करने वाली तीसरी टीम बनेगी",
-     "url": "https://www.indiatv.in/sports/cricket/today-historic-match-for-india-become-third-team-after-england-australia-to-play-2000-intl-match-2026-12-24-1261294",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "IND vs SL 2nd T20I Playing 11: प्र‍िंस यादव OUT, स‍िराज IN... कटक टी20 में टीम इंड‍िया की प्लेइंग 11 में बदलाव की जरूरत",
-     "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-2nd-t20i-playing-11-cuttack-siraj-prince-team-theekshana-tspok-dskc-2729014-2026-12-24",
-     "source": "AajTak"
-    },
-    {
-     "title": "किन 5 क्रिकेटरों ने भारत के पहले 2,000 मैचों में 25% से अधिक में लिया है हिस्सा? | भारत-श्रीलंका मैच शाम 7 बजे शुरू होगा | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%95-%E0%A4%A8-5-%E0%A4%95-%E0%A4%B0-%E0%A4%95-%E0%A4%9F%E0%A4%B0---%E0%A4%A8--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%AA%E0%A4%B9%E0%A4%B2--2-000-%E0%A4%AE-%E0%A4%9A---%E0%A4%AE---25--%E0%A4%B8--%E0%A4%85%E0%A4%A7-%E0%A4%95-%E0%A4%AE---%E0%A4%B2-%E0%A4%AF--%E0%A4%B9--%E0%A4%B9-%E0%A4%B8-%E0%A4%B8----1798109532280",
-     "source": "Inshorts"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 40000
-  },
-  {
-   "title": "hotstar",
-   "traffic": 20000,
-   "startedAt": 1798119000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOU9xTNhqJ3EJLIGVZHZUu0c5heaYH_EUmqdb1ihWpoVAwtiO2oONmb2x8VU4",
-   "news": [
-    {
-     "title": "Sudigali Sudheer’s G.O.A.T starts streaming on OTT",
-     "url": "https://hyderabadmail.com/sudigali-sudheer-goat-movie-ott-release-amazon-prime-video/",
-     "source": "Hyderabad Mail"
-    },
-    {
-     "title": "Sudheer's 'G.O.A.T.' now streams on Jio Hotstar in multiple languages",
-     "url": "https://www.newsbytesapp.com/news/entertainment/sudheers-goat-now-streams-on-jio-hotstar-in-multiple-languages/tldr",
-     "source": "NewsBytes"
-    },
-    {
-     "title": "Sudigali Sudheer's G.O.A.T: Current Status Of OTT Release Plans",
-     "url": "https://www.zoomtventertainment.com/south/sudigali-sudheer-goat-ott-release-date-update-article-156716185",
-     "source": "Zoom TV"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 40000
-  },
-  {
-   "title": "india national cricket team",
-   "traffic": 5000,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jMsHSnHlMAQIasvBr1JkVDxGDD2kFoaDy8WeRT3yd5NgMVNiLbljv8K-8DQ",
-   "news": [
-    {
-     "title": "India completes 2000 matches in international cricket",
-     "url": "https://sportstar.thehindu.com/cricket/india-completes-2000-matches-in-international-cricket-ind-vs-sl-2nd-t20i/article71853011.ece",
-     "source": "Sportstar"
-    },
-    {
-     "title": "‘No moral right to watch match when fans are deprived’: Cuttack mayor refuses pass",
-     "url": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/24/no-moral-right-to-watch-match-when-fans-are-deprived-cuttack-mayor-refuses-pass",
-     "source": "The New Indian Express"
-    },
-    {
-     "title": "'Devine blessings before big clash': Netizens react to Cuttack pitch puja ahead of IND-SL T20I",
-     "url": "https://www.ap7am.com/en/142134/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i",
-     "source": "AP7AM"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 10000
-  },
-  {
-   "title": "vaibhav suryavanshi",
+   "title": "bank of india",
    "traffic": 500,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxUoZz12emcu7zKXWl9998E7u2EA6bKfkkaIJunfctdtsTRUr37_B4UR2BJgQ",
+   "startedAt": 1798140600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLKCaNP4KRztDNEXgPp7uKrCquaJKjgbsFCOgl4J-m3p6BzFzpevyueDKpAiE",
    "news": [
     {
-     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
-     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/54836/bowling",
-     "source": "Cricbuzz"
+     "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+     "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999",
+     "source": "Telegraph India"
     },
     {
-     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
-     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/8117/bowling",
-     "source": "Cricbuzz"
+     "title": "Bank of India suspends fund transfers after cyber incident; SBI Life flags security event",
+     "url": "https://www.cnbctv18.com/technology/bank-of-india-suspends-fund-transfers-beneficiary-additions-after-cyber-security-incident-20060548.htm",
+     "source": "CNBC TV18"
     },
     {
-     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
-     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/11839/batting",
-     "source": "Cricbuzz"
+     "title": "Bank of India suspends digital banking services amid cyberattack attempts",
+     "url": "https://psuwatch.com/newsupdates/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts",
+     "source": "PSU Watch"
     }
    ],
    "status": "new",
@@ -109,160 +31,238 @@
    "perHour": 1000
   },
   {
-   "title": "काजी तौकीर",
+   "title": "shimla weather",
    "traffic": 500,
-   "startedAt": 1798119000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQMm9DhR_n4tl2TIHA2QpyetCrOnkXgrBjve0dbfKjuM-KBZlKnyho6Zw9noU",
+   "startedAt": 1798140000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyi-QsWR_fXh3EUgksc8IMH3t6IumNWPtIcgTkmymbbuTXzOnOxWITgDIEZO0",
    "news": [
     {
-     "title": "बिग बॉस में क़ाज़ी तौक़ीर के विनर नहीं बनने से जम्मू-कश्मीर में उनके फैंस हुए मायूस",
-     "url": "https://www.bbc.com/hindi/watch/cwjddk4xrn9ro",
-     "source": "BBC"
+     "title": "Snow, celebrations, gridlock? Shimla, Kullu, Manali stare at Christmas rush",
+     "url": "https://indianexpress.com/article/cities/chandigarh/shimla-kullu-manali-christmas-rush-snowfall-forecast-traffic-parking-advisory-11019900/",
+     "source": "The Indian Express"
     },
     {
-     "title": "Yung DSA Supporters Booked: पुणे में यंग DSA की जीत का जश्न पड़ा भारी, सड़क पर हंगामा-ट्रैफिक रोकने पर केस",
-     "url": "https://www.aajtak.in/entertainment/television/story/bigg-boss-20-winner-yung-dsa-supporters-booked-pune-traffic-distrupted-performed-stunts-tmovj-dskc-2728175-2026-12-22",
-     "source": "AajTak"
+     "title": "Himachal braces for white Christmas as Met issues orange alert for heavy snow, rain",
+     "url": "https://theprint.in/india/himachal-braces-for-white-christmas-as-met-issues-orange-alert-for-heavy-snow-rain/3133782/",
+     "source": "ThePrint"
     },
     {
-     "title": "बिग बॉस 20: विनर बनने पर उठे सवालों का यंग डीएसए ने दिया जवाब, राजनीतिक सपोर्ट पर भी बोले रैपर; कही यह बात",
-     "url": "https://www.amarujala.com/entertainment/bigg-boss-20-winner-yung-dsa-reacts-to-political-influence-claims-about-meeting-rahool-n-kanal-2026-12-23",
-     "source": "Amar Ujala"
+     "title": "Planning a Christmas long weekend in Himachal? IMD forecasts heavy rain & snowfall across the hill state;",
+     "url": "https://m.economictimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms",
+     "source": "The Economic Times"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1000
+   "perHour": 754
   },
   {
-   "title": "পেনশন",
+   "title": "ক্রিসমাস",
    "traffic": 200,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1C4P3l_BiTBWSE839_7LtIiKjG3yFGPevooMRJUrBVdVR2CTOg7DvM1wDQDE",
+   "startedAt": 1798139400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4Eiy4GWd4-MA-SM6pbnpKQm9pVvlXn1L57yEdIIBAT9m-xFsO0sszawe9FcA",
    "news": [
     {
-     "title": "LIC Smart Pension Plan: সরকারি চাকরি ছাড়াই ৩০,০০০ পেনশন! দুর্দান্ত অফার দিচ্ছে LIC, হাতছাড়া করলেই মিস",
-     "url": "https://banglahunt.com/upto-rs-30000-in-lic-smart-pension-plan-psm/",
-     "source": "Bangla Hunt"
+     "title": "বড়দিনের আগে ঘর সাজাতে পারেননি, খুদের আবদার রাখতে শেষ মুহূর্তে কী করবেন?",
+     "url": "https://www.anandabazar.com/lifestyle/home-decor/quick-christmas-room-decoration-last-minute-ideas-for-kids-dgtl/cid/1735222",
+     "source": "Anandabazar Patrika"
     },
     {
-     "title": "বাড়বে ইপিএফের ন্যূনতম মাসিক পেনশন? নতুন প্রস্তাব সংসদীয় কমিটির",
-     "url": "https://www.sangbadpratidin.in/india/will-the-minimum-monthly-epfo-pension-increase-new-proposal-from-a-parliamentary-committee/pid/1488680/",
-     "source": "Sangbad Pratidin"
+     "title": "বছর শেষে বড়দিনের উদযাপনে থাক ভারতীয় ঐতিহ্যের ছোঁয়া! একেবারে দেশী স্টাইলে সাজিয়ে তুলুন ক্রিসমাস ট্রি",
+     "url": "https://www.aajkaal.in/lifestyle/decorate-your-christmas-tree-in-desi-style-this-christmas-525092",
+     "source": "Aajkaal"
     },
     {
-     "title": "১০০০ টাকায় সংসার চালানো অসম্ভব! EPFO-র ন্যূনতম পেনশন বাড়ানোর দাবি সংসদীয় কমিটির",
-     "url": "https://biswabanglasangbad.com/india-news/parliamentary-committee-demands-an-increase-in-the-minimum-epfo-pension",
-     "source": "BiswaBangla Sangbad"
+     "title": "বড়দিনে ঘর সাজাতে চান নতুনভাবে? অল্প খরচে অনলাইনে কিনে নিন নজরকাড়া ৫টি ক্রিসমাস ডেকরেশন সামগ্রী",
+     "url": "https://www.khaboronline.com/shopping/christmas-home-decoration-items-online-shopping/",
+     "source": "KhaborOnline"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 241
   },
   {
-   "title": "રોકાણ",
+   "title": "instagram video",
    "traffic": 200,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqr1fdL2Aluf5fYsfR8hrDp5Sqn8gEMEwnwIsLyzSposorOd_TZdy9yQKHyWY",
+   "startedAt": 1798139400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR86ygmfp9ZkdhAyZQnMBShoC9HsJRloLALnsNoOcebHEZ7FXyaNAAha3GhGfk",
    "news": [
     {
-     "title": "ભારતમાં ચીનનું રોકાણ આવવા દેવા સરકારે મન બનાવ્યું",
-     "url": "https://www.abtakmedia.com/the-government-has-decided-to-allow-chinese-investment-in-india/",
-     "source": "Abtak Media"
+     "title": "Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video",
+     "url": "https://www.tmz.com/2026/12/22/amanda-bynes-spotted-with-alleged-nitrous-oxide-canister/",
+     "source": "TMZ"
     },
     {
-     "title": "Gandhinagar: ગુજરાતમાં રોકાણ માટે જમીનનો ખજાનો ખોલશે સરકાર, ભૂમિ સે સમૃદ્ધિ કાર્યક્રમમાં થશે મોટી જાહેરાતો!",
-     "url": "https://www.gujaratfirst.com/gujarat/vibrant-gujarat-bhoomi-se-samruddhi-land-investment-program/362865/",
-     "source": "Gujarat First"
+     "title": "Amanda Bynes sparks concern with Instagram return after denying nitrous oxide use",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-bynes-sparks-concern-instagram-164847989.html",
+     "source": "Yahoo"
     },
     {
-     "title": "DILRMP : જમીનના દસ્તાવેજો થશે ડિજિટલ, પારદર્શક બનશે જમીન વ્યવસ્થાપન",
-     "url": "https://tv9gujarati.com/photo-gallery/central-government-scheme-digital-india-land-records-modernization-programme-dilrmp-digital-india-land-records-ulpin-bhu-aadhaar-naksha-gujarat-1567178.html",
-     "source": "TV9 Gujarati"
+     "title": "Amanda Bynes speaks out amid photos of actress with canister",
+     "url": "https://ew.com/amanda-bynes-speaks-out-amid-photos-with-canister-12410375",
+     "source": "Entertainment Weekly"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 241
   },
   {
-   "title": "ಅಧಿಕಾರಿ",
-   "traffic": 200,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS034GCoeKq2_MrxZpre8qBpfoVL_59Qn-hdkqRrE25e0anadSNax4491N2i0",
+   "title": "gavaskar",
+   "traffic": 100,
+   "startedAt": 1798141200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-Acy3NZD0Ojkxj4YWuAwNgFrJ2qddZz7nqNhAzQSfKmeMZReT7PXETm1DrbA",
    "news": [
     {
-     "title": "6 ವರ್ಷದ ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ: ಪುಣೆ-ಬೆಂಗಳೂರು ವಿಮಾನದಲ್ಲಿ ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
-     "url": "https://vijaykarnataka.com/news/mumbai/mother-and-awkward-situation-sending-6-year-old-son-to-selfie-with-ias-officer-tukaram-mundhe/articleshow/136953313.cms",
-     "source": "Vijay Karnataka"
+     "title": "‘When Sunny bhai was there, he was the dictator’: Gavaskar’s former teammate defends Gambhir’s Christchurch remarks",
+     "url": "https://www.telegraphindia.com/sports/cricket/gavaskar-was-a-dictator-former-indian-batter-backs-gambhirs-outburst-against-critics/cid/2195953",
+     "source": "Telegraph India"
     },
     {
-     "title": "ತಪ್ಪಾಯಿತು...ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ",
-     "url": "https://www.prajavani.net/news/viral/ias-officer-tukaram-mundhe-viral-flight-incident-boy-selfie-4482185",
-     "source": "Prajavani"
+     "title": "'Gavaskar was a dictator, Gambhir can't please 1.4 billion people': Ashok Malhotra defends India's coach",
+     "url": "https://www.deccanherald.com/sports/cricket/gavaskar-was-a-dictator-gambhir-cant-please-14-billion-people-ashok-malhotra-defends-indian-coach-4266250",
+     "source": "Deccan Herald"
     },
     {
-     "title": "ಬಾಗಲಕೋಟೆ ಆರೋಗ್ಯ ಅಧಿಕಾರಿ ಡಾ. ರಾಜಕುಮಾರ ಬಳಿ ಬರೋಬ್ಬರಿ ₹7 ಕೋಟಿ ಅಕ್ರಮ ಆಸ್ತಿ ಪತ್ತೆ",
-     "url": "https://kannada.asianetnews.com/karnataka-districts/bagalkote-lokayukta-raid-dr-rajakumar-yaragal-seven-crore-plus-disproportionate-assets-sat/articleshow-0rx8ynl",
-     "source": "Asianet News Kannada"
+     "title": "‘Just stupid’: Kirti Azad slams Ashok Malhotra over ‘dictator’ remark on Sunil Gavaskar",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/just-stupid-kirti-azad-slams-ashok-malhotra-over-dictator-remark-on-sunil-gavaskar/articleshow/137016031.cms",
+     "source": "The Times of India"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 200
   },
   {
-   "title": "live cricket scores",
-   "traffic": 200,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmSkBb8xz2jJE2u_M_ptyqb6LSwcSm5VA5cUpZzTlXDlkTGXXR9MqjoYPkthY",
+   "title": "karan johar",
+   "traffic": 100,
+   "startedAt": 1798140600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCKo8cv-hqO1rbXLzpLCxPWTB1fawRQr0V1Rz9PCttEDp99FRDGDteCjke-EY",
    "news": [
     {
-     "title": "GUJ:166/2 (27.0) | Live Cricket Score | GUJ vs JHA | vijay hazare trophy 2026/27 | Cricket Scoreboard",
-     "url": "https://sports.ndtv.com/cricket/guj-vs-jha-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-81-guja12242026273075",
-     "source": "NDTV Sports"
+     "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+     "source": "The Indian Express"
     },
     {
-     "title": "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Pre-match show",
-     "url": "https://m.cricbuzz.com/cricket-videos/226008/cricbuzz-live-india-vs-sri-lanka-2nd-t20i-pre-match-show",
-     "source": "Cricbuzz"
+     "title": "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again",
+     "url": "https://www.telegraphindia.com/entertainment/karan-johar-threatens-fresh-legal-action-if-carryminati-mocks-his-feminine-side-again/cid/2195927",
+     "source": "Telegraph India"
     },
     {
-     "title": "Ind vs SL 2nd T20I - Sri Lanka eye comeback against juggernaut India side",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-match-blog",
-     "source": "Cricinfo"
+     "title": "Karan Johar Reveals Why He Threw Lawsuit at Carryminati: ‘You are Making Fun of My Effeminate Side’",
+     "url": "https://www.mensxp.com/entertainment/celebrities/187440-karan-johar-reveals-why-he-threw-lawsuit-at-carryminati-you-are-making-fun-of-my-effeminate-side.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVmZGlkFlFLLzESO7HbkLiirVpxooiAlit01IpzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEfqJR2UQCwxZq-DvPg05OOWqCUHk1v43Na4i2irlDr2d-S0XnYHWybVGWhoBI_aem_PhZ4IOAYUKnuoN7BI_1-3Q",
+     "source": "MensXP"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 200
   },
   {
-   "title": "ऋतिक रोशन",
-   "traffic": 200,
-   "startedAt": 1798119600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL5NURmBHKXtPn8FYSNQ6WNmUR9SfpspMzEbo-mHsFCrvv-Xd89-PLkBwHT9g",
+   "title": "christmas carols",
+   "traffic": 100,
+   "startedAt": 1798140600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvitdk_VRF_ATYfKdZ38SxI1UyWoxn8erlAiHISYDfnrq2lzP9DYBRdqiU47A",
    "news": [
     {
-     "title": "'डॉन 2' से 'टाइगर 3' तक: जब छोटे से कैमियो से ऋतिक रोशन ने बदल दिया पूरी फिल्म का माहौल, हीरो पर पड़े भारी",
-     "url": "https://hindi.news18.com/photogallery/entertainment/bollywood-don-2-se-tiger-3-tak-hrithik-roshan-woh-cameos-jahan-unhone-apni-hero-image-tod-di-11078715.html",
-     "source": "News18 Hindi"
+     "title": "Kate Middleton Gets ‘into the Christmas Spirit’ with Festive Wreath Making",
+     "url": "https://people.com/kate-middleton-gets-into-christmas-spirit-festive-wreath-making-12413162",
+     "source": "People.com"
     },
     {
-     "title": "ऋतिक रोशन की 7 फिल्में, न हीरो-न विलेन, ग्रेड शेड में दिखे हैंडसम हंक, लिस्ट में 2 मूवीज हैं रीमेक",
-     "url": "https://hindi.news18.com/photogallery/entertainment/web-series-hrithik-roshan-ki-woh-films-jahan-unka-character-perfect-hero-nahi-hai-ott-par-dekhein-unke-grey-shades-vikram-vedha-dhoom-2-11078259.html",
-     "source": "News18 Hindi"
+     "title": "How to watch 'Royal Carols: Together at Christmas' 2026 online — stream for free",
+     "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/watch-royal-carols-together-christmas-170000269.html",
+     "source": "Yahoo"
     },
     {
-     "title": "लीड रोल किसी और का, लेकिन ऋतिक रोशन लूट ले गए महफिल, इन 5 फिल्मों के गानों में दिखा उनका स्वैग",
-     "url": "https://hindi.news18.com/news/entertainment/bollywood-birju-krazzy-4-aur-subah-subah-hrithik-roshan-ke-song-based-guest-appearances-ki-list-dekhe-ott-pe-ws-l-11077568.html",
-     "source": "News18 Hindi"
+     "title": "I attended Kate Middleton’s Together at Christmas concert – here’s what you don’t see on TV",
+     "url": "https://www.womanandhome.com/life/royal-news/kate-middleton-tac-joyful/",
+     "source": "Woman & Home"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 200
+  },
+  {
+   "title": "sec",
+   "traffic": 100,
+   "startedAt": 1798140600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlcr3UxOb4ZhK9gPhMvbbwZwXi8NS3SoG1eLKw2FdLP1V8MpJUSeYf6-_kDlE",
+   "news": [
+    {
+     "title": "Arkansas' Perimeter Defense Faces Its Biggest Test in SEC Play",
+     "url": "https://www.si.com/college/arkansas/men-s-basketball/arkansas-perimeter-defense-faces-its-biggest-test-in-sec-play",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Arkansas' Perimeter Shooting Could Become a Difference-Maker in SEC Play",
+     "url": "https://www.si.com/college/arkansas/men-s-basketball/arkansas-perimeter-shooting-could-become-a-difference-maker-in-sec-play",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Miami named a potential landing spot for SEC OT ranked ahead of Jackson Cantwell",
+     "url": "https://caneswarning.com/miami-named-a-potential-landing-spot-for-sec-ot-ranked-ahead-of-jackson-cantwell",
+     "source": "Canes Warning"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "merry christmas wishes 2026",
+   "traffic": 100,
+   "startedAt": 1798140600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzZvZnzigZnCX74JSp5fydV7kHX3atWknYX59fQgxJIlvL3OucM8oqBl6AZPw",
+   "news": [
+    {
+     "title": "Merry Christmas 2026: 100+ Wishes, WhatsApp Messages, Quotes And Greetings To Share With Loved Ones",
+     "url": "https://www.ndtvprofit.com/trending/merry-christmas-2026-100-wishes-whatsapp-messages-quotes-and-greetings-to-share-with-loved-ones-12507664",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "Christians mark Christmas Eve on December 24",
+     "url": "https://en.ammonnews.net/article/98502",
+     "source": "Ammon News"
+    },
+    {
+     "title": "Merry Christmas & Happy Holidays 2026 From The LoyaltyLobby Team!",
+     "url": "https://loyaltylobby.com/2026/12/24/merry-christmas-happy-holidays-2026-from-the-loyaltylobby-team/",
+     "source": "LoyaltyLobby"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "vrushakarma ott release",
+   "traffic": 100,
+   "startedAt": 1798139400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7My2__SGE9gFll48ZV64z5pGfE8NZC0J6Fu2EeMmI6G8CVfI__yn5ZuNc5Bs",
+   "news": [
+    {
+     "title": "Vrushakarma OTT Release: Plot; When, Where To Watch Naga Chaitanya's Supernatural Thriller?",
+     "url": "https://www.ndtvprofit.com/entertainment/cinema-tollywood-movie-vrushakarma-ott-release-date-time-where-to-watch-naga-chaitanya-telugu-film-online-streaming-zee5-12498067",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "Vrushakarma Worldwide Box Office: Surpasses Lifetime Of Venkatesh Daggubati's Aadarsha Kutumbam House No. 47",
+     "url": "https://www.koimoi.com/box-office/vrushakarma-worldwide-box-office-surpasses-lifetime-of-venkatesh-daggubatis-aadarsha-kutumbam-house-no-47/",
+     "source": "Koimoi"
+    },
+    {
+     "title": "'Vrushakarma' box office collection day 20: Naga Chaitanya Akkineni starrer reaches Rs. 75.12 cr worldwid",
+     "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-box-office-collection-day-20-naga-chaitanya-akkineni-starrer-reaches-rs-75-12-cr-worldwide-karthik-varma-dandu-directorial-holds-steady-in-week-3/articleshow/136999577.cms",
+     "source": "The Times of India"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 120
   }
  ]
 }
