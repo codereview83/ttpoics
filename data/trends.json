@@ -1,128 +1,107 @@
 {
- "updatedAt": 1798092674172,
+ "updatedAt": 1798120639318,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "taiwan index",
-   "traffic": 2000,
-   "startedAt": 1798090200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe7gxDzziVNhyeoyj8QBqXIH5ZBoygmEZVLig2BFKYS1tM0Q4JnFZUUSzdxA",
+   "title": "भारत बनाम श्रीलंका",
+   "traffic": 20000,
+   "startedAt": 1798119000000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjoQxZJ59-pm0ciUgtafqK9HBEC9zyauZ29TsRDgOVi-cNSHV5dlPYIidpPew",
    "news": [
     {
-     "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.92%",
-     "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-292-5097491",
-     "source": "Investing.com"
+     "title": "भारत के लिए ऐतिहासिक होगा आज का मुकाबला, इंग्लैंड और ऑस्ट्रेलिया के बाद ऐसा करने वाली तीसरी टीम बनेगी",
+     "url": "https://www.indiatv.in/sports/cricket/today-historic-match-for-india-become-third-team-after-england-australia-to-play-2000-intl-match-2026-12-24-1261294",
+     "source": "India TV Hindi"
     },
     {
-     "title": "Taiwan’s Taiex Up 33% in 2026 vs Nasdaq’s 7%; Hang Seng -14%",
-     "url": "https://fourweekmba.com/ai-asian-stock-markets-2026-taiex-up-33-kospi-nikkei-hang-seng/",
-     "source": "FourWeekMBA"
+     "title": "IND vs SL 2nd T20I Playing 11: प्र‍िंस यादव OUT, स‍िराज IN... कटक टी20 में टीम इंड‍िया की प्लेइंग 11 में बदलाव की जरूरत",
+     "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-2nd-t20i-playing-11-cuttack-siraj-prince-team-theekshana-tspok-dskc-2729014-2026-12-24",
+     "source": "AajTak"
     },
     {
-     "title": "Taiwan Stock Valuations Retreat, Revealing Long-Term Value; Metropolis Securities Investment Trust Says 2027 Corporate Earnings Still Seen Growing Nearly 30%",
-     "url": "https://finance.biggo.com/news/c1031d66-38ec-4199-b112-9b852271a218",
-     "source": "BigGo Finance"
+     "title": "किन 5 क्रिकेटरों ने भारत के पहले 2,000 मैचों में 25% से अधिक में लिया है हिस्सा? | भारत-श्रीलंका मैच शाम 7 बजे शुरू होगा | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%95-%E0%A4%A8-5-%E0%A4%95-%E0%A4%B0-%E0%A4%95-%E0%A4%9F%E0%A4%B0---%E0%A4%A8--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%AA%E0%A4%B9%E0%A4%B2--2-000-%E0%A4%AE-%E0%A4%9A---%E0%A4%AE---25--%E0%A4%B8--%E0%A4%85%E0%A4%A7-%E0%A4%95-%E0%A4%AE---%E0%A4%B2-%E0%A4%AF--%E0%A4%B9--%E0%A4%B9-%E0%A4%B8-%E0%A4%B8----1798109532280",
+     "source": "Inshorts"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2910
+   "perHour": 40000
   },
   {
-   "title": "22k gold rate december 24",
-   "traffic": 2000,
-   "startedAt": 1798090200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaWmMCCJ8sFXTj1sJuyO7F65cLSya2IGNblmd2I90Ut57shAyf3QoMbMgwGgg",
+   "title": "hotstar",
+   "traffic": 20000,
+   "startedAt": 1798119000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOU9xTNhqJ3EJLIGVZHZUu0c5heaYH_EUmqdb1ihWpoVAwtiO2oONmb2x8VU4",
    "news": [
     {
-     "title": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
-     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece",
-     "source": "BusinessLine"
+     "title": "Sudigali Sudheer’s G.O.A.T starts streaming on OTT",
+     "url": "https://hyderabadmail.com/sudigali-sudheer-goat-movie-ott-release-amazon-prime-video/",
+     "source": "Hyderabad Mail"
     },
     {
-     "title": "Gold edges up Rs 300 per 10 grams in Delhi; silver stays at 14-month low",
-     "url": "https://theprint.in/economy/gold-edges-up-rs-300-per-10-grams-in-delhi-silver-stays-at-14-month-low/3134620/",
-     "source": "ThePrint"
+     "title": "Sudheer's 'G.O.A.T.' now streams on Jio Hotstar in multiple languages",
+     "url": "https://www.newsbytesapp.com/news/entertainment/sudheers-goat-now-streams-on-jio-hotstar-in-multiple-languages/tldr",
+     "source": "NewsBytes"
     },
     {
-     "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
-     "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-24-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798083737706.html",
-     "source": "Livemint"
+     "title": "Sudigali Sudheer's G.O.A.T: Current Status Of OTT Release Plans",
+     "url": "https://www.zoomtventertainment.com/south/sudigali-sudheer-goat-ott-release-date-update-article-156716185",
+     "source": "Zoom TV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2910
+   "perHour": 40000
   },
   {
-   "title": "nasser hussain",
-   "traffic": 1000,
-   "startedAt": 1798091400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbY8cUOdUw_NulgqogqBW3knu1L2HfZJe1-8-KuT5AmvH4s6TTf2p4reVk-mA",
+   "title": "india national cricket team",
+   "traffic": 5000,
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jMsHSnHlMAQIasvBr1JkVDxGDD2kFoaDy8WeRT3yd5NgMVNiLbljv8K-8DQ",
    "news": [
     {
-     "title": "'I don’t know where PSL money is coming from': Nasser Hussain raises concerns, calls for investment in do",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-know-where-psl-money-is-coming-from-nasser-hussain-raises-concerns-calls-for-investment-in-domestic-cricket/articleshow/137000621.cms",
-     "source": "The Times of India"
-    },
-    {
-     "title": "Why Pay Gap In Pakistan Super League Is Causing Resentment",
-     "url": "https://www.rediff.com/cricket/report/psl-pay-disparity-local-players-unhappy-with-overseas-contracts/20261223.htm",
-     "source": "Rediff.com"
-    },
-    {
-     "title": "‘Players approached us’: PSL franchise owner denies targeting IPL stars with direct signings | Cricket",
-     "url": "https://www.hindustantimes.com/cricket/players-approached-us-psl-franchise-owner-denies-targeting-ipl-stars-with-direct-signings-101798036750855.html",
-     "source": "Hindustan Times"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "ಡಿ ಕೆ ಶಿವಕುಮಾರ್",
-   "traffic": 500,
-   "startedAt": 1798091400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFa_9KhKdOGMH2RWgO_u82LXH-oDaop23pU4nywPzp5HTh4i8oplVt-pWAasg",
-   "news": [
-    {
-     "title": "ಮೇಕೆದಾಟು ಬೇಡ, ಹೊಗೇನಕಲ್‌ ಬಳಿ ಡ್ಯಾಂ ನಿರ್ಮಿಸಿ; ಸಂಸತ್ತಿನಲ್ಲಿ ತ.ನಾಡು ಸಂಸದರ ಪಟ್ಟು",
-     "url": "https://kannada.asianetnews.com/india-news/karnataka-tamil-nadu-cauveri-dispute-mekedatu-project-parliament-debate-hogenakkal-dam-sat/articleshow-c2495mv",
-     "source": "Asianet News Kannada"
-    },
-    {
-     "title": "Delhi Mekedatu Protest: ಮೇಕೆದಾಟು ಯೋಜನೆ ಪರ, ವಿರೋಧ ಪ್ರತಿಭಟನೆ, ಕರ್ನಾಟಕ ಕಾಂಗ್ರೆಸ್ ಸಂಸದರಿಂದ ಪರ, ಡಿಎಂಕೆಯಿಂದ ವಿರೋಧ -",
-     "url": "https://kannada.timesnownews.com/news/delhi-mekedatu-protests-for-and-against-the-mekedatu-project-in-delhi-parliament-house-karnataka-congress-mps-demonstrate-in-its-favor-while-the-dmk-protests-against-it-article-156716145",
-     "source": "Times Now Kannada"
-    },
-    {
-     "title": "ಮೇಕೆದಾಟು ನಮ್ಮ ಹಕ್ಕು, ನಮ್ಮ ಭೂಮಿಯಲ್ಲೇ ಅಣೆಕಟ್ಟು ನಿರ್ಮಿಸುತ್ತೇವೆ: ಸಿಎಂ ಡಿ.ಕೆ ಶಿವಕುಮಾರ್",
-     "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/23/mekedatu-is-our-right-we-will-build-the-dam-on-our-own-land-cm-dk-shivakumar",
-     "source": "Kannada Prabha Online"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "nikin jose",
-   "traffic": 500,
-   "startedAt": 1798091400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1AKC2n-qK9w8KyPuuBdY7BOOy3pfa_cjdPmHAdwToF7yvCuI6ovGzon0Bfds",
-   "news": [
-    {
-     "title": "Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field",
-     "url": "https://www.thehindu.com/sport/cricket/nikin-jose-cricket-turning-into-sixes-game-reinventing-on-and-off-field/article71845262.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "Nikin Jose’s fitness reset fuels Karnataka’s Vijay Hazare Trophy charge",
-     "url": "https://sportstar.thehindu.com/cricket/domestic/nikin-jose-karnataka-batter-interview-fitness-improvement-vijay-hazare-trophy-vht-three-centuries-news/article71845996.ece",
+     "title": "India completes 2000 matches in international cricket",
+     "url": "https://sportstar.thehindu.com/cricket/india-completes-2000-matches-in-international-cricket-ind-vs-sl-2nd-t20i/article71853011.ece",
      "source": "Sportstar"
+    },
+    {
+     "title": "‘No moral right to watch match when fans are deprived’: Cuttack mayor refuses pass",
+     "url": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/24/no-moral-right-to-watch-match-when-fans-are-deprived-cuttack-mayor-refuses-pass",
+     "source": "The New Indian Express"
+    },
+    {
+     "title": "'Devine blessings before big clash': Netizens react to Cuttack pitch puja ahead of IND-SL T20I",
+     "url": "https://www.ap7am.com/en/142134/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i",
+     "source": "AP7AM"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 10000
+  },
+  {
+   "title": "vaibhav suryavanshi",
+   "traffic": 500,
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxUoZz12emcu7zKXWl9998E7u2EA6bKfkkaIJunfctdtsTRUr37_B4UR2BJgQ",
+   "news": [
+    {
+     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
+     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/54836/bowling",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
+     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/8117/bowling",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Cricket match player highlights | ADS vs SYT, 10th Match, Big Bash League 2026-27",
+     "url": "https://www.cricbuzz.com/player-match-highlights/167491/2/11839/batting",
+     "source": "Cricbuzz"
     }
    ],
    "status": "new",
@@ -130,77 +109,51 @@
    "perHour": 1000
   },
   {
-   "title": "ശ്രീനാഥ് ഭാസി",
+   "title": "काजी तौकीर",
    "traffic": 500,
-   "startedAt": 1798090200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE0TysalW4UVn1zgGrO6djSEbh0cvRkynzdT2E0t1ySMnjkn7h6Ru2BwvjEFw",
+   "startedAt": 1798119000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQMm9DhR_n4tl2TIHA2QpyetCrOnkXgrBjve0dbfKjuM-KBZlKnyho6Zw9noU",
    "news": [
     {
-     "title": "കാറപകടത്തിന് മുന്‍പ് നടൻ ശ്രീനാഥ് ഭാസി ഉണ്ടായിരുന്ന ഫ്ലാറ്റില്‍ കഞ്ചാവ്; ഉടമയായ യുവതിക്കെതിരെ കേസ്",
-     "url": "https://www.manoramaonline.com/news/latest-news/2026/12/24/sreenath-bhasi-cocaine-case-cannabis-thevara-flat.html",
-     "source": "Manorama Online"
+     "title": "बिग बॉस में क़ाज़ी तौक़ीर के विनर नहीं बनने से जम्मू-कश्मीर में उनके फैंस हुए मायूस",
+     "url": "https://www.bbc.com/hindi/watch/cwjddk4xrn9ro",
+     "source": "BBC"
     },
     {
-     "title": "ശ്രീനാഥ് ഭാസി അവസാനമെത്തിയ ഫ്‌ളാറ്റിൽനിന്ന് കഞ്ചാവ് കണ്ടെടുത്തു; ഫ്‌ളാറ്റ് ഉടമയായ യുവതി അറസ്റ്റിൽ | Ganja Seized From Flat Sreenath Bhasi Visited, Woman Held",
-     "url": "https://www.mathrubhumi.com/crime/news/sreenath-bhasi-ganja-seized-thevara-flat-p7no2epl",
-     "source": "Mathrubhumi"
+     "title": "Yung DSA Supporters Booked: पुणे में यंग DSA की जीत का जश्न पड़ा भारी, सड़क पर हंगामा-ट्रैफिक रोकने पर केस",
+     "url": "https://www.aajtak.in/entertainment/television/story/bigg-boss-20-winner-yung-dsa-supporters-booked-pune-traffic-distrupted-performed-stunts-tmovj-dskc-2728175-2026-12-22",
+     "source": "AajTak"
     },
     {
-     "title": "പുലർച്ചെ മദ്യലഹരിയിൽ വാഹനമോടിച്ച് അപകടം; നടൻ ശ്രീനാഥ് ഭാസി കസ്റ്റഡിയിൽ",
-     "url": "https://malayalam.news18.com/news/kerala/actor-sreenath-bhasi-taken-into-custody-after-allegedly-causing-accident-while-driving-under-the-influence-of-alcohol-srr-ws-l-799226.html",
-     "source": "News18 Malayalam"
+     "title": "बिग बॉस 20: विनर बनने पर उठे सवालों का यंग डीएसए ने दिया जवाब, राजनीतिक सपोर्ट पर भी बोले रैपर; कही यह बात",
+     "url": "https://www.amarujala.com/entertainment/bigg-boss-20-winner-yung-dsa-reacts-to-political-influence-claims-about-meeting-rahool-n-kanal-2026-12-23",
+     "source": "Amar Ujala"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 728
+   "perHour": 1000
   },
   {
-   "title": "oracle",
-   "traffic": 500,
-   "startedAt": 1798090200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQer68KmTqNfIdmTBABcm9mA93Sx67EGSh1V8pQpNbzdrHLST5dcUuSriWZhcY",
-   "news": [
-    {
-     "title": "Oracle's cloud division faces 100-hour weeks, pay complaints and senior departures",
-     "url": "https://www.calcalistech.com/ctechnews/article/sp04ltcka",
-     "source": "CTech"
-    },
-    {
-     "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
-     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-co-ceo-says-500-230004784.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
-     "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
-     "source": "Livemint"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 728
-  },
-  {
-   "title": "jamal murray",
+   "title": "পেনশন",
    "traffic": 200,
-   "startedAt": 1798091400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTldUCRx49OxQS_HqNLGpxIHHdmiTx_rDAzR4kw6JUATpC6aG6VA1RRQXaALk8",
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1C4P3l_BiTBWSE839_7LtIiKjG3yFGPevooMRJUrBVdVR2CTOg7DvM1wDQDE",
    "news": [
     {
-     "title": "Luka Doncic Limps Off After A Knee Collision, And The Los Angeles Lakers Now Face A Christmas Day Test Without Clarity",
-     "url": "https://sports.ndtv.com/us/nba/luka-doncic-limps-off-after-a-knee-collision-and-the-los-angeles-lakers-now-face-a-christmas-day-test-without-clarity-12507005",
-     "source": "NDTV Sports"
+     "title": "LIC Smart Pension Plan: সরকারি চাকরি ছাড়াই ৩০,০০০ পেনশন! দুর্দান্ত অফার দিচ্ছে LIC, হাতছাড়া করলেই মিস",
+     "url": "https://banglahunt.com/upto-rs-30000-in-lic-smart-pension-plan-psm/",
+     "source": "Bangla Hunt"
     },
     {
-     "title": "NBA Roundup: Jokic crushes Doncic, Giannis seeks Christmas reaction, Wemby wins",
-     "url": "https://www.eurohoops.net/en/nba-news/2054759/giannis-antetokounmpo-luka-doncic-nikola-jokic-victor-wembanyama-nba-european-full-recap/",
-     "source": "Eurohoops"
+     "title": "বাড়বে ইপিএফের ন্যূনতম মাসিক পেনশন? নতুন প্রস্তাব সংসদীয় কমিটির",
+     "url": "https://www.sangbadpratidin.in/india/will-the-minimum-monthly-epfo-pension-increase-new-proposal-from-a-parliamentary-committee/pid/1488680/",
+     "source": "Sangbad Pratidin"
     },
     {
-     "title": "Lakers blown out by Nuggets as Luka Dončić exits with injury",
-     "url": "https://www.silverscreenandroll.com/lakers-scores-results/130607/lakers-vs-nuggets-recap-box-score-stats-final-austin-reaves-luka-doncic-austin-reaves",
-     "source": "Silver Screen and Roll"
+     "title": "১০০০ টাকায় সংসার চালানো অসম্ভব! EPFO-র ন্যূনতম পেনশন বাড়ানোর দাবি সংসদীয় কমিটির",
+     "url": "https://biswabanglasangbad.com/india-news/parliamentary-committee-demands-an-increase-in-the-minimum-epfo-pension",
+     "source": "BiswaBangla Sangbad"
     }
    ],
    "status": "new",
@@ -208,40 +161,108 @@
    "perHour": 400
   },
   {
-   "title": "संयुक्त अरब अमीरात",
+   "title": "રોકાણ",
    "traffic": 200,
-   "startedAt": 1798090200000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 291
-  },
-  {
-   "title": "ਪੰਜਾਬ",
-   "traffic": 200,
-   "startedAt": 1798090200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw-cdMk8jMo5PkwgOMJI2lO3MmRUAlxwLi02Vl3c2RGeNE5A2VyyQc7N3tI4s",
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqr1fdL2Aluf5fYsfR8hrDp5Sqn8gEMEwnwIsLyzSposorOd_TZdy9yQKHyWY",
    "news": [
     {
-     "title": "Punjab AAP Candidates: ‘ਆਪ’ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਓ ਐੱਸ ਡੀ ਘੁੰਮਣ ਨੂੰ ਚੋਣ ਮੈਦਾਨ ’ਚ ਉਤਾਰਿਆ",
-     "url": "https://www.punjabitribuneonline.com/news/nation/punjab-aap-candidates-aap-fields-chief-ministers-osd-ghuman-in-the-election-fray/",
-     "source": "Punjabi Tribune"
+     "title": "ભારતમાં ચીનનું રોકાણ આવવા દેવા સરકારે મન બનાવ્યું",
+     "url": "https://www.abtakmedia.com/the-government-has-decided-to-allow-chinese-investment-in-india/",
+     "source": "Abtak Media"
     },
     {
-     "title": "CM ਮਾਨ ਦੇ ਚਹੇਤੇ OSD ਨੂੰ ਇਨਾਮ ! ਸੰਗਰੂਰ ਤੋਂ ਟਿਕਟ, ਜਾਣੋ ਸੀਬੀਆਈ ਦੇ ਕਿਹੜੇ ਕੇਸ 'ਚ ਨਾਮਜ਼ਦ ਹੈ ਰਾਜਬੀਰ ਘੁੰਮਣ",
-     "url": "https://www.ptcnews.tv/news-in-punjabi/cm-mann-osd-rajbir-ghuman-gets-ticket-from-sangrur-4433139",
-     "source": "PTC News"
+     "title": "Gandhinagar: ગુજરાતમાં રોકાણ માટે જમીનનો ખજાનો ખોલશે સરકાર, ભૂમિ સે સમૃદ્ધિ કાર્યક્રમમાં થશે મોટી જાહેરાતો!",
+     "url": "https://www.gujaratfirst.com/gujarat/vibrant-gujarat-bhoomi-se-samruddhi-land-investment-program/362865/",
+     "source": "Gujarat First"
     },
     {
-     "title": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ 2027 ਲਈ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਵੱਲੋਂ 7 ਉਮੀਦਵਾਰਾਂ ਦਾ ਐਲਾਨ",
-     "url": "https://aimamedia.org/newsdetails.aspx?nid=887679",
-     "source": "AIMA Media"
+     "title": "DILRMP : જમીનના દસ્તાવેજો થશે ડિજિટલ, પારદર્શક બનશે જમીન વ્યવસ્થાપન",
+     "url": "https://tv9gujarati.com/photo-gallery/central-government-scheme-digital-india-land-records-modernization-programme-dilrmp-digital-india-land-records-ulpin-bhu-aadhaar-naksha-gujarat-1567178.html",
+     "source": "TV9 Gujarati"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 291
+   "perHour": 400
+  },
+  {
+   "title": "ಅಧಿಕಾರಿ",
+   "traffic": 200,
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS034GCoeKq2_MrxZpre8qBpfoVL_59Qn-hdkqRrE25e0anadSNax4491N2i0",
+   "news": [
+    {
+     "title": "6 ವರ್ಷದ ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ: ಪುಣೆ-ಬೆಂಗಳೂರು ವಿಮಾನದಲ್ಲಿ ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
+     "url": "https://vijaykarnataka.com/news/mumbai/mother-and-awkward-situation-sending-6-year-old-son-to-selfie-with-ias-officer-tukaram-mundhe/articleshow/136953313.cms",
+     "source": "Vijay Karnataka"
+    },
+    {
+     "title": "ತಪ್ಪಾಯಿತು...ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ",
+     "url": "https://www.prajavani.net/news/viral/ias-officer-tukaram-mundhe-viral-flight-incident-boy-selfie-4482185",
+     "source": "Prajavani"
+    },
+    {
+     "title": "ಬಾಗಲಕೋಟೆ ಆರೋಗ್ಯ ಅಧಿಕಾರಿ ಡಾ. ರಾಜಕುಮಾರ ಬಳಿ ಬರೋಬ್ಬರಿ ₹7 ಕೋಟಿ ಅಕ್ರಮ ಆಸ್ತಿ ಪತ್ತೆ",
+     "url": "https://kannada.asianetnews.com/karnataka-districts/bagalkote-lokayukta-raid-dr-rajakumar-yaragal-seven-crore-plus-disproportionate-assets-sat/articleshow-0rx8ynl",
+     "source": "Asianet News Kannada"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "live cricket scores",
+   "traffic": 200,
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmSkBb8xz2jJE2u_M_ptyqb6LSwcSm5VA5cUpZzTlXDlkTGXXR9MqjoYPkthY",
+   "news": [
+    {
+     "title": "GUJ:166/2 (27.0) | Live Cricket Score | GUJ vs JHA | vijay hazare trophy 2026/27 | Cricket Scoreboard",
+     "url": "https://sports.ndtv.com/cricket/guj-vs-jha-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-81-guja12242026273075",
+     "source": "NDTV Sports"
+    },
+    {
+     "title": "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Pre-match show",
+     "url": "https://m.cricbuzz.com/cricket-videos/226008/cricbuzz-live-india-vs-sri-lanka-2nd-t20i-pre-match-show",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Ind vs SL 2nd T20I - Sri Lanka eye comeback against juggernaut India side",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-match-blog",
+     "source": "Cricinfo"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "ऋतिक रोशन",
+   "traffic": 200,
+   "startedAt": 1798119600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL5NURmBHKXtPn8FYSNQ6WNmUR9SfpspMzEbo-mHsFCrvv-Xd89-PLkBwHT9g",
+   "news": [
+    {
+     "title": "'डॉन 2' से 'टाइगर 3' तक: जब छोटे से कैमियो से ऋतिक रोशन ने बदल दिया पूरी फिल्म का माहौल, हीरो पर पड़े भारी",
+     "url": "https://hindi.news18.com/photogallery/entertainment/bollywood-don-2-se-tiger-3-tak-hrithik-roshan-woh-cameos-jahan-unhone-apni-hero-image-tod-di-11078715.html",
+     "source": "News18 Hindi"
+    },
+    {
+     "title": "ऋतिक रोशन की 7 फिल्में, न हीरो-न विलेन, ग्रेड शेड में दिखे हैंडसम हंक, लिस्ट में 2 मूवीज हैं रीमेक",
+     "url": "https://hindi.news18.com/photogallery/entertainment/web-series-hrithik-roshan-ki-woh-films-jahan-unka-character-perfect-hero-nahi-hai-ott-par-dekhein-unke-grey-shades-vikram-vedha-dhoom-2-11078259.html",
+     "source": "News18 Hindi"
+    },
+    {
+     "title": "लीड रोल किसी और का, लेकिन ऋतिक रोशन लूट ले गए महफिल, इन 5 फिल्मों के गानों में दिखा उनका स्वैग",
+     "url": "https://hindi.news18.com/news/entertainment/bollywood-birju-krazzy-4-aur-subah-subah-hrithik-roshan-ke-song-based-guest-appearances-ki-list-dekhe-ott-pe-ws-l-11077568.html",
+     "source": "News18 Hindi"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
   }
  ]
 }
