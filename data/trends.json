@@ -1,34 +1,247 @@
 {
- "updatedAt": 1798069463918,
+ "updatedAt": 1798092674172,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "sydney sweeney",
-   "traffic": 100,
-   "startedAt": 1798061400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKEvePZ40WVHICFcxLsOAya46U6X-DhVhW2GBABxfdWYx68Xm0CV9xhS01m-o",
+   "title": "taiwan index",
+   "traffic": 2000,
+   "startedAt": 1798090200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe7gxDzziVNhyeoyj8QBqXIH5ZBoygmEZVLig2BFKYS1tM0Q4JnFZUUSzdxA",
    "news": [
     {
-     "title": "The Housemaid's Secret: Paul Feig teases ‘extra surprises’ in Sydney Sweeney's sequel, reveals release dat",
-     "url": "https://m.economictimes.com/entertainment/hollywood/the-housemaids-secret-paul-feig-teases-extra-surprises-in-sydney-sweeneys-sequel-reveals-release-date-and-cast/articleshow/136967028.cms",
-     "source": "The Economic Times"
+     "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.92%",
+     "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-292-5097491",
+     "source": "Investing.com"
     },
     {
-     "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director",
-     "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/",
-     "source": "ScreenRant"
+     "title": "Taiwan’s Taiex Up 33% in 2026 vs Nasdaq’s 7%; Hang Seng -14%",
+     "url": "https://fourweekmba.com/ai-asian-stock-markets-2026-taiex-up-33-kospi-nikkei-hang-seng/",
+     "source": "FourWeekMBA"
     },
     {
-     "title": "The Housemaid’s Secret: Release Date, Cast and Plot",
-     "url": "https://adigitalboom.com/culture/the-housemaids-secret/",
-     "source": "Digital Boom"
+     "title": "Taiwan Stock Valuations Retreat, Revealing Long-Term Value; Metropolis Securities Investment Trust Says 2027 Corporate Earnings Still Seen Growing Nearly 30%",
+     "url": "https://finance.biggo.com/news/c1031d66-38ec-4199-b112-9b852271a218",
+     "source": "BigGo Finance"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 45
+   "perHour": 2910
+  },
+  {
+   "title": "22k gold rate december 24",
+   "traffic": 2000,
+   "startedAt": 1798090200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaWmMCCJ8sFXTj1sJuyO7F65cLSya2IGNblmd2I90Ut57shAyf3QoMbMgwGgg",
+   "news": [
+    {
+     "title": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+     "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece",
+     "source": "BusinessLine"
+    },
+    {
+     "title": "Gold edges up Rs 300 per 10 grams in Delhi; silver stays at 14-month low",
+     "url": "https://theprint.in/economy/gold-edges-up-rs-300-per-10-grams-in-delhi-silver-stays-at-14-month-low/3134620/",
+     "source": "ThePrint"
+    },
+    {
+     "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
+     "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-24-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798083737706.html",
+     "source": "Livemint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 2910
+  },
+  {
+   "title": "nasser hussain",
+   "traffic": 1000,
+   "startedAt": 1798091400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbY8cUOdUw_NulgqogqBW3knu1L2HfZJe1-8-KuT5AmvH4s6TTf2p4reVk-mA",
+   "news": [
+    {
+     "title": "'I don’t know where PSL money is coming from': Nasser Hussain raises concerns, calls for investment in do",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-know-where-psl-money-is-coming-from-nasser-hussain-raises-concerns-calls-for-investment-in-domestic-cricket/articleshow/137000621.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Why Pay Gap In Pakistan Super League Is Causing Resentment",
+     "url": "https://www.rediff.com/cricket/report/psl-pay-disparity-local-players-unhappy-with-overseas-contracts/20261223.htm",
+     "source": "Rediff.com"
+    },
+    {
+     "title": "‘Players approached us’: PSL franchise owner denies targeting IPL stars with direct signings | Cricket",
+     "url": "https://www.hindustantimes.com/cricket/players-approached-us-psl-franchise-owner-denies-targeting-ipl-stars-with-direct-signings-101798036750855.html",
+     "source": "Hindustan Times"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 2000
+  },
+  {
+   "title": "ಡಿ ಕೆ ಶಿವಕುಮಾರ್",
+   "traffic": 500,
+   "startedAt": 1798091400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFa_9KhKdOGMH2RWgO_u82LXH-oDaop23pU4nywPzp5HTh4i8oplVt-pWAasg",
+   "news": [
+    {
+     "title": "ಮೇಕೆದಾಟು ಬೇಡ, ಹೊಗೇನಕಲ್‌ ಬಳಿ ಡ್ಯಾಂ ನಿರ್ಮಿಸಿ; ಸಂಸತ್ತಿನಲ್ಲಿ ತ.ನಾಡು ಸಂಸದರ ಪಟ್ಟು",
+     "url": "https://kannada.asianetnews.com/india-news/karnataka-tamil-nadu-cauveri-dispute-mekedatu-project-parliament-debate-hogenakkal-dam-sat/articleshow-c2495mv",
+     "source": "Asianet News Kannada"
+    },
+    {
+     "title": "Delhi Mekedatu Protest: ಮೇಕೆದಾಟು ಯೋಜನೆ ಪರ, ವಿರೋಧ ಪ್ರತಿಭಟನೆ, ಕರ್ನಾಟಕ ಕಾಂಗ್ರೆಸ್ ಸಂಸದರಿಂದ ಪರ, ಡಿಎಂಕೆಯಿಂದ ವಿರೋಧ -",
+     "url": "https://kannada.timesnownews.com/news/delhi-mekedatu-protests-for-and-against-the-mekedatu-project-in-delhi-parliament-house-karnataka-congress-mps-demonstrate-in-its-favor-while-the-dmk-protests-against-it-article-156716145",
+     "source": "Times Now Kannada"
+    },
+    {
+     "title": "ಮೇಕೆದಾಟು ನಮ್ಮ ಹಕ್ಕು, ನಮ್ಮ ಭೂಮಿಯಲ್ಲೇ ಅಣೆಕಟ್ಟು ನಿರ್ಮಿಸುತ್ತೇವೆ: ಸಿಎಂ ಡಿ.ಕೆ ಶಿವಕುಮಾರ್",
+     "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/23/mekedatu-is-our-right-we-will-build-the-dam-on-our-own-land-cm-dk-shivakumar",
+     "source": "Kannada Prabha Online"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "nikin jose",
+   "traffic": 500,
+   "startedAt": 1798091400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1AKC2n-qK9w8KyPuuBdY7BOOy3pfa_cjdPmHAdwToF7yvCuI6ovGzon0Bfds",
+   "news": [
+    {
+     "title": "Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field",
+     "url": "https://www.thehindu.com/sport/cricket/nikin-jose-cricket-turning-into-sixes-game-reinventing-on-and-off-field/article71845262.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Nikin Jose’s fitness reset fuels Karnataka’s Vijay Hazare Trophy charge",
+     "url": "https://sportstar.thehindu.com/cricket/domestic/nikin-jose-karnataka-batter-interview-fitness-improvement-vijay-hazare-trophy-vht-three-centuries-news/article71845996.ece",
+     "source": "Sportstar"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "ശ്രീനാഥ് ഭാസി",
+   "traffic": 500,
+   "startedAt": 1798090200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE0TysalW4UVn1zgGrO6djSEbh0cvRkynzdT2E0t1ySMnjkn7h6Ru2BwvjEFw",
+   "news": [
+    {
+     "title": "കാറപകടത്തിന് മുന്‍പ് നടൻ ശ്രീനാഥ് ഭാസി ഉണ്ടായിരുന്ന ഫ്ലാറ്റില്‍ കഞ്ചാവ്; ഉടമയായ യുവതിക്കെതിരെ കേസ്",
+     "url": "https://www.manoramaonline.com/news/latest-news/2026/12/24/sreenath-bhasi-cocaine-case-cannabis-thevara-flat.html",
+     "source": "Manorama Online"
+    },
+    {
+     "title": "ശ്രീനാഥ് ഭാസി അവസാനമെത്തിയ ഫ്‌ളാറ്റിൽനിന്ന് കഞ്ചാവ് കണ്ടെടുത്തു; ഫ്‌ളാറ്റ് ഉടമയായ യുവതി അറസ്റ്റിൽ | Ganja Seized From Flat Sreenath Bhasi Visited, Woman Held",
+     "url": "https://www.mathrubhumi.com/crime/news/sreenath-bhasi-ganja-seized-thevara-flat-p7no2epl",
+     "source": "Mathrubhumi"
+    },
+    {
+     "title": "പുലർച്ചെ മദ്യലഹരിയിൽ വാഹനമോടിച്ച് അപകടം; നടൻ ശ്രീനാഥ് ഭാസി കസ്റ്റഡിയിൽ",
+     "url": "https://malayalam.news18.com/news/kerala/actor-sreenath-bhasi-taken-into-custody-after-allegedly-causing-accident-while-driving-under-the-influence-of-alcohol-srr-ws-l-799226.html",
+     "source": "News18 Malayalam"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 728
+  },
+  {
+   "title": "oracle",
+   "traffic": 500,
+   "startedAt": 1798090200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQer68KmTqNfIdmTBABcm9mA93Sx67EGSh1V8pQpNbzdrHLST5dcUuSriWZhcY",
+   "news": [
+    {
+     "title": "Oracle's cloud division faces 100-hour weeks, pay complaints and senior departures",
+     "url": "https://www.calcalistech.com/ctechnews/article/sp04ltcka",
+     "source": "CTech"
+    },
+    {
+     "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-co-ceo-says-500-230004784.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+     "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+     "source": "Livemint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 728
+  },
+  {
+   "title": "jamal murray",
+   "traffic": 200,
+   "startedAt": 1798091400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTldUCRx49OxQS_HqNLGpxIHHdmiTx_rDAzR4kw6JUATpC6aG6VA1RRQXaALk8",
+   "news": [
+    {
+     "title": "Luka Doncic Limps Off After A Knee Collision, And The Los Angeles Lakers Now Face A Christmas Day Test Without Clarity",
+     "url": "https://sports.ndtv.com/us/nba/luka-doncic-limps-off-after-a-knee-collision-and-the-los-angeles-lakers-now-face-a-christmas-day-test-without-clarity-12507005",
+     "source": "NDTV Sports"
+    },
+    {
+     "title": "NBA Roundup: Jokic crushes Doncic, Giannis seeks Christmas reaction, Wemby wins",
+     "url": "https://www.eurohoops.net/en/nba-news/2054759/giannis-antetokounmpo-luka-doncic-nikola-jokic-victor-wembanyama-nba-european-full-recap/",
+     "source": "Eurohoops"
+    },
+    {
+     "title": "Lakers blown out by Nuggets as Luka Dončić exits with injury",
+     "url": "https://www.silverscreenandroll.com/lakers-scores-results/130607/lakers-vs-nuggets-recap-box-score-stats-final-austin-reaves-luka-doncic-austin-reaves",
+     "source": "Silver Screen and Roll"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "संयुक्त अरब अमीरात",
+   "traffic": 200,
+   "startedAt": 1798090200000,
+   "picture": "",
+   "news": [],
+   "status": "new",
+   "from": null,
+   "perHour": 291
+  },
+  {
+   "title": "ਪੰਜਾਬ",
+   "traffic": 200,
+   "startedAt": 1798090200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw-cdMk8jMo5PkwgOMJI2lO3MmRUAlxwLi02Vl3c2RGeNE5A2VyyQc7N3tI4s",
+   "news": [
+    {
+     "title": "Punjab AAP Candidates: ‘ਆਪ’ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਓ ਐੱਸ ਡੀ ਘੁੰਮਣ ਨੂੰ ਚੋਣ ਮੈਦਾਨ ’ਚ ਉਤਾਰਿਆ",
+     "url": "https://www.punjabitribuneonline.com/news/nation/punjab-aap-candidates-aap-fields-chief-ministers-osd-ghuman-in-the-election-fray/",
+     "source": "Punjabi Tribune"
+    },
+    {
+     "title": "CM ਮਾਨ ਦੇ ਚਹੇਤੇ OSD ਨੂੰ ਇਨਾਮ ! ਸੰਗਰੂਰ ਤੋਂ ਟਿਕਟ, ਜਾਣੋ ਸੀਬੀਆਈ ਦੇ ਕਿਹੜੇ ਕੇਸ 'ਚ ਨਾਮਜ਼ਦ ਹੈ ਰਾਜਬੀਰ ਘੁੰਮਣ",
+     "url": "https://www.ptcnews.tv/news-in-punjabi/cm-mann-osd-rajbir-ghuman-gets-ticket-from-sangrur-4433139",
+     "source": "PTC News"
+    },
+    {
+     "title": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ 2027 ਲਈ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਵੱਲੋਂ 7 ਉਮੀਦਵਾਰਾਂ ਦਾ ਐਲਾਨ",
+     "url": "https://aimamedia.org/newsdetails.aspx?nid=887679",
+     "source": "AIMA Media"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 291
   }
  ]
 }
