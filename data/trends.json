@@ -1,252 +1,268 @@
 {
- "updatedAt": 1798157857425,
+ "updatedAt": 1798184543243,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "இந்தியா தேசிய கிரிக்கெட் அணி - இலங்கை தேசிய கிரிக்கெட் அணி",
-   "traffic": 2000,
-   "startedAt": 1798153800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRmbMSmykYdoEocps8ETQsvRrN6l5Zgt5xQE-giXW6z_lwP3B888ojlEZ29bE",
+   "title": "uzbekistan vs thailand",
+   "traffic": 5000,
+   "startedAt": 1798180800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjsXEZkYihVC6lfNWJ7O2AlyQIf7sFP4PhLhjLBDbRL3vsPpRKEm53st-0_NQ",
    "news": [
     {
-     "title": "வைபவ் சூர்யவன்ஷி - அபிஷேக் சர்மா: டி20 கிரிக்கெட்டின் ஆபத்தான அதிரடி ஜோடியா?",
-     "url": "https://www.bbc.com/tamil/articles/c6y994z93gzpo",
-     "source": "BBC"
+     "title": "THAI vs UZ, 3rd T20I, Uzbekistan tour of Thailand, 2026 - Commentary",
+     "url": "https://www.cricbuzz.com/live-cricket-scores/185812/thai-vs-uz-3rd-t20i-uzbekistan-tour-of-thailand-2026",
+     "source": "Cricbuzz"
     },
     {
-     "title": "இலங்கைக்கு எதிரான டி-20 தொடரை இந்தியா வென்றது",
-     "url": "https://www.dinamalar.com/news/india-tamil-news/ishan-kishans-half-century-india-won-the-t20i-series-against-sri-lanka/4412765",
-     "source": "Dinamalar"
+     "title": "1st T20I, Uzbekistan in Thailand T20I Series at Bangkok, Dec 23 2026",
+     "url": "https://www.espn.com/cricket/series/24938/scorecard/1568024/thailand-vs-uzbekistan-1st-t20i-24938",
+     "source": "ESPN"
     },
     {
-     "title": "சர்வதேச கிரிக்கெட்டில் 2000வது போட்டி.. இந்திய அணி வரலாற்று சாதனை.. உலக அளவில் 3வது அணி என பெருமை",
-     "url": "https://tamil.mykhel.com/cricket/india-playing-its-2000-international-cricket-match-became-3rd-team-in-the-history-129215.html",
-     "source": "myKhel tamil"
+     "title": "December 18, 2026: Sialkot Bisons vs Azad Jammu & Kashmir Jaguars Cricket Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/sialkot-bisons-vs-azad-jammu-kashmir-jaguars-dec-18-2026/",
+     "source": "Robinhood"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1775
+   "perHour": 4809
   },
   {
-   "title": "weather amritsar",
-   "traffic": 500,
-   "startedAt": 1798155600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2oWqXJODOPPZWgamXQEUimKMNO5-mGhFi0AjvokktGslhaMm9NTt84yJ_cE",
+   "title": "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி",
+   "traffic": 1000,
+   "startedAt": 1798182600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2lSLNwAde7dT1a3f-2hK-eQpKC3vAVSgUXFLcLLTrDOuc391TvyIersqoEk",
    "news": [
     {
-     "title": "Delhi dense fog: Flight cancellations mount as poor visibility affects air and road travel",
-     "url": "https://www.thehindu.com/videos/delhi-dense-fog-flight-cancellations-mount-as-poor-visibility-affects-air-and-road-travel/article71852565.ece",
-     "source": "The Hindu"
+     "title": "பாகிஸ்தான் சூப்பர் லீக்கில் இணையும் முன்னணி வீரர்கள் - ஐபிஎல் ஆதிக்கத்துக்கு சவால் விட முடியுமா?",
+     "url": "https://www.bbc.com/tamil/articles/crgj33dzjnw1o",
+     "source": "BBC"
     },
     {
-     "title": "Delhi disappears under thick fog as IMD sounds red alert, Safdarjung records zero visibility",
-     "url": "https://www.telegraphindia.com/india/delhi-disappears-under-thick-fog-as-imd-sounds-red-alert-safdarjung-records-zero-visibility/cid/2195907",
+     "title": "“எங்களுக்கும் பணம் கொடுங்கள்” - பிஎஸ்எல் அணிகளுக்கு ஹாரிஸ் ராப் கோரிக்கை",
+     "url": "https://www.dailythanthi.com/sports/cricket/give-us-money-as-well-haris-raufs-blunt-remark-on-pakistan-super-leagues-spending-spree",
+     "source": "Daily Thanthi"
+    },
+    {
+     "title": "பாபர் அசாம் என்ன தக்காளித் தொக்கா ? PSL-க்கு சொந்த நாட்டிலேயே எதிர்ப்பு: முன்னாள் வீரர் போர்க்குரல்!",
+     "url": "https://www.puthiyathalaimurai.com/sports/opposition-to-psl-in-its-own-home-countryformer-player-raises-his-voice-in-protest",
+     "source": "Puthiyathalaimurai"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1853
+  },
+  {
+   "title": "reality movie review telugu",
+   "traffic": 200,
+   "startedAt": 1798183800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR63lthkTrWs3-6fjCv_a2Y4MJRr237s4Cp3tGI6TflwOiSsxmWCyseZciokeE",
+   "news": [
+    {
+     "title": "Reality Review in Telugu: రియాలిటీ మూవీ రివ్యూ & రేటింగ్!",
+     "url": "https://telugu.filmyfocus.com/reality-movie-review-and-rating-in-telugu",
+     "source": "Filmy Focus"
+    },
+    {
+     "title": "Reality Movie Twitter Review: కిరణ్ అబ్బవరం 'రియాలిటీ' మూవీ ట్విట్టర్ రివ్యూ..",
+     "url": "https://telugu.oneindia.com/entertainment/kiranabbavaram-reality-movie-twitter-review-film-is-set-for-a-grand-release-on-december-25th-520673.html",
+     "source": "Oneindia Telugu"
+    },
+    {
+     "title": "భోజనాలు వడ్డించిన ‘రియాలిటీ’ చిత్రబృందం (ఫొటోలు)",
+     "url": "https://www.sakshi.com/photos/movies/reality-movie-team-serves-food-fans-2996513",
+     "source": "Sakshi"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "அஜித் குமார்",
+   "traffic": 200,
+   "startedAt": 1798183200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXKtxnLewwf9Jwzqz981I3GQr4-H3P1x96ByQvoVAOUwmNY_o0sYGcTLc9UgI",
+   "news": [
+    {
+     "title": "அஜித் காட்டும் அன்பு அலைமோதுகிறது: பார்த்திபன்",
+     "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/24/parthiban-post-ak-pic",
+     "source": "DinaMani"
+    },
+    {
+     "title": "Dare Devil படப்பிடிப்பில் அஜித் கைப்பட சமைத்துப் பரிமாறிய பிரியாணி: பார்த்திபன் நெகிழ்ச்சி",
+     "url": "https://www.maalaimalar.com/cinema/cinemanews/biryani-cooked-and-served-personally-by-ajith-on-the-sets-of-dare-devil-parthiban-touched-by-the-gesture",
+     "source": "Maalai Malar"
+    },
+    {
+     "title": "டேர்டெவில் அப்டேட் வந்தாச்சு...நாளை வெளியாகும் ஃபர்ஸ்ட் லுக்!",
+     "url": "https://tamil.abplive.com/entertainment/ajith-dare-devil-grey-first-look-tomorrow-suresh-chandra-x-post-282326",
+     "source": "ABP Nadu"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "investment fund",
+   "traffic": 200,
+   "startedAt": 1798182600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-nHwh2LK8ORoehRzOWxDLin-g-JsBvdMyD_-CkiCddFn1pjHq8sa5RUac78Y",
+   "news": [
+    {
+     "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Among Memory Makers, “NAND Might Be the Most at Risk” From China Chip Curbs. Sandisk Has Nowhere to Hide",
+     "url": "https://www.tikr.com/blog/among-memory-makers-nand-might-be-the-most-at-risk-from-china-chip-curbs-sandisk-has-nowhere-to-hide",
+     "source": "TIKR.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 371
+  },
+  {
+   "title": "நடிகர்",
+   "traffic": 200,
+   "startedAt": 1798182600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROWvLBF4dsvEoqlUvbywrVHtzgZcaawl3HmOQ0EbJDGVylQAbDsZxa0ybtrws",
+   "news": [
+    {
+     "title": "நடிகை கண்ணை பார்த்தே நடிக்க மாட்டாராம்.. கண்ட இடத்துல பார்த்து நடிச்ச நடிகர்.. கடுப்பான ஹீரோயின்?",
+     "url": "https://tamil.filmibeat.com/gossips/popular-actress-warns-her-co-actress-to-star-against-lustful-actor-188913.html",
+     "source": "Filmibeat Tamil"
+    },
+    {
+     "title": "நெக்ஸ்ட் சிஎம்..! பிரேம் குமார் - ஃபகத் ஃபாசிலின் அசரீரி டிரைலர்!",
+     "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/24/next-cm-prem-kumar-fahadh-faasils-asareeri-trailer",
+     "source": "DinaMani"
+    },
+    {
+     "title": "Fahadh Faasil | Sshivada | Premkumar | Asareeri Trailer Launch",
+     "url": "https://www.dinamalar.com/videos/shorts-reels/fahadh-faasil-sshivada-premkumar-asareeri-trailer-launch/77334",
+     "source": "Dinamalar"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 371
+  },
+  {
+   "title": "harry potter hbo series",
+   "traffic": 200,
+   "startedAt": 1798182600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfjMX8h9qggKPCx9b_PbNhGfoVXlJedUgkRVxXBXXySSVJaPiRMtCP8foa6AA",
+   "news": [
+    {
+     "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
+     "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
+     "source": "The Hollywood Reporter"
+    },
+    {
+     "title": "The magical - and gruelling - journey to find the next Daniel Radcliffe: ‘I think we stopped counting at 40,000’",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper",
+     "source": "The Guardian"
+    },
+    {
+     "title": "The Full Cast of HBO’s ‘Harry Potter’ Compared to the Actors from the Movies",
+     "url": "https://www.today.com/popculture/tv/harry-potter-hbo-series-cast-compared-to-movies-rcna616128",
+     "source": "TODAY.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 371
+  },
+  {
+   "title": "भारतीय वायुसेना",
+   "traffic": 200,
+   "startedAt": 1798182000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi1sLjNMHuNgMChNCdPvPcBjmS5-JLoHnft7ZVfwphyTnIQSfTFn8JPB80mk4",
+   "news": [
+    {
+     "title": "प्रो. डी के पाण्डेय का कॉलम: डिफेंस के क्षेत्र में भी हमारी \"आत्मनिर्भरता' अब लगातार बढ़ रही है",
+     "url": "https://www.bhaskar.com/g/opinion/news/india-defense-atmanirbhar-htt-40-trainer-aircraft-airforce-chennai-140080272.html",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "स्वदेशी विमान ‘अंकुर’ से शुरू होगी वायुसेना के नए पायलटों की उड़ान",
+     "url": "https://ddnews.gov.in/new-air-force-pilots-will-begin-their-flying-training-on-the-indigenous-ankur-aircraft/",
+     "source": "DD News"
+    },
+    {
+     "title": "वायु सेना प्रमुख बोले: 'संख्या नहीं, उड़ाने के लिए तैयार विमानों से मापी जाएगी सफलता', कंपनियों को क्या संदेश?",
+     "url": "https://www.amarujala.com/india-news/iaf-chief-says-success-will-be-measured-by-aircraft-ready-to-fly-not-numbers-message-to-companies-2026-12-23",
+     "source": "Amar Ujala"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 283
+  },
+  {
+   "title": "shaheen afridi",
+   "traffic": 200,
+   "startedAt": 1798182000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE5VdGhtJhaLjn8sj27GME_ElhDfXkIn5GOF8dFhw1Oy27-oFN9nCD03Ihwqo",
+   "news": [
+    {
+     "title": "PSL owners warned against ‘tall claims’ as Lahore co-owner says he’d pay Shaheen Afridi $8.4m if rules allow",
+     "url": "https://www.telegraphindia.com/sports/cricket/psl-owners-warned-against-tall-claims-as-lahore-co-owner-says-hed-pay-shaheen-afridi-8-4m-if-rules-allow/cid/2195998",
      "source": "Telegraph India"
     },
     {
-     "title": "Foggy Christmas Day For Delhi, Weather Body Issues Yellow Alert",
-     "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412",
-     "source": "NDTV"
+     "title": "PSL: Lahore Qalandars Owner Wants To Pay Shaheen Shah Afridi US$ 8.4 Million",
+     "url": "https://www.rediff.com/cricket/report/psl-lahore-qalandars-owner-wants-to-pay-shaheen-shah-afridi-us-84-million/20261224.htm",
+     "source": "Rediff.com"
+    },
+    {
+     "title": "PSL Team Ready To Pay Shaheen Afridi Rs 78 Crore Amid Salary Row, But Blames Board's 'Regulations'",
+     "url": "https://sports.ndtv.com/cricket/he-is-that-important-lahore-qalandars-ready-to-pay-shaheen-afridi-usd-8-4-million-12509114",
+     "source": "NDTV Sports"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 797
+   "perHour": 283
   },
   {
-   "title": "कृषि",
-   "traffic": 100,
-   "startedAt": 1798156200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzKwfdxUlJ9hIFg7J3lxRxWnBVdV62YRMLr13v1bSwfutEi0J9HdEMTfMw040",
-   "news": [
-    {
-     "title": "भारतीय कृषि: आत्मनिर्भरता से सतत् अनुकूलन की ओर",
-     "url": "https://www.drishtiias.com/hindi/daily-updates/daily-news-editorials/indian-agriculture-self-sufficiency-to-sustainable-resilience",
-     "source": "Drishti IAS"
-    },
-    {
-     "title": "किसान दिवस पर आधुनिक खेती की बारीकियों को बताया",
-     "url": "https://www.bhaskar.com/local/chhattisgarh/jashpur/news/on-farmer39s-day-the-nuances-of-modern-farming-were-explained-dbp-140079934.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "वैज्ञानिक खेती और मशरूम उत्पादन से बढ़ेगी किसानों की आमदनी : महाजन",
-     "url": "https://www.amarujala.com/jammu-and-kashmir/kathua/jammu-and-kashmir-news-kathua-news-c-201-1-knt1009-139771-2026-12-23",
-     "source": "Amar Ujala"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "அமைச்சர்",
-   "traffic": 100,
-   "startedAt": 1798155600000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 159
-  },
-  {
-   "title": "chandigarh weather",
-   "traffic": 100,
-   "startedAt": 1798155000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFWk1aI0K_L3Xuln9L0bpLvKRD5KqjbYRzIK225854WGOeNFxBYStGeyURgbc",
-   "news": [
-    {
-     "title": "Above-normal night temperatures in Haryana, Punjab",
-     "url": "https://theprint.in/india/above-normal-night-temperatures-in-haryana-punjab/3135261/",
-     "source": "ThePrint"
-    },
-    {
-     "title": "Fog in some parts of Haryana, Punjab; minimum temperatures hover above normal",
-     "url": "https://www.tribuneindia.com/news/haryana/fog-in-some-parts-of-haryana-punjab-minimum-temperatures-hover-above-normal/",
-     "source": "The Tribune"
-    },
-    {
-     "title": "Ludhiana coldest in Indian plains at 3.6°C; IMD forecasts rain in Punjab, Haryana and heavy snowfall in Kashmir",
-     "url": "https://www.uniindia.com/north-india/ludhiana-coldest-in-indian-plains-at-36c-imd-forecasts-rain-in-punjab-haryana-and-heavy-snowfall-in/281041",
-     "source": "United News of India"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 126
-  },
-  {
-   "title": "weather jammu",
+   "title": "கனரா வங்கி",
    "traffic": 200,
-   "startedAt": 1798152000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-8P5_8_700HmaCPYb6Gd7I9VgfSe1E60LmkTavASqT63ZynUtulpreeoYxXo",
+   "startedAt": 1798180800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJB4WTLspveT3pdxeVTSOspuNCqil85M86b8aAleYT8waz6iizt3rULQ00S1g",
    "news": [
     {
-     "title": "Div Com reviews arrangements in view of adverse weather forecast",
-     "url": "https://www.dailyexcelsior.com/div-com-reviews-arrangements-in-view-of-adverse-weather-forecast/",
-     "source": "Daily Excelsior"
+     "title": "ஜனவரி 1 முதல் கனரா வங்கி, பேங்க் ஆப் இந்தியா விதிகளில் மாற்றம் - வாடிக்கையாளர்கள் கவனத்திற்கு!",
+     "url": "https://www.dailythanthi.com/news/sirappukatturaigal/changes-to-rules-at-canara-bank-and-bank-of-india-effective-january-1-attention-customers",
+     "source": "Daily Thanthi"
     },
     {
-     "title": "DC Ramban conducts surprise late-night inspection of 24×7 Control Room",
-     "url": "https://www.jammulinksnews.com/dc-ramban-conducts-surprise-late-night-inspection-of-24x7-control-room/",
-     "source": "Jammu Links News"
+     "title": "வங்கி வாடிக்கையாளர்களுக்கு முக்கிய செய்தி: ஜனவரி 1 முதல் காசோலை விதிகளில் அதிரடி மாற்றம்!",
+     "url": "https://www.maalaimalar.com/news/national/bank-customers-cheque-changes-jan-1",
+     "source": "Maalai Malar"
     },
     {
-     "title": "DDC Reasi reviews preparedness ahead of adverse weather forecast",
-     "url": "https://www.jammulinksnews.com/ddc-reasi-reviews-preparedness-ahead-of-adverse-weather-forecast/",
-     "source": "Jammu Links News"
+     "title": "ஆக்ஸிஸ், HDFC கிரெடிட் கார்டு யூஸ் பண்றீங்களா? ஜனவரி 1 முதல் புது ரூல்ஸ் வருது!",
+     "url": "https://tamil.goodreturns.in/news/credit-card-users-alert-5-banks-revising-fees-rewards-and-benefits-from-january-2027-086299.html",
+     "source": "Goodreturns Tamil"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 123
-  },
-  {
-   "title": "सूर्यकुमार यादव",
-   "traffic": 100,
-   "startedAt": 1798154400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAtWkNF3krMkwubLcmzZ2_yPgsyvuNIbdXR4flN0nxP39j7IlO9RHGzNZhBKA",
-   "news": [
-    {
-     "title": "सूर्यकुमार को क्यों हटाया गया?: अगरकर ने खोला राज, बताया क्यों टी20 विश्वकप जीतने के बावजूद लिया गया फैसला",
-     "url": "https://www.amarujala.com/cricket/cricket-news/ajit-agarkar-says-removing-suryakumar-yadav-as-t20i-captain-after-world-cup-win-was-tough-decision-2026-12-24",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "अगरकर बोले- 2028 वर्ल्ड कप के लिए सूर्या को हटाया: चीफ सिलेक्टर का सबसे मुश्किल फैसला; चैंपियन कप्तान टीम स...",
-     "url": "https://www.bhaskar.com/sports/cricket/news/ajit-agarkar-statement-suryakumar-yadav-t20-captaincy-decision-140089085.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "सूर्यकुमार यादव को निकालना सबसे कठिन फैसला, अजीत अगरकर ने सीने का बोझ उतार दिया, बिना डरे सबकुछ बोल गए",
-     "url": "https://hindi.news18.com/cricket/suryakumar-yadav-decision-was-tough-call-of-my-tenure-admits-ex-chief-selector-ajit-agarkar-during-ind-vs-sl-11083195.html",
-     "source": "News18 Hindi"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 104
-  },
-  {
-   "title": "t",
-   "traffic": 100,
-   "startedAt": 1798152600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSHIpXz-VFIPeF4yWy-pmhYgd04FWMIPdwk-CEQBzRBBpWDbn3TJoZ-eUINIA",
-   "news": [
-    {
-     "title": "6 Classic Anime Movies That Aren't as Good as You Remember",
-     "url": "https://www.cbr.com/classic-anime-movies-not-good-nostalgia/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Andy Reid knows how hard it will be for Patrick Mahomes against the 49ers",
-     "url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/24/andy-reid-knows-how-hard-it-will-be-for-patrick-mahomes-against-the-49ers.html",
-     "source": "MARCA"
-    },
-    {
-     "title": "Morning Report: Shanahan Previews Matchup Against Chiefs, Roster Moves 🗞️",
-     "url": "https://www.49ers.com/news/morning-reports/morning-report-shanahan-previews-matchup-against-chiefs-roster-moves",
-     "source": "San Francisco 49ers"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 68
-  },
-  {
-   "title": "jake paul vs cedric doumbe",
-   "traffic": 200,
-   "startedAt": 1798147200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQ0fRj6RHi6o-HpgTXEjjPBFdLI_FqMm85xDRjAoVR29taCua15d0h1qRxbE",
-   "news": [
-    {
-     "title": "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
-     "url": "https://www.espn.in/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis",
-     "source": "ESPN India"
-    },
-    {
-     "title": "Doumbe charges Paul at chaotic weigh-in",
-     "url": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
-     "source": "BBC"
-    },
-    {
-     "title": "Jake Paul vs. Cedric Doumbe live stream online",
-     "url": "https://www.mmafighting.com/boxing/527814/jake-paul-vs-cedric-doumbe-live-stream-online",
-     "source": "MMA Fighting"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 68
-  },
-  {
-   "title": "natale",
-   "traffic": 100,
-   "startedAt": 1798148400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqDnzd9PkgA9H_koS3cKVBPK_U9cFlHzpoQuVsq1RpZbApRogG2C6ZICOJxqw",
-   "news": [
-    {
-     "title": "Il Papa: nel Natale Dio soccorre l'umanità impotente davanti alle ingiustizie",
-     "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-messa-notte-natale.html",
-     "source": "Vatican News"
-    },
-    {
-     "title": "Licensable picture: Religione: Papa Leone XIV presiede la Messa della Vigilia di Natale",
-     "url": "https://www.reutersconnect.com/item/religione-papa-leone-xiv-presiede-la-messa-della-vigilia-di-natale/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSUVIVlY",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Leone XIV: “Guerre e invasioni minacciano la pace e la libertà. Umanità ferita”",
-     "url": "https://www.lastampa.it/esteri/2026/12/24/news/leone_xiv_guerre_e_invasioni_minacciano_la_pace_e_la_liberta_umanita_ferita-15836337/",
-     "source": "La Stampa"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 38
+   "perHour": 192
   }
  ]
 }
