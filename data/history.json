@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "india national cricket team": {
-   "traffic": 5000,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "vaibhav suryavanshi": {
-   "traffic": 500,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "পেনশন": {
-   "traffic": 200,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "રોકાણ": {
-   "traffic": 200,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "ಅಧಿಕಾರಿ": {
-   "traffic": 200,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "live cricket scores": {
-   "traffic": 200,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "ऋतिक रोशन": {
-   "traffic": 200,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119600000,
-   "status": "new",
-   "from": null
-  },
-  "भारत बनाम श्रीलंका": {
-   "traffic": 20000,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119000000,
-   "status": "new",
-   "from": null
-  },
-  "hotstar": {
-   "traffic": 20000,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119000000,
-   "status": "new",
-   "from": null
-  },
-  "काजी तौकीर": {
-   "traffic": 500,
-   "lastSeen": 1798120639318,
-   "grewAt": 1798119000000,
-   "status": "new",
-   "from": null
-  },
   "gavaskar": {
    "traffic": 100,
    "lastSeen": 1798142388091,
@@ -278,6 +208,76 @@
    "traffic": 200,
    "lastSeen": 1798184543243,
    "grewAt": 1798180800000,
+   "status": "new",
+   "from": null
+  },
+  "यातायात": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798212600000,
+   "status": "new",
+   "from": null
+  },
+  "कल का मौसम": {
+   "traffic": 500000,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798211400000,
+   "status": "new",
+   "from": null
+  },
+  "weather tomorrow": {
+   "traffic": 200000,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798211400000,
+   "status": "new",
+   "from": null
+  },
+  "वंदे भारत": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798211400000,
+   "status": "new",
+   "from": null
+  },
+  "बस": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798211400000,
+   "status": "new",
+   "from": null
+  },
+  "केएल राहुल": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798210800000,
+   "status": "new",
+   "from": null
+  },
+  "আনন্দবাজার পত্রিকা": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798210800000,
+   "status": "new",
+   "from": null
+  },
+  "sajana sajeevan cricketer": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798210800000,
+   "status": "new",
+   "from": null
+  },
+  "ట్రాఫిక్": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798210800000,
+   "status": "new",
+   "from": null
+  },
+  "మమితా బైజు": {
+   "traffic": 200,
+   "lastSeen": 1798213524798,
+   "grewAt": 1798210200000,
    "status": "new",
    "from": null
   }
