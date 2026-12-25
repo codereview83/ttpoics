@@ -1,268 +1,263 @@
 {
- "updatedAt": 1798213524798,
+ "updatedAt": 1798233638617,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "कल का मौसम",
-   "traffic": 500000,
-   "startedAt": 1798211400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSag9x68agY5hW4rt78O6d_szN5VHW_P50Wj6g6m-3g0sUcV_GY2Lfwm9z--UY",
+   "title": "punjab congress candidates",
+   "traffic": 1000,
+   "startedAt": 1798229400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAICQXlktfuZyGd67bEFQu_vEz9EjGvhEOLt5xLKhpQjc8JP8RDnLAj8aUBUg",
    "news": [
     {
-     "title": "यूपी में ठंड का ट्रिपल अटैक! कोहरा-बारिश और शीतलहर, कल से 4 दिन बिगड़ेगा मौसम",
-     "url": "https://navbharatlive.com/uttar-pradesh/lucknow/up-weather-alert-rain-thunderstorm-dense-fog-cold-wave-rhv05",
-     "source": "Navbharat Live"
-    },
-    {
-     "title": "उत्तर भारत के कई राज्यों में घने कोहरे ने बढ़ाई परेशानी",
-     "url": "https://www.bbc.com/hindi/watch/cwe88d31pjnyo",
-     "source": "BBC"
-    },
-    {
-     "title": "दिल्ली-एनसीआर में 28 से 30 दिसंबर तक घने कोहरे का अलर्ट, ठंड और बारिश की भी संभावना",
-     "url": "https://www.aajtak.in/short-videos/video/heavy-fog-alert-issued-for-delhi-ncr-and-north-india-from-december-28-to-30-ytvd-2730755-2026-12-25",
-     "source": "AajTak"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 847139
-  },
-  {
-   "title": "weather tomorrow",
-   "traffic": 200000,
-   "startedAt": 1798211400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoLoXp5Cn568xluyEMLFZHXmv8Ijq0AZl64bBCrJO2ANGXWqlHnQ8sSssny7U",
-   "news": [
-    {
-     "title": "Weather today, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forecast",
-     "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-december-25-heavy-rain-snowfall-and-hailstorm-alert-in-several-states-check-imd-forecast/articleshow/137020742.cms",
-     "source": "The Economic Times"
-    },
-    {
-     "title": "Wet spell ahead: PAU advises farmers not to irrigate fields | Hindustan Times",
-     "url": "https://www.hindustantimes.com/cities/chandigarh-news/wet-spell-ahead-pau-advises-farmers-not-to-irrigate-fields-101798132753540.html",
-     "source": "Hindustan Times"
-    },
-    {
-     "title": "Delhi-NCR rain update: Hailstorm warning for Rajasthan, IMD forecasts showers in UP, Himachal",
-     "url": "https://www.theweek.in/news/india/2026/12/24/delhi-ncr-rain-update-hailstorm-rajasthan-imd-forecasts-showers-in-up.html",
-     "source": "The Week"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 338856
-  },
-  {
-   "title": "यातायात",
-   "traffic": 200,
-   "startedAt": 1798212600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_6ahebzS9pIzJZlrtjggFAi-2ReXw6Xdj9zEms4bHrXtsIDyc9C9So-apLv4",
-   "news": [
-    {
-     "title": "हापुड़ पुलिस ने 868 वाहनों की जांच की: 96 के चालान काटे, 48 हजार रुपए का जुर्माना लगाया और एक वाहन सीज किया",
-     "url": "https://www.bhaskar.com/local/uttar-pradesh/hapud/dhaulana/news/hapur-police-vehicle-checking-drive-challan-fine-traffic-rules-140088834.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "हापुड़ में यातायात नियमों का उल्लंघन करने वालों की खैर नहीं, पुलिस का सख्त एक्शन; कटे कई ड्राइवरों के चालान",
-     "url": "https://www.jagran.com/uttar-pradesh/hapur-city-hapur-police-cracks-down-on-traffic-violators-96-challaned-40480299.html",
-     "source": "Jagran"
-    },
-    {
-     "title": "868 वाहनों की जांच की, 96 वाहनों के काटे चालान",
-     "url": "https://www.livehindustan.com/uttar-pradesh/hapur/traffic-police-check-868-vehicles-issue-96-challans-in-madhuban-district-201798200905946.html",
-     "source": "Hindustan"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "वंदे भारत",
-   "traffic": 200,
-   "startedAt": 1798211400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlESe88bASg05uQVQVZt8wWXlLIIehi91suUoKo30KHT4p6biS2wcJKANSqLo",
-   "news": [
-    {
-     "title": "संसद में वंदे भारत ट्रेन को लेकर सवाल, रेल मंत्री ने दिया पाकिस्तान का उदाहरण!",
-     "url": "https://www.aajtak.in/business/utility/story/ashwini-vaishnaw-says-train-fares-lower-than-pakistan-other-countries-vande-bharat-tuta-dskc-2729729-2026-12-24",
-     "source": "AajTak"
-    },
-    {
-     "title": "वंदे भारत ट्रेनों को मिलने जा रहा है नया लुक | 1,920 कोच बनाएगी किनेट | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%9F-%E0%A4%B0-%E0%A4%A8---%E0%A4%95--%E0%A4%AE-%E0%A4%B2%E0%A4%A8--%E0%A4%9C--%E0%A4%B0%E0%A4%B9--%E0%A4%B9--%E0%A4%A8%E0%A4%AF--%E0%A4%B2-%E0%A4%95-1798026423525",
-     "source": "Inshorts"
-    },
-    {
-     "title": "वंदे भारत एसी चेयर कार: एक किलोमीटर के सफर पर सिर्फ 2.19 रुपये खर्च, सरकार ने संसद में बताया पूरा गणित",
-     "url": "https://www.amarujala.com/india-news/vande-bharat-ac-chair-car-per-kilometer-travel-cost-rail-minister-presented-full-breakdown-in-parliament-2026-12-23",
-     "source": "Amar Ujala"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 339
-  },
-  {
-   "title": "बस",
-   "traffic": 200,
-   "startedAt": 1798211400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_HnYc604Ed6PkCpeODnJsOeQbVPzzBnQ-rewbJ63BeInTSL_3n498Q-c4Kog",
-   "news": [
-    {
-     "title": "जयपुर के चौमूं में रोडवेज-बस में लगी आग, सवारियां कूदीं: कार से टकराने के बाद ट्रांसफार्मर में घुसी; एक युव...",
-     "url": "https://www.bhaskar.com/local/rajasthan/jaipur/chomu/news/jaipur-chomu-roadways-bus-accident-transformer-fire-death-update-140098068.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "Jaipur Bus Fire Incident : चौमूं में रोडवेज बस कार से टक्कर के बाद ट्रांसफार्मर से भिड़ी, दौड़ा करंट...तीन की जिंदा जलने से मौत",
-     "url": "https://www.etvbharat.com/hi/bharat/jaipur-bus-fire-incident-several-died-and-injured-in-chomu-electric-current-surged-after-collision-with-car-rjn26122505874",
-     "source": "ETV Bharat"
-    },
-    {
-     "title": "जयपुर के चौमूं में बड़ा हादसा: रोडवेज बस बनी आग का गोला, 3-4 लोगों के जिंदा जलने की आशंका",
-     "url": "https://www.patrika.com/jaipur-news/jaipur-chaumun-bus-car-accident-fire-deaths-21311773",
-     "source": "Patrika News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 339
-  },
-  {
-   "title": "केएल राहुल",
-   "traffic": 200,
-   "startedAt": 1798210800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuNz6IG5Wx1g5BYnt4hb2Y5ygCRWsIrYv6kthd4-3EDVOATq023axSzg2yZlo",
-   "news": [
-    {
-     "title": "वैभव सूर्यवंशी की बढ़ सकती है मुश्किल, हर बार भयंकर तूफान और फिर अचानक सन्नाटा",
-     "url": "https://www.indiatv.in/sports/cricket/vaibhav-sooryavanshi-could-face-mounting-challenges-intense-storms-and-sudden-silence-2026-12-25-1261475",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "मारा रे मारा... बाउंसर से डरा रहा था गेंदबाज, वैभव सूर्यवंशी ने छक्का उड़ाकर अगली ही गेंद में दिखाई औकात",
-     "url": "https://hindi.news18.com/cricket/vaibhav-sooryavanshi-hits-chameera-for-the-six-in-slower-ball-but-caught-out-on-11-ball-26-run-11082838.html",
-     "source": "News18 Hindi"
-    },
-    {
-     "title": "Opinion: स्ट्राइक रेट तो 192 का, 12 मैचों में दो ही फिफ्टी, वैभव सूर्यवंशी इंटरनेशनल क्रिकेट में क्यों बड़ी पारी नहीं खेल पा रहे?",
-     "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/opinion-vaibhav-sooryavanshi-t20i-strike-rate-192-two-fifties-over-aggressive-batting/articleshow/137043815.cms",
-     "source": "Navbharat Times"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 264
-  },
-  {
-   "title": "আনন্দবাজার পত্রিকা",
-   "traffic": 200,
-   "startedAt": 1798210800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAxF8kj0yyvJJzMN7IH0wBdZn4Si8SDUzM_ZVxSj8U70nfeEtPc1YyGj7mCNU",
-   "news": [
-    {
-     "title": "ভারত থেকে কী বিমান আসছে, যাত্রী কারা? নজর রাখছে ঢাকা, হাসিনার দেশে ফেরার ঘোষণায় বাড়তি সতর্কতা বিমানবন্দরেও",
-     "url": "https://www.anandabazar.com/world/security-in-bangladesh-airports-tightened-amid-sheikh-hasinas-return-rumour-dgtl/cid/1735428",
-     "source": "Anandabazar Patrika"
-    },
-    {
-     "title": "২৭ ডিসেম্বর পেট্রাপোল-বেনাপোল দিয়ে ফিরবেন হাসিনা, আগেই জানিয়েছিল দ্য ওয়াল",
-     "url": "https://www.thewall.in/bangladesh/hasina-will-return-via-petrapole-benapole-on-december-27-hold-press-conference-previously-reported-by-the-wall/tid/212702",
-     "source": "TheWall"
-    },
-    {
-     "title": "Sheikh Hasina : শেখ হাসিনার প্রত্যর্পণ চেয়েছে বাংলাদেশ, ভারত স্পষ্ট বলল...",
-     "url": "https://bengali.abplive.com/news/mea-spokesperson-randhir-jaiswal-comments-on-bangladesh-s-request-for-the-extradition-of-former-prime-minister-sheikh-hasina-1202845",
-     "source": "ABP Ananda"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 264
-  },
-  {
-   "title": "sajana sajeevan cricketer",
-   "traffic": 200,
-   "startedAt": 1798210800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMcBqYH4tsjB8fnIhnuQtjtWOBt00EZmBhI8Akvg0FB-9qdiMyjFxAHh0izNM",
-   "news": [
-    {
-     "title": "Sajana and the art of keeping it tight",
-     "url": "https://www.thehindu.com/sport/cricket/sajana-and-the-art-of-keeping-it-tight/article71854319.ece",
+     "title": "Congress releases first list of 51 candidates for Punjab Assembly polls",
+     "url": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
      "source": "The Hindu"
     },
     {
-     "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
-     "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
-     "source": "The New Indian Express"
+     "title": "In first list, Cong bets on several sitting MLAs, party veterans in Punjab",
+     "url": "https://theprint.in/india/in-first-list-cong-bets-on-several-sitting-mlas-party-veterans-in-punjab/3136704/",
+     "source": "ThePrint"
     },
     {
-     "title": "Sajeevan Sajana scripts List A history with nine maiden overs and hat-trick in Keralam's big win",
-     "url": "https://www.aninews.in/news/sports/cricket/sajeevan-sajana-scripts-list-a-history-with-nine-maiden-overs-and-hat-trick-in-keralams-big-win20261224013857/",
-     "source": "ANI News"
+     "title": "Om Parkash Soni, Malvika Sood among Congress’s first 51 candidates for Punjab polls",
+     "url": "https://www.telegraphindia.com/india/om-parkash-soni-malvika-sood-among-congresss-first-51-candidates-for-punjab-polls/cid/2196124",
+     "source": "Telegraph India"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 264
+   "perHour": 849
   },
   {
-   "title": "ట్రాఫిక్",
-   "traffic": 200,
-   "startedAt": 1798210800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEwd3o4gAbvCBCZRvwalw_r1sswafRV7zjgSyHHJXuiyRYrvwB28VaiVrU9o0",
+   "title": "epfo provident fund amnesty extension",
+   "traffic": 1000,
+   "startedAt": 1798227000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLtbZhXdoUluOpiUb8gYHSWWjbv6NInAAtTRwaP0yORckG9ACJzyVIZeKkN38",
    "news": [
     {
-     "title": "Traffic Challan: ట్రాఫిక్‌ నిబంధనలు పదే పదే ఉల్లంఘిస్తే.. డ్రైవింగ్‌ లైసెన్స్‌ రద్దే",
-     "url": "https://www.eenadu.net/telugu-news/india/repeat-traffic-offenders-may-face-cancellation-of-driving-licences-under-revised-motor-vehicles-act/0701/126235457",
-     "source": "Eenadu"
+     "title": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
+     "url": "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html",
+     "source": "Livemint"
     },
     {
-     "title": "ఇక ట్రాఫిక్ చలాన్ కడితే సరిపోదు.. పెనాల్టీ పాయింట్ల కళ్లెం!",
-     "url": "https://telugu.oneindia.com/news/india/too-many-traffic-challan-could-cost-your-driving-licence-under-centres-new-penalty-points-rules-bil-520767.html",
-     "source": "Oneindia Telugu"
+     "title": "Deadline extended for a PF-related scheme! Now, there's time until June 2027-who stands to benefit?",
+     "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/deadline+extended+for+a+pfrelated+scheme+now+theres+time+until+june+2027who+stands+to+benefit-newsid-n737715372",
+     "source": "Dailyhunt"
     },
     {
-     "title": "Traffic Rules: వాహనదారులకు కేంద్రం బిగ్ షాక్.. పదేపదే చలాన్లు పడితే డ్రైవింగ్ లైసెన్స్‌ రద్దు? కేంద్ర కొత్త రూల్స్!",
-     "url": "https://telugu.news18.com/news/business/motor-vehicle-amendment-bill-traffic-penalty-points-driving-licence-new-rules-india-kb-ws-kn-3287495.html",
-     "source": "News18 Telugu"
+     "title": "Govt gives employers six more months to regularise provident fund trusts",
+     "url": "https://cfo.economictimes.indiatimes.com/news/governance-risk-compliance/govt-gives-employers-six-more-months-to-regularise-provident-fund-trusts/137014081",
+     "source": "cfo.economictimes.indiatimes.com"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 264
+   "perHour": 542
   },
   {
-   "title": "మమితా బైజు",
-   "traffic": 200,
-   "startedAt": 1798210200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7lUTNLyDT2m_lqX9CY22GaCFx15lYS1zu9QInrOuaFnXOaXGbdFRVgR1wiXg",
+   "title": "celtics vs heat",
+   "traffic": 500,
+   "startedAt": 1798226400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyPtTLTAH2DKQUMNvxsiBc-gDmxihdT42_AfcapN4hQ90f7UT3eeBRobv7BZ4",
    "news": [
     {
-     "title": "Vishnu Vishal Mamitha Baiju: ‘రెండు ఆకాశాలు’.. మమిత ఆ మార్కుని చేరుకోవాలని కోరుకుంటున్నా: విష్ణు విశాల్‌",
-     "url": "https://www.eenadu.net/telugu-news/movies/vishnu-vishal-hopes-rendu-aakashalu-earns-rs-80-crore-says-it-could-help-mamitha-cross-rs-1000-crore/0201/126235409",
-     "source": "Eenadu"
+     "title": "Giannis And Jayson Tatum Headline Heat-Celtics Christmas Battle As Fans Revive 'Best Rivalry In Sports' Debate",
+     "url": "https://sports.ndtv.com/us/nba/giannis-and-jayson-tatum-headline-heat-celtics-christmas-battle-as-fans-revive-best-rivalry-in-sports-debate-12511378",
+     "source": "NDTV Sports"
     },
     {
-     "title": "Rendu Aakashalu: మమితా బైజు, విష్ణు విశాల్ ప్రేమకథ ఎలా ఉందంటే..",
-     "url": "https://www.chitrajyothy.com/2026/film-reviews/mamitha-baiju-rendu-aakashalu-movie-review-avm-78479.html",
-     "source": "Chitrajyothy"
+     "title": "Heat looking to bounce back against Celtics, continue its Christmas success",
+     "url": "https://www.pressreader.com/usa/miami-herald/20261225/281762751404926",
+     "source": "PressReader"
     },
     {
-     "title": "Rendu Aakashalu | ‘రెండు ఆకాశాలు’ రివ్యూ.. విభిన్న కాలాల్లో సాగే ప్రేమకథ.. ఎలా ఉందంటే?",
-     "url": "https://www.ntnews.com/cinema/rendu-aakashalu-review-mamitha-baiju-shines-in-a-slow-paced-fantasy-drama-2593362",
-     "source": "Namasthe Telangana"
+     "title": "Erik Spoelstra needs more than luck to keep his perfect Christmas Day streak alive",
+     "url": "https://allucanheat.com/erik-spoelstra-needs-more-than-luck-to-keep-his-perfect-christmas-day-streak-alive",
+     "source": "All U Can Heat"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 217
+   "perHour": 249
+  },
+  {
+   "title": "last christmas",
+   "traffic": 200,
+   "startedAt": 1798230600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmguhKnrcp0i4PKzdhFYd-v76pGfc6TGO1HEhHr66iIAf2yhva_x2jWOrHXU0",
+   "news": [
+    {
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "url": "https://www.bbc.com/news/articles/cqy778zkn448o",
+     "source": "BBC"
+    },
+    {
+     "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+     "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+     "source": "The Guardian"
+    },
+    {
+     "title": "EXCLUSIVE: These Are the Most Streamed Holiday Songs of 2026 on Spotify",
+     "url": "https://www.today.com/popculture/music/spotify-top-holiday-songs-2026-rcna616279",
+     "source": "TODAY.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 237
+  },
+  {
+   "title": "werwulf",
+   "traffic": 200,
+   "startedAt": 1798227600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsohbagskTtxBruM82bZCVPN_UtZa02Mu1oa7IiTetdOtU126xybZa9VUv3s",
+   "news": [
+    {
+     "title": "‘Werwulf’ Review: Death and Destruction in Medieval England",
+     "url": "https://www.nytimes.com/2026/12/23/movies/werwulf-review.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The Vile Misery of WERWULF Is Exactly Why You Should See It",
+     "url": "https://www.fangoria.com/werwulf-misery-robert-eggers-true-power/",
+     "source": "Fangoria"
+    },
+    {
+     "title": "His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.",
+     "url": "https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html",
+     "source": "Slate"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 119
+  },
+  {
+   "title": "नसीरुद्दीन शाह",
+   "traffic": 200,
+   "startedAt": 1798227600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4Do9XNwpenoc5IKHmzPfxN0PYgcPIzumgksuax1ASuQwA97whYSpkbRaKbdk",
+   "news": [
+    {
+     "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर बयान से बढ़े विवाद के बीच लिखा, 'सर काटते थे कभी शहंशाह...', माफ़ी की मांग पर क्या कहा?",
+     "url": "https://www.bbc.com/hindi/articles/cqvggmm9eyg3o",
+     "source": "BBC"
+    },
+    {
+     "title": "Ram Gopal Varma on Dhurandhar: 'धुरंधर से असल में क्या सीखा', राम गोपाल वर्मा ने शाहरुख खान की 'किंग' पर कसा तंज? पोस्ट वायरल",
+     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/ram-gopal-varma-takes-a-dig-at-siddharth-anand-shah-rukh-khan-king-praises-aditya-dhar-dhurandhar-tmovg-dskc-2730964-2026-12-25",
+     "source": "AajTak"
+    },
+    {
+     "title": "प्रोपेगेंडा फिल्में 1930 के जर्मनी की याद दिलाती है: नसीरुद्दीन शाह | Tap to know more | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%A8%E0%A4%B8-%E0%A4%B0-%E0%A4%A6-%E0%A4%A6-%E0%A4%A8-%E0%A4%B6-%E0%A4%B9-%E0%A4%A8--%E0%A4%95%E0%A4%B0%E0%A4%A3-%E0%A4%9C-%E0%A4%B9%E0%A4%B0-%E0%A4%95--%E0%A4%AC%E0%A4%A4-%E0%A4%AF---%E0%A4%AE%E0%A4%B8%E0%A4%96%E0%A4%B0----%E0%A4%AE-%E0%A4%AB--%E0%A4%B8--%E0%A4%87%E0%A4%A8%E0%A4%95-%E0%A4%B0-1798193778182",
+     "source": "Inshorts"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 119
+  },
+  {
+   "title": "ajay singh spicejet",
+   "traffic": 100,
+   "startedAt": 1798230600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8ZoddnAboQA7NQqp74P4P9JkYYzffM44fjy0KPfBq1ri74gSaPVYdmjf7g4M",
+   "news": [
+    {
+     "title": "No payment, no space: AAI tells cash-strapped SpiceJet to vacate several airport offices",
+     "url": "https://www.telegraphindia.com/business/no-payment-no-space-aai-tells-cash-strapped-spicejet-to-vacate-several-airport-offices/cid/2196118",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
+     "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648",
+     "source": "NDTV"
+    },
+    {
+     "title": "SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices",
+     "url": "https://www.business-standard.com/industry/aviation/spicejet-faces-fresh-trouble-as-aai-asks-airline-to-vacate-airport-offices-126122500177_1.html",
+     "source": "Business Standard"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 118
+  },
+  {
+   "title": "nfl",
+   "traffic": 100,
+   "startedAt": 1798230000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy_k-or9mEcy0zMvNpaAjIJlaBXOIBS1nqq3NKCwY6Hbd9fFkQzfyrgikB14",
+   "news": [
+    {
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season",
+     "url": "https://advertiser-tribune.com/news/1757041/4-divisions-decided-and-14-teams-eliminated-with-3-weeks-to-play-in-nfl-season/",
+     "source": "Advertiser-Tribune"
+    },
+    {
+     "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
+     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
+     "source": "NFL.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 99
+  },
+  {
+   "title": "nishikant dubey",
+   "traffic": 200,
+   "startedAt": 1798226400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFLiu2HV8lVw6j5_lmkPoYuU5vc-Ph_fbyvlfEMNQs0k5aTiUEz2fh7OxaSYI",
+   "news": [
+    {
+     "title": "'Muslim Commissioner' Remark Against Ex-CEC SY Quraishi: Delhi Court Refuses To Order FIR Against BJP MP...",
+     "url": "https://www.livelaw.in/news-updates/delhi-court-dismisses-harsh-manders-plea-seeking-fir-against-bjp-mp-nishikant-dubey-over-remarks-on-former-cec-sy-quraishi-564037",
+     "source": "Live Law"
+    },
+    {
+     "title": "Calling ex-CEC SY Quraishi \"Muslim Commissioner\" not hate speech: Delhi court refuses FIR against BJP's Nishikant Dubey",
+     "url": "https://www.barandbench.com/news/calling-ex-cec-sy-quraishi-muslim-commissioner-not-hate-speech-delhi-court-refuses-fir-against-bjps-nishikant-dubey",
+     "source": "Bar and Bench"
+    },
+    {
+     "title": "Court dismisses complaint seeking FIR against Nishikant Dubey over ‘provocative’ remarks on ex-CEC",
+     "url": "https://theprint.in/india/court-dismisses-complaint-seeking-fir-against-nishikant-dubey-over-provocative-remarks-on-ex-cec/3135760/",
+     "source": "ThePrint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 99
+  },
+  {
+   "title": "tubi",
+   "traffic": 100,
+   "startedAt": 1798228800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XYn9iHBEvgTv3zoZ_tEk7F84m8Vr6hf30dpziPj7yCT5JPZKDSSOBSY_2U0",
+   "news": [
+    {
+     "title": "Stephen Chow's kung fu masterpiece is about to disappear from streaming",
+     "url": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
+     "source": "Polygon.com"
+    },
+    {
+     "title": "2BYG Announces 'Young & Gifted' Docuseries Premiering on Tubi",
+     "url": "https://theconcertchronicles.com/2026/12/24/2byg-brings-its-story-to-the-big-screen-in-new-tubi-series-young-gifted/",
+     "source": "The Concert Chronicles"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 74
   }
  ]
 }

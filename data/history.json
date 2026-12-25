@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "gavaskar": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798141200000,
-   "status": "new",
-   "from": null
-  },
-  "bank of india": {
-   "traffic": 500,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140600000,
-   "status": "new",
-   "from": null
-  },
-  "karan johar": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140600000,
-   "status": "new",
-   "from": null
-  },
-  "christmas carols": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140600000,
-   "status": "new",
-   "from": null
-  },
-  "sec": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140600000,
-   "status": "new",
-   "from": null
-  },
-  "merry christmas wishes 2026": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140600000,
-   "status": "new",
-   "from": null
-  },
-  "shimla weather": {
-   "traffic": 500,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798140000000,
-   "status": "new",
-   "from": null
-  },
-  "ক্রিসমাস": {
-   "traffic": 200,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798139400000,
-   "status": "new",
-   "from": null
-  },
-  "instagram video": {
-   "traffic": 200,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798139400000,
-   "status": "new",
-   "from": null
-  },
-  "vrushakarma ott release": {
-   "traffic": 100,
-   "lastSeen": 1798142388091,
-   "grewAt": 1798139400000,
-   "status": "new",
-   "from": null
-  },
   "कृषि": {
    "traffic": 100,
    "lastSeen": 1798157857425,
@@ -278,6 +208,76 @@
    "traffic": 200,
    "lastSeen": 1798213524798,
    "grewAt": 1798210200000,
+   "status": "new",
+   "from": null
+  },
+  "ajay singh spicejet": {
+   "traffic": 100,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798230600000,
+   "status": "new",
+   "from": null
+  },
+  "last christmas": {
+   "traffic": 200,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798230600000,
+   "status": "new",
+   "from": null
+  },
+  "nfl": {
+   "traffic": 100,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798230000000,
+   "status": "new",
+   "from": null
+  },
+  "punjab congress candidates": {
+   "traffic": 1000,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798229400000,
+   "status": "new",
+   "from": null
+  },
+  "tubi": {
+   "traffic": 100,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798228800000,
+   "status": "new",
+   "from": null
+  },
+  "werwulf": {
+   "traffic": 200,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798227600000,
+   "status": "new",
+   "from": null
+  },
+  "नसीरुद्दीन शाह": {
+   "traffic": 200,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798227600000,
+   "status": "new",
+   "from": null
+  },
+  "epfo provident fund amnesty extension": {
+   "traffic": 1000,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798227000000,
+   "status": "new",
+   "from": null
+  },
+  "celtics vs heat": {
+   "traffic": 500,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798226400000,
+   "status": "new",
+   "from": null
+  },
+  "nishikant dubey": {
+   "traffic": 200,
+   "lastSeen": 1798233638617,
+   "grewAt": 1798226400000,
    "status": "new",
    "from": null
   }
