@@ -8,76 +8,6 @@
    "status": "falling",
    "from": null
   },
-  "यातायात": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798212600000,
-   "status": "new",
-   "from": null
-  },
-  "कल का मौसम": {
-   "traffic": 500000,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798211400000,
-   "status": "new",
-   "from": null
-  },
-  "weather tomorrow": {
-   "traffic": 200000,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798211400000,
-   "status": "new",
-   "from": null
-  },
-  "वंदे भारत": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798211400000,
-   "status": "new",
-   "from": null
-  },
-  "बस": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798211400000,
-   "status": "new",
-   "from": null
-  },
-  "केएल राहुल": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798210800000,
-   "status": "new",
-   "from": null
-  },
-  "আনন্দবাজার পত্রিকা": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798210800000,
-   "status": "new",
-   "from": null
-  },
-  "sajana sajeevan cricketer": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798210800000,
-   "status": "new",
-   "from": null
-  },
-  "ట్రాఫిక్": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798210800000,
-   "status": "new",
-   "from": null
-  },
-  "మమితా బైజు": {
-   "traffic": 200,
-   "lastSeen": 1798213524798,
-   "grewAt": 1798210200000,
-   "status": "new",
-   "from": null
-  },
   "ajay singh spicejet": {
    "traffic": 100,
    "lastSeen": 1798233638617,
@@ -278,6 +208,76 @@
    "traffic": 1000,
    "lastSeen": 1798279562985,
    "grewAt": 1798274400000,
+   "status": "new",
+   "from": null
+  },
+  "svc63": {
+   "traffic": 1000,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798301400000,
+   "status": "new",
+   "from": null
+  },
+  "naga chaitanya": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798301400000,
+   "status": "new",
+   "from": null
+  },
+  "ahmedabad weather": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798301400000,
+   "status": "new",
+   "from": null
+  },
+  "दक्षिण अफ़्रीका महिलाएं बनाम भारतीय महिला": {
+   "traffic": 5000,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798300800000,
+   "status": "new",
+   "from": null
+  },
+  "उदयभान करवरिया": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798300800000,
+   "status": "new",
+   "from": null
+  },
+  "moon": {
+   "traffic": 500,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798300200000,
+   "status": "new",
+   "from": null
+  },
+  "dan lawrence": {
+   "traffic": 5000,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798299600000,
+   "status": "new",
+   "from": null
+  },
+  "inigo martinez": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798299600000,
+   "status": "new",
+   "from": null
+  },
+  "bigg boss kannada season 13 winner": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798299600000,
+   "status": "new",
+   "from": null
+  },
+  "championship": {
+   "traffic": 200,
+   "lastSeen": 1798302494919,
+   "grewAt": 1798299600000,
    "status": "new",
    "from": null
   }
