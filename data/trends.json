@@ -1,232 +1,268 @@
 {
- "updatedAt": 1798251741261,
+ "updatedAt": 1798279562985,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "cm kamal.up.gov.in status check online",
+   "title": "oppo a7 ultra battery specs",
    "traffic": 1000,
-   "startedAt": 1798250400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4S4HwljFKZqwFR9XCJDUc9KVS0ZFbZvSJB_39QJU3ng0m6s8ZwrBLjQxIteA",
+   "startedAt": 1798277400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8ZFwOqlIgmArqQ-JgYxSJjKOsFq7jKFkTitMFBwSaeScdw-4dcYrHcQUXyLk",
    "news": [
     {
-     "title": "CM KAMAL Yojana का 3 करोड़ से अधि‍क महि‍लाओं को लाभ म‍िलेगा, अयोध्या में योगी बोले-अब दंगा नहीं,UP में सब चंगा",
-     "url": "https://navbharatlive.com/uttar-pradesh/ayodhya/yogi-adityanath-cm-kamal-yojana-ayodhya-rhv05",
+     "title": "Oppo A7 Ultra goes official with a 12,000mAh battery - GSMArena.com news",
+     "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+     "source": "GSMArena.com"
+    },
+    {
+     "title": "Oppo's latest mid-ranger is precisely two leaps ahead of the Galaxy S27 Ultra",
+     "url": "https://www.phonearena.com/news/oppo-latest-mid-ranger-is-precisely-two-leaps-ahead-of-the-galaxy-s27-ultra_id185784",
+     "source": "PhoneArena"
+    },
+    {
+     "title": "OPPO A7 Ultra to launch in China on December 24 with a 12,000mAh battery, Ultra Drop-Resistant Glass",
+     "url": "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah-battery/",
+     "source": "91Mobiles"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1664
+  },
+  {
+   "title": "india women's national cricket team",
+   "traffic": 2000,
+   "startedAt": 1798275000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0_HgwCt73M_MgU00GdVIK2VOcTHLZ_ltXTL--PChCGsC-xRGS_7dgy0XYiTA",
+   "news": [
+    {
+     "title": "South Africa bank on T20I pedigree to challenge strong India",
+     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "India shape dynamic squad for Champions Trophy quest",
+     "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/india-shape-dynamic-squad-for-champions-trophy-quest",
+     "source": "ICC"
+    },
+    {
+     "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+     "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+     "source": "News On AIR"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1578
+  },
+  {
+   "title": "sta vs sco",
+   "traffic": 500,
+   "startedAt": 1798278000000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPsnkM4r6JPKkvBMV9Jusy2Kew0sJP_aV1WXD8BY7gPdhWnJN6j2zoKIULFhQ",
+   "news": [
+    {
+     "title": "Perth Scorchers v Melbourne Stars: match preview",
+     "url": "https://www.cricket.com.au/news/4627877/perth-scorchers-v-melbourne-stars-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "BBL Squad: Allen named for Boxing Day in Perth",
+     "url": "https://www.melbournestars.com.au/news/4627811/bbl-squad-allen-in-for-boxing-day-debut",
+     "source": "Melbourne Stars"
+    },
+    {
+     "title": "BBL 2026-27: Match 13, SCO vs STA Match Prediction – Who will win today’s BBL match between Perth Scorchers vs Melbourne Stars?",
+     "url": "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-13-sco-vs-sta-match-prediction-who-will-win-todays-bbl-match-between-perth-scorchers-vs-melbourne-stars-8109/",
+     "source": "CricTracker"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "भूमि पेडनेकर",
+   "traffic": 1000,
+   "startedAt": 1798275000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZIQrrIuQ0Hs9k7oZ3GhYUQzCOGNelxdw23wOwaGhyf94rM1YvZ7dbN5GMfjE",
+   "news": [
+    {
+     "title": "इमरान खान और जेनेलिया डिसूजा का रीयूनियन देख भावुक हुए फैंस, 'अधूरे हम अधूरे तुम' में दिखा जय-अदिति का जादू",
+     "url": "https://navbharatlive.com/entertainment/imran-khan-comeback-film-genelia-dsouza-cameo-jai-aditi-reunion-suj05",
      "source": "Navbharat Live"
     },
     {
-     "title": "CM कमल योजना की लिस्‍ट में आपका नाम है या नहीं? चेक करने का सिर्फ यही तरीका",
-     "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-list-check-your-name-status-for-10k-rupees-tutd-dskc-2730827-2026-12-25",
+     "title": "Adhure Hum Adhure Tum Review: रोमांटिक अंदाज में लौटे इमरान खान, कमजोर कहानी ने बिगाड़ा खेल, कैमियो भी रहा फीका",
+     "url": "https://www.aajtak.in/entertainment/film-review/story/adhure-hum-adhure-tum-movie-review-imran-khan-comeback-film-disappoints-bhumi-pednekar-gurfateh-pirzada-tmova-dskc-2730665-2026-12-25",
      "source": "AajTak"
     },
     {
-     "title": "CM Kamal Yojana 1st Installment Released: PM Modi Transferred Rs. 10,000 From Varanasi, Check Status and Eligibility From Home",
-     "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-1st-installment-released-pm-modi-to-transfer-rs-10000-from-varanasi-check-status-and-eligibility-from-home-1820015118-1",
-     "source": "Jagran Josh"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "भारतीय पुलिस सेवा",
-   "traffic": 200,
-   "startedAt": 1798249800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVbehedIkd7QT2bRFN8qQMMWaiVZOwl7DyW63sUPS7WyyKq_-Vt9969SwWTWg",
-   "news": [
-    {
-     "title": "11 आईपीएस अफसरों को प्रमोशन: 4 को प्रोफार्मा प्रोन्नति, साकेत सिंह ADG बने; 2014 बैच के 7 आईपीएस अफसरों को ...",
-     "url": "https://www.bhaskar.com/g/local/jharkhand/ranchi/news/11-ips-officers-promoted-dbp-140100492.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "झारखंड सरकार ने 20 आईपीएस अधिकारियों का तबादला किया",
-     "url": "https://hindi.theprint.in/india/jharkhand-government-transfers-20-ips-officers/1105269/",
-     "source": "ThePrint Hindi"
-    },
-    {
-     "title": "झारखंड: 20 आईपीएस अधिकारियों का हुआ तबादला और प्रमोशन, प्रभात कुमार को रांची जोनल आईजी का अतिरिक्त प्रभार",
-     "url": "https://www.amarujala.com/jharkhand/jharkhand-20-ips-officers-transferred-and-promoted-prabhat-kumar-given-additional-charge-as-ranchi-zonal-ig-2026-12-25",
-     "source": "Amar Ujala"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 371
-  },
-  {
-   "title": "ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್",
-   "traffic": 100,
-   "startedAt": 1798251000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet0NZ5kwaRkAck3Vd_X52arNNhzW4sjr7vp6fBOLH7_eCruzvdyKoURVPGnk",
-   "news": [
-    {
-     "title": "ಹೇರ್ ಡ್ರೈಯರ್ ಕೊಡುವವರಿಂದ IPLಗೆ ಪೈಪೋಟಿನಾ?: ಪಾಕ್ ಮಂಡಳಿಯ ಬಣ್ಣ ಬಯಲು ಮಾಡಿದ ಕನ್ನಡಿಗ!",
-     "url": "https://kannada.asianetnews.com/cricket-sports/kannadiga-venkatesh-prasad-trolls-pakistan-super-league-ipl-suh/articleshow-zopync5",
-     "source": "Asianet News Kannada"
-    },
-    {
-     "title": "'ಹಣ ಎಲ್ಲಿಂದ ಬರುತ್ತಿದೆ ಎಂಬುದೇ ಗೊತ್ತಿಲ್ಲ': 'ಪಾಕಿಸ್ತಾನ ಸೂಪರ್ ಲೀಗ್' ಭಾರಿ ಒಪ್ಪಂದದ ಬಗ್ಗೆ ಇಂಗ್ಲೆಂಡ್ ಮಾಜಿ ನಾಯಕ",
-     "url": "https://www.kannadaprabha.com/cricket/2026/Dec/25/dont-know-where-moneys-coming-from-nasser-hussain-questions-psls-big-spending-on-overseas-stars-urges-investment-in-pakistans-domestic-cricket",
-     "source": "Kannada Prabha Online"
-    },
-    {
-     "title": "ಹೇರ್ ಡ್ರೈಯರ್ ಕೊಡೋ ನೀವು ಐಪಿಎಲ್‌ಗೆ ಪೈಪೋಟಿ ಕೊಡ್ತೀರಾ? PSL ಗೆ ಕನ್ನಡಿಗ ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್ ಟ್ರೋಲ್​! Venkatesh Prasad",
-     "url": "https://www.vijayavani.net/sports/cricket/venkatesh-prasad-trolls-psl-hair-dryer-award-ipl-foreign-players-2027",
-     "source": "Vijayavani | Kannada News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "pyaar ka pressure cooker",
-   "traffic": 100,
-   "startedAt": 1798250400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQHjrqnMH88Q7Aw-OlC4KZzkh45YGUpt1mieQxkR8VDcA7HRrLFJSN1Gj3vI",
-   "news": [
-    {
-     "title": "Pyaar Ka Pressure Cooker (2026)",
-     "url": "https://www.moviefone.com/tv-shows/pyaar-ka-pressure-cooker/0MDnZ1YIKG0E8jVlHo0XR/",
-     "source": "Moviefone"
-    },
-    {
-     "title": "What will replace ‘Bigg Boss 20’ on Colors – Here are the details",
-     "url": "https://www.bizasialive.com/what-will-replace-bigg-boss-20-on-colors-here-are-the-details/",
-     "source": "BizAsiaLive"
-    },
-    {
-     "title": "Exclusive: Karan Veer Mehra on Hosting Pyaar Ka Pressure Cooker and His Take on Modern Love",
-     "url": "https://www.iwmbuzz.com/digital/news-digital/exclusive-karan-veer-mehra-on-hosting-pyaar-ka-pressure-cooker-and-his-take-on-modern-love/2026/12/24",
-     "source": "IWMBuzz"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "prajavani",
-   "traffic": 100,
-   "startedAt": 1798250400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXY4DJIs2g6LCS_rfXLVZTG5M0HoqrrZXrozG9kAraFjveUBWJlZWTYnBQ0XQ",
-   "news": [
-    {
-     "title": "Tingalesha Cartoon: ಸುದ್ದಿ ಗುದ್ದು | ತಿಂಗಳೇಶ: ಭಾನುವಾರ, 20 ಡಿಸೆಂಬರ್ 2026",
-     "url": "https://www.prajavani.net/news/cartoons/tingalesha-cartoon-suddi-guddu-december-twenty-4474974",
-     "source": "Prajavani"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "pakistan",
-   "traffic": 100,
-   "startedAt": 1798250400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLJNy-n7eLuNgSw5_ZETp4m22RMgy7dGpKzmyJkimnEa1r734ywu5tmim3YRk",
-   "news": [
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.com/news/articles/c3j44v14x8wzo",
-     "source": "BBC"
-    },
-    {
-     "title": "Twelve suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa",
-     "url": "https://www.thehindu.com/news/international/twelve-suspects-arrested-in-connection-with-suicide-attack-in-pakistans-khyber-pakhtunkhwa/article71856539.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "Terrorism, again",
-     "url": "https://www.dawn.com/news/2053637",
-     "source": "Dawn"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "पर",
-   "traffic": 100,
-   "startedAt": 1798250400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58OyX0NhiE3wEmeKpT_5y1B-eXPtrdgXXL4LC4U4_jU1Qi7O5Fg30PjXgdy8",
-   "news": [
-    {
-     "title": "अखिलेश की आपत्ति की परवाह क्यों नहीं कर रहे हैं राहुल गांधी?",
-     "url": "https://www.bbc.com/hindi/articles/cmn00126kj17o",
-     "source": "BBC"
-    },
-    {
-     "title": "सीटें तय होने से पहले ही सपा-कांग्रेस में 'गद्दार' पर खटपट, क्‍या नहीं होगा गठबंधन? अखिलेश ने द‍िया बड़ा बयान",
-     "url": "https://navbharatlive.com/uttar-pradesh/lucknow/samajwadi-party-congress-alliance-rahul-gandhi-akhilesh-gaddar-controversy-rhv05",
-     "source": "Navbharat Live"
-    },
-    {
-     "title": "राहुल गांधी के 'आई डोंट केयर' वाले बयान पर अखिलेश यादव का जवाब, बोले- मित्र वही जो कमी बता दे",
-     "url": "https://www.aajtak.in/elections/assembly-chunav/story/akhilesh-yadav-rahul-gandhi-i-dont-care-gaddar-samajwadi-party-congress-ntc-amkr-dskc-2730560-2026-12-25",
-     "source": "AajTak"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "ક્રિકેટ",
-   "traffic": 100,
-   "startedAt": 1798249800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGKPR6krzWc5I1WbDxYoNIHsgBLM-70pVj-5Rrtam9bhN7E7Yb-YL5rfe142o",
-   "news": [
-    {
-     "title": "Rahul Dravidની સલાહથી તૈયાર થઈ આ ખાસ બોલ, ક્રિકેટ જગતમાં મચાવશે ધૂમ!",
-     "url": "https://sandesh.com/cricket/news/super-50-cricket-ball-rahul-dravid-sg-price-features",
-     "source": "Sandesh"
-    },
-    {
-     "title": "NABના નવસારી જિલ્લા એકમ દ્વારા અનોખું આયોજન: ચેસ, કેરમ, ગોળાફેંક, લાંબી કૂદ, ક્રિકેટ અને દોડ સહિતની સ્પર્ધા...",
-     "url": "https://www.divyabhaskar.co.in/local/gujarat/navsari/news/unique-organization-by-navsari-district-unit-of-nab-dbp-140102020.html",
-     "source": "Divya Bhaskar"
-    },
-    {
-     "title": "Video: ડીસામાં નેત્રહીન ખેલાડીઓ માટે યોજાયો વિશેષ ખેલ મહાકુંભ",
-     "url": "https://www.gstv.in/news/gujarat/special-khel-mahakumbh-held-in-deesa-for-visually-impaired-athletes",
-     "source": "GSTV Gujarati news"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 185
-  },
-  {
-   "title": "आज शाम का मौसम",
-   "traffic": 100,
-   "startedAt": 1798249800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShSiONQO_vih2kQQc04rAq9kHvA9HJ99w_eQB6b3fcHmdpO7M5vp-mV-yxR9E",
-   "news": [
-    {
-     "title": "पंजाब, हरियाणा और पश्चिमी यूपी में बारिश के आसार, 27 दिसंबर से बढ़ेगी ठंड",
-     "url": "https://www.aajtak.in/short-videos/video/rain-likely-in-punjab-haryana-and-western-up-temperature-to-dip-from-december-27-ytvd-2730752-2026-12-25",
-     "source": "AajTak"
-    },
-    {
-     "title": "हरियाणा में वर्षा और ओलावृष्टि से बदला मौसम, अगले दो दिनों तक होगी बारिश",
-     "url": "https://www.jagran.com/haryana/hisar-rain-and-hailstorm-change-weather-in-haryana-rain-will-continue-for-the-next-two-days-40481348.html",
+     "title": "Netflix पर आते ही छाई 2 घंटे की नई फिल्म, रोमांटिक कॉमेडी ने टॉप 10 में बनाई जगह",
+     "url": "https://www.jagran.com/entertainment/web-series-review-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-trending-in-top-10-on-netflix-40481649.html",
      "source": "Jagran"
-    },
-    {
-     "title": "Hisar News: रात में गर्जन के साथ बरसे बादल, अब कड़ाके की ठंड के आसार",
-     "url": "https://www.amarujala.com/haryana/hisar/clouds-poured-down-with-thunder-during-the-night-now-intense-cold-is-expected-hisar-news-c-21-hsr1020-1017118-2026-12-26",
-     "source": "Amar Ujala"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 185
+   "perHour": 789
+  },
+  {
+   "title": "கிரிக்கெட்",
+   "traffic": 1000,
+   "startedAt": 1798274400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkSiiwH-P18Z5eq1ysB3L4oA1ZbP1gxDCDNWrdoJjp9FE3JiGm4Qtl8clvkjg",
+   "news": [
+    {
+     "title": "ஒரே ஓவரில் 31 ரன்கள் குவிப்பு... ஸ்ரேயங்கா பாட்டீல் உலக சாதனை!",
+     "url": "https://www.dinamani.com/sports/cricket/2026/Dec/26/shreyanka-patil-scores-the-most-runs-in-an-over-in-womens-list-a-cricket",
+     "source": "DinaMani"
+    },
+    {
+     "title": "6,6,6,6,6... ஒரே ஓவரில் 5 சிக்ஸர்களை விளாசி ஸ்ரேயங்கா பாட்டீல் மிரட்டல்!",
+     "url": "https://www.etvbharat.com/ta/sports/shreyanka-patil-hit-five-consecutive-sixes-smashes-53-ball-century-in-senior-women-one-day-trophy-tns26122504551",
+     "source": "ETV Bharat"
+    },
+    {
+     "title": "5 பந்துகளில் 5 சிக்ஸ்.. 59 பந்தில் 124 ரன்.. உலக சாதனை படைத்த இந்திய ஆல்-ரவுண்டர் ஸ்ரேயங்கா பாட்டீல்",
+     "url": "https://tamil.mykhel.com/cricket/indian-women-all-rounder-shreyanka-patil-smashes-5-sixes-in-5-balls-31-over-set-list-a-world-record-129247.html",
+     "source": "myKhel tamil"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 697
+  },
+  {
+   "title": "alanna panday",
+   "traffic": 200,
+   "startedAt": 1798278000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwahyVSjffmzYUMAIwfOaVBlXcTrTEEv3WHdDg85iRTck-6It8fRk3CKg8dbk",
+   "news": [
+    {
+     "title": "Alanna Panday and Ivor McCray welcome baby girl on Christmas Day as Ananya calls her ‘perfect’",
+     "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/25/alanna-panday-and-ivor-mccray-welcome-baby-girl-on-christmas-day-as-ananya-calls-her-perfect",
+     "source": "IndulgExpress"
+    },
+    {
+     "title": "Ahaan Panday's Sister Alanna And Ivor McCray Welcome Baby Girl, Ananya Panday Reacts",
+     "url": "https://www.ndtv.com/entertainment/ahaan-pandays-sister-alanna-and-ivor-mccray-welcome-baby-girl-ananya-panday-reacts-12512087",
+     "source": "NDTV"
+    },
+    {
+     "title": "Ahaan Panday’s Sister Alanna Panday Welcomes Her Daughter: Ananya Panday & More React | Filmfare.com",
+     "url": "https://www.filmfare.com/news/bollywood/ahaan-pandays-sister-alanna-panday-welcomes-her-daughter-ananya-panday-more-react-87903.html",
+     "source": "Filmfare"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "open ai",
+   "traffic": 200,
+   "startedAt": 1798277400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSooOXzQLV9BufUyWSepS0BgOdf-_ElTnxU9IrdaAyUBXKLibQdI4kNaeuMWlM",
+   "news": [
+    {
+     "title": "OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas",
+     "url": "https://www.telegraphindia.com/business/openai-ceo-sam-altman-urges-federal-ai-regulation-says-models-surpass-humans-in-key-areas/cid/2196086",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "'Slowing It Is Extremely Naive, Won't Ever Work': Expert On AI Threats",
+     "url": "https://www.ndtv.com/artificial-intelligence/pedro-domingos-slowing-ai-is-extremely-naive-wont-ever-work-expert-on-rising-threats-12514610",
+     "source": "NDTV"
+    },
+    {
+     "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 333
+  },
+  {
+   "title": "vamshi paidipally",
+   "traffic": 200,
+   "startedAt": 1798276200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMjEyAkfPmONF1bNgOyydly667Yx9Yz29bO4bar-eI0o9Ra6lng0Xr9e56b2s",
+   "news": [
+    {
+     "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
+     "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
+     "source": "Bollywood Hungama"
+    },
+    {
+     "title": "SVC63 title to be revealed on Salman Khan's 61st birthday at 1:35 pm; makers unveil gripping new...",
+     "url": "https://www.moneycontrol.com/entertainment/svc63-title-to-be-revealed-on-salman-khan-s-61st-birthday-at-1-35-pm-makers-unveil-gripping-new-poster-it-s-time-to-unchain-his-rage-article-14111610.html",
+     "source": "Moneycontrol.com"
+    },
+    {
+     "title": "Khan turns 61 with early 'Monster' poster surprise for fans",
+     "url": "https://www.newsbytesapp.com/news/entertainment/khan-turns-61-with-early-monster-poster-surprise-for-fans/tldr",
+     "source": "NewsBytes"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 214
+  },
+  {
+   "title": "रामदेव",
+   "traffic": 200,
+   "startedAt": 1798275600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8go_eJVGMXz6H1PpQBMA0jRRqZf_HSOeX9h4e4m5RUW3o4HxavveVdAnCYzQ",
+   "news": [
+    {
+     "title": "क्रिसमस और मुसलमानों पर रामदेव के बयान पर विवाद, देवबंद के मौलाना ने क्या कहा",
+     "url": "https://www.bbc.com/hindi/articles/c5djjgr42wdlo",
+     "source": "BBC"
+    },
+    {
+     "title": "बावले, मूर्खों...25 दिसंबर को तेरा बाप पैदा हुआ था? क्रिसमस मनाने वाले हिंदुओं पर बाबा रामदेव का विवादित बयान",
+     "url": "https://navbharatlive.com/india/baba-ramdev-christmas-english-new-year-controversial-statement-ars24",
+     "source": "Navbharat Live"
+    },
+    {
+     "title": "क्रिसमस मनाने वाले हिंदुओं पर बाबा रामदेव बोले, बावले...25 दिसंबर को तेरा बाप पैदा",
+     "url": "https://www.abplive.com/states/delhi-ncr/baba-ramdev-yoga-guru-on-christmas-and-new-year-celebrations-3231763",
+     "source": "ABP News"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 182
+  },
+  {
+   "title": "western sydney wanderers fc vs newcastle jets",
+   "traffic": 200,
+   "startedAt": 1798274400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuLIqOu7Iw1JhJmbs9oqk-CNAoLzPBjBJmn9jb2V9e3Evd4OPefO4U-Of2QHg",
+   "news": [
+    {
+     "title": "Western Sydney Wanderers vs Newcastle Jets Prediction and Betting Tips | December 26th 2026",
+     "url": "https://www.sportskeeda.com/football/western-sydney-wanderers-vs-newcastle-jets-prediction-betting-tips-december-26th-2026",
+     "source": "Sportskeeda"
+    },
+    {
+     "title": "Ins and Outs MW 10: Teams are in for Boxing Day blockbuster",
+     "url": "https://aleagues.com.au/news/news-ins-outs-wsw-jets-matchweek-10/",
+     "source": "A-Leagues"
+    },
+    {
+     "title": "Last chance: Scan in at Wanderland tonight and you could be flying to Perth!",
+     "url": "https://wswanderersfc.com.au/news/last-chance-scan-in-at-wanderland-tonight-and-you-could-be-flying-to-perth/",
+     "source": "Western Sydney Wanderers"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 139
   }
  ]
 }

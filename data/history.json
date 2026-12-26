@@ -1,74 +1,11 @@
 {
  "geo": "IN",
  "topics": {
-  "reality movie review telugu": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798183800000,
-   "status": "new",
-   "from": null
-  },
-  "அஜித் குமார்": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798183200000,
-   "status": "new",
-   "from": null
-  },
   "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி": {
    "traffic": 500,
    "lastSeen": 1798251741261,
    "grewAt": 0,
    "status": "falling",
-   "from": null
-  },
-  "investment fund": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182600000,
-   "status": "new",
-   "from": null
-  },
-  "நடிகர்": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182600000,
-   "status": "new",
-   "from": null
-  },
-  "harry potter hbo series": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182600000,
-   "status": "new",
-   "from": null
-  },
-  "भारतीय वायुसेना": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182000000,
-   "status": "new",
-   "from": null
-  },
-  "shaheen afridi": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182000000,
-   "status": "new",
-   "from": null
-  },
-  "uzbekistan vs thailand": {
-   "traffic": 5000,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798180800000,
-   "status": "new",
-   "from": null
-  },
-  "கனரா வங்கி": {
-   "traffic": 200,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798180800000,
-   "status": "new",
    "from": null
   },
   "यातायात": {
@@ -271,6 +208,76 @@
    "traffic": 100,
    "lastSeen": 1798251741261,
    "grewAt": 1798249800000,
+   "status": "new",
+   "from": null
+  },
+  "sta vs sco": {
+   "traffic": 500,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798278000000,
+   "status": "new",
+   "from": null
+  },
+  "alanna panday": {
+   "traffic": 200,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798278000000,
+   "status": "new",
+   "from": null
+  },
+  "oppo a7 ultra battery specs": {
+   "traffic": 1000,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798277400000,
+   "status": "new",
+   "from": null
+  },
+  "open ai": {
+   "traffic": 200,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798277400000,
+   "status": "new",
+   "from": null
+  },
+  "vamshi paidipally": {
+   "traffic": 200,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798276200000,
+   "status": "new",
+   "from": null
+  },
+  "रामदेव": {
+   "traffic": 200,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798275600000,
+   "status": "new",
+   "from": null
+  },
+  "भूमि पेडनेकर": {
+   "traffic": 1000,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798275000000,
+   "status": "new",
+   "from": null
+  },
+  "india women's national cricket team": {
+   "traffic": 2000,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798275000000,
+   "status": "new",
+   "from": null
+  },
+  "western sydney wanderers fc vs newcastle jets": {
+   "traffic": 200,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798274400000,
+   "status": "new",
+   "from": null
+  },
+  "கிரிக்கெட்": {
+   "traffic": 1000,
+   "lastSeen": 1798279562985,
+   "grewAt": 1798274400000,
    "status": "new",
    "from": null
   }
