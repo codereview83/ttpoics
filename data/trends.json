@@ -1,263 +1,232 @@
 {
- "updatedAt": 1798233638617,
+ "updatedAt": 1798251741261,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "punjab congress candidates",
+   "title": "cm kamal.up.gov.in status check online",
    "traffic": 1000,
-   "startedAt": 1798229400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAICQXlktfuZyGd67bEFQu_vEz9EjGvhEOLt5xLKhpQjc8JP8RDnLAj8aUBUg",
+   "startedAt": 1798250400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4S4HwljFKZqwFR9XCJDUc9KVS0ZFbZvSJB_39QJU3ng0m6s8ZwrBLjQxIteA",
    "news": [
     {
-     "title": "Congress releases first list of 51 candidates for Punjab Assembly polls",
-     "url": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
-     "source": "The Hindu"
+     "title": "CM KAMAL Yojana का 3 करोड़ से अधि‍क महि‍लाओं को लाभ म‍िलेगा, अयोध्या में योगी बोले-अब दंगा नहीं,UP में सब चंगा",
+     "url": "https://navbharatlive.com/uttar-pradesh/ayodhya/yogi-adityanath-cm-kamal-yojana-ayodhya-rhv05",
+     "source": "Navbharat Live"
     },
     {
-     "title": "In first list, Cong bets on several sitting MLAs, party veterans in Punjab",
-     "url": "https://theprint.in/india/in-first-list-cong-bets-on-several-sitting-mlas-party-veterans-in-punjab/3136704/",
-     "source": "ThePrint"
-    },
-    {
-     "title": "Om Parkash Soni, Malvika Sood among Congress’s first 51 candidates for Punjab polls",
-     "url": "https://www.telegraphindia.com/india/om-parkash-soni-malvika-sood-among-congresss-first-51-candidates-for-punjab-polls/cid/2196124",
-     "source": "Telegraph India"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 849
-  },
-  {
-   "title": "epfo provident fund amnesty extension",
-   "traffic": 1000,
-   "startedAt": 1798227000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLtbZhXdoUluOpiUb8gYHSWWjbv6NInAAtTRwaP0yORckG9ACJzyVIZeKkN38",
-   "news": [
-    {
-     "title": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
-     "url": "https://www.livemint.com/money/personal-finance/big-relief-for-employers-and-trusts-epfo-extends-provident-fund-amnesty-scheme-by-6-months-check-new-last-date-11798209924196.html",
-     "source": "Livemint"
-    },
-    {
-     "title": "Deadline extended for a PF-related scheme! Now, there's time until June 2027-who stands to benefit?",
-     "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/deadline+extended+for+a+pfrelated+scheme+now+theres+time+until+june+2027who+stands+to+benefit-newsid-n737715372",
-     "source": "Dailyhunt"
-    },
-    {
-     "title": "Govt gives employers six more months to regularise provident fund trusts",
-     "url": "https://cfo.economictimes.indiatimes.com/news/governance-risk-compliance/govt-gives-employers-six-more-months-to-regularise-provident-fund-trusts/137014081",
-     "source": "cfo.economictimes.indiatimes.com"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 542
-  },
-  {
-   "title": "celtics vs heat",
-   "traffic": 500,
-   "startedAt": 1798226400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyPtTLTAH2DKQUMNvxsiBc-gDmxihdT42_AfcapN4hQ90f7UT3eeBRobv7BZ4",
-   "news": [
-    {
-     "title": "Giannis And Jayson Tatum Headline Heat-Celtics Christmas Battle As Fans Revive 'Best Rivalry In Sports' Debate",
-     "url": "https://sports.ndtv.com/us/nba/giannis-and-jayson-tatum-headline-heat-celtics-christmas-battle-as-fans-revive-best-rivalry-in-sports-debate-12511378",
-     "source": "NDTV Sports"
-    },
-    {
-     "title": "Heat looking to bounce back against Celtics, continue its Christmas success",
-     "url": "https://www.pressreader.com/usa/miami-herald/20261225/281762751404926",
-     "source": "PressReader"
-    },
-    {
-     "title": "Erik Spoelstra needs more than luck to keep his perfect Christmas Day streak alive",
-     "url": "https://allucanheat.com/erik-spoelstra-needs-more-than-luck-to-keep-his-perfect-christmas-day-streak-alive",
-     "source": "All U Can Heat"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 249
-  },
-  {
-   "title": "last christmas",
-   "traffic": 200,
-   "startedAt": 1798230600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmguhKnrcp0i4PKzdhFYd-v76pGfc6TGO1HEhHr66iIAf2yhva_x2jWOrHXU0",
-   "news": [
-    {
-     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-     "url": "https://www.bbc.com/news/articles/cqy778zkn448o",
-     "source": "BBC"
-    },
-    {
-     "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-     "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-     "source": "The Guardian"
-    },
-    {
-     "title": "EXCLUSIVE: These Are the Most Streamed Holiday Songs of 2026 on Spotify",
-     "url": "https://www.today.com/popculture/music/spotify-top-holiday-songs-2026-rcna616279",
-     "source": "TODAY.com"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 237
-  },
-  {
-   "title": "werwulf",
-   "traffic": 200,
-   "startedAt": 1798227600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsohbagskTtxBruM82bZCVPN_UtZa02Mu1oa7IiTetdOtU126xybZa9VUv3s",
-   "news": [
-    {
-     "title": "‘Werwulf’ Review: Death and Destruction in Medieval England",
-     "url": "https://www.nytimes.com/2026/12/23/movies/werwulf-review.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "The Vile Misery of WERWULF Is Exactly Why You Should See It",
-     "url": "https://www.fangoria.com/werwulf-misery-robert-eggers-true-power/",
-     "source": "Fangoria"
-    },
-    {
-     "title": "His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.",
-     "url": "https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html",
-     "source": "Slate"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 119
-  },
-  {
-   "title": "नसीरुद्दीन शाह",
-   "traffic": 200,
-   "startedAt": 1798227600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4Do9XNwpenoc5IKHmzPfxN0PYgcPIzumgksuax1ASuQwA97whYSpkbRaKbdk",
-   "news": [
-    {
-     "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर बयान से बढ़े विवाद के बीच लिखा, 'सर काटते थे कभी शहंशाह...', माफ़ी की मांग पर क्या कहा?",
-     "url": "https://www.bbc.com/hindi/articles/cqvggmm9eyg3o",
-     "source": "BBC"
-    },
-    {
-     "title": "Ram Gopal Varma on Dhurandhar: 'धुरंधर से असल में क्या सीखा', राम गोपाल वर्मा ने शाहरुख खान की 'किंग' पर कसा तंज? पोस्ट वायरल",
-     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/ram-gopal-varma-takes-a-dig-at-siddharth-anand-shah-rukh-khan-king-praises-aditya-dhar-dhurandhar-tmovg-dskc-2730964-2026-12-25",
+     "title": "CM कमल योजना की लिस्‍ट में आपका नाम है या नहीं? चेक करने का सिर्फ यही तरीका",
+     "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-list-check-your-name-status-for-10k-rupees-tutd-dskc-2730827-2026-12-25",
      "source": "AajTak"
     },
     {
-     "title": "प्रोपेगेंडा फिल्में 1930 के जर्मनी की याद दिलाती है: नसीरुद्दीन शाह | Tap to know more | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%A8%E0%A4%B8-%E0%A4%B0-%E0%A4%A6-%E0%A4%A6-%E0%A4%A8-%E0%A4%B6-%E0%A4%B9-%E0%A4%A8--%E0%A4%95%E0%A4%B0%E0%A4%A3-%E0%A4%9C-%E0%A4%B9%E0%A4%B0-%E0%A4%95--%E0%A4%AC%E0%A4%A4-%E0%A4%AF---%E0%A4%AE%E0%A4%B8%E0%A4%96%E0%A4%B0----%E0%A4%AE-%E0%A4%AB--%E0%A4%B8--%E0%A4%87%E0%A4%A8%E0%A4%95-%E0%A4%B0-1798193778182",
-     "source": "Inshorts"
+     "title": "CM Kamal Yojana 1st Installment Released: PM Modi Transferred Rs. 10,000 From Varanasi, Check Status and Eligibility From Home",
+     "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-1st-installment-released-pm-modi-to-transfer-rs-10000-from-varanasi-check-status-and-eligibility-from-home-1820015118-1",
+     "source": "Jagran Josh"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 119
+   "perHour": 2000
   },
   {
-   "title": "ajay singh spicejet",
-   "traffic": 100,
-   "startedAt": 1798230600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8ZoddnAboQA7NQqp74P4P9JkYYzffM44fjy0KPfBq1ri74gSaPVYdmjf7g4M",
-   "news": [
-    {
-     "title": "No payment, no space: AAI tells cash-strapped SpiceJet to vacate several airport offices",
-     "url": "https://www.telegraphindia.com/business/no-payment-no-space-aai-tells-cash-strapped-spicejet-to-vacate-several-airport-offices/cid/2196118",
-     "source": "Telegraph India"
-    },
-    {
-     "title": "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
-     "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648",
-     "source": "NDTV"
-    },
-    {
-     "title": "SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices",
-     "url": "https://www.business-standard.com/industry/aviation/spicejet-faces-fresh-trouble-as-aai-asks-airline-to-vacate-airport-offices-126122500177_1.html",
-     "source": "Business Standard"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 118
-  },
-  {
-   "title": "nfl",
-   "traffic": 100,
-   "startedAt": 1798230000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy_k-or9mEcy0zMvNpaAjIJlaBXOIBS1nqq3NKCwY6Hbd9fFkQzfyrgikB14",
-   "news": [
-    {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season",
-     "url": "https://advertiser-tribune.com/news/1757041/4-divisions-decided-and-14-teams-eliminated-with-3-weeks-to-play-in-nfl-season/",
-     "source": "Advertiser-Tribune"
-    },
-    {
-     "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
-     "source": "NFL.com"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 99
-  },
-  {
-   "title": "nishikant dubey",
+   "title": "भारतीय पुलिस सेवा",
    "traffic": 200,
-   "startedAt": 1798226400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFLiu2HV8lVw6j5_lmkPoYuU5vc-Ph_fbyvlfEMNQs0k5aTiUEz2fh7OxaSYI",
+   "startedAt": 1798249800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVbehedIkd7QT2bRFN8qQMMWaiVZOwl7DyW63sUPS7WyyKq_-Vt9969SwWTWg",
    "news": [
     {
-     "title": "'Muslim Commissioner' Remark Against Ex-CEC SY Quraishi: Delhi Court Refuses To Order FIR Against BJP MP...",
-     "url": "https://www.livelaw.in/news-updates/delhi-court-dismisses-harsh-manders-plea-seeking-fir-against-bjp-mp-nishikant-dubey-over-remarks-on-former-cec-sy-quraishi-564037",
-     "source": "Live Law"
+     "title": "11 आईपीएस अफसरों को प्रमोशन: 4 को प्रोफार्मा प्रोन्नति, साकेत सिंह ADG बने; 2014 बैच के 7 आईपीएस अफसरों को ...",
+     "url": "https://www.bhaskar.com/g/local/jharkhand/ranchi/news/11-ips-officers-promoted-dbp-140100492.html",
+     "source": "Dainik Bhaskar"
     },
     {
-     "title": "Calling ex-CEC SY Quraishi \"Muslim Commissioner\" not hate speech: Delhi court refuses FIR against BJP's Nishikant Dubey",
-     "url": "https://www.barandbench.com/news/calling-ex-cec-sy-quraishi-muslim-commissioner-not-hate-speech-delhi-court-refuses-fir-against-bjps-nishikant-dubey",
-     "source": "Bar and Bench"
+     "title": "झारखंड सरकार ने 20 आईपीएस अधिकारियों का तबादला किया",
+     "url": "https://hindi.theprint.in/india/jharkhand-government-transfers-20-ips-officers/1105269/",
+     "source": "ThePrint Hindi"
     },
     {
-     "title": "Court dismisses complaint seeking FIR against Nishikant Dubey over ‘provocative’ remarks on ex-CEC",
-     "url": "https://theprint.in/india/court-dismisses-complaint-seeking-fir-against-nishikant-dubey-over-provocative-remarks-on-ex-cec/3135760/",
-     "source": "ThePrint"
+     "title": "झारखंड: 20 आईपीएस अधिकारियों का हुआ तबादला और प्रमोशन, प्रभात कुमार को रांची जोनल आईजी का अतिरिक्त प्रभार",
+     "url": "https://www.amarujala.com/jharkhand/jharkhand-20-ips-officers-transferred-and-promoted-prabhat-kumar-given-additional-charge-as-ranchi-zonal-ig-2026-12-25",
+     "source": "Amar Ujala"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 99
+   "perHour": 371
   },
   {
-   "title": "tubi",
+   "title": "ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್",
    "traffic": 100,
-   "startedAt": 1798228800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XYn9iHBEvgTv3zoZ_tEk7F84m8Vr6hf30dpziPj7yCT5JPZKDSSOBSY_2U0",
+   "startedAt": 1798251000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet0NZ5kwaRkAck3Vd_X52arNNhzW4sjr7vp6fBOLH7_eCruzvdyKoURVPGnk",
    "news": [
     {
-     "title": "Stephen Chow's kung fu masterpiece is about to disappear from streaming",
-     "url": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
-     "source": "Polygon.com"
+     "title": "ಹೇರ್ ಡ್ರೈಯರ್ ಕೊಡುವವರಿಂದ IPLಗೆ ಪೈಪೋಟಿನಾ?: ಪಾಕ್ ಮಂಡಳಿಯ ಬಣ್ಣ ಬಯಲು ಮಾಡಿದ ಕನ್ನಡಿಗ!",
+     "url": "https://kannada.asianetnews.com/cricket-sports/kannadiga-venkatesh-prasad-trolls-pakistan-super-league-ipl-suh/articleshow-zopync5",
+     "source": "Asianet News Kannada"
     },
     {
-     "title": "2BYG Announces 'Young & Gifted' Docuseries Premiering on Tubi",
-     "url": "https://theconcertchronicles.com/2026/12/24/2byg-brings-its-story-to-the-big-screen-in-new-tubi-series-young-gifted/",
-     "source": "The Concert Chronicles"
+     "title": "'ಹಣ ಎಲ್ಲಿಂದ ಬರುತ್ತಿದೆ ಎಂಬುದೇ ಗೊತ್ತಿಲ್ಲ': 'ಪಾಕಿಸ್ತಾನ ಸೂಪರ್ ಲೀಗ್' ಭಾರಿ ಒಪ್ಪಂದದ ಬಗ್ಗೆ ಇಂಗ್ಲೆಂಡ್ ಮಾಜಿ ನಾಯಕ",
+     "url": "https://www.kannadaprabha.com/cricket/2026/Dec/25/dont-know-where-moneys-coming-from-nasser-hussain-questions-psls-big-spending-on-overseas-stars-urges-investment-in-pakistans-domestic-cricket",
+     "source": "Kannada Prabha Online"
+    },
+    {
+     "title": "ಹೇರ್ ಡ್ರೈಯರ್ ಕೊಡೋ ನೀವು ಐಪಿಎಲ್‌ಗೆ ಪೈಪೋಟಿ ಕೊಡ್ತೀರಾ? PSL ಗೆ ಕನ್ನಡಿಗ ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್ ಟ್ರೋಲ್​! Venkatesh Prasad",
+     "url": "https://www.vijayavani.net/sports/cricket/venkatesh-prasad-trolls-psl-hair-dryer-award-ipl-foreign-players-2027",
+     "source": "Vijayavani | Kannada News"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 74
+   "perHour": 200
+  },
+  {
+   "title": "pyaar ka pressure cooker",
+   "traffic": 100,
+   "startedAt": 1798250400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQHjrqnMH88Q7Aw-OlC4KZzkh45YGUpt1mieQxkR8VDcA7HRrLFJSN1Gj3vI",
+   "news": [
+    {
+     "title": "Pyaar Ka Pressure Cooker (2026)",
+     "url": "https://www.moviefone.com/tv-shows/pyaar-ka-pressure-cooker/0MDnZ1YIKG0E8jVlHo0XR/",
+     "source": "Moviefone"
+    },
+    {
+     "title": "What will replace ‘Bigg Boss 20’ on Colors – Here are the details",
+     "url": "https://www.bizasialive.com/what-will-replace-bigg-boss-20-on-colors-here-are-the-details/",
+     "source": "BizAsiaLive"
+    },
+    {
+     "title": "Exclusive: Karan Veer Mehra on Hosting Pyaar Ka Pressure Cooker and His Take on Modern Love",
+     "url": "https://www.iwmbuzz.com/digital/news-digital/exclusive-karan-veer-mehra-on-hosting-pyaar-ka-pressure-cooker-and-his-take-on-modern-love/2026/12/24",
+     "source": "IWMBuzz"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "prajavani",
+   "traffic": 100,
+   "startedAt": 1798250400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXY4DJIs2g6LCS_rfXLVZTG5M0HoqrrZXrozG9kAraFjveUBWJlZWTYnBQ0XQ",
+   "news": [
+    {
+     "title": "Tingalesha Cartoon: ಸುದ್ದಿ ಗುದ್ದು | ತಿಂಗಳೇಶ: ಭಾನುವಾರ, 20 ಡಿಸೆಂಬರ್ 2026",
+     "url": "https://www.prajavani.net/news/cartoons/tingalesha-cartoon-suddi-guddu-december-twenty-4474974",
+     "source": "Prajavani"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "pakistan",
+   "traffic": 100,
+   "startedAt": 1798250400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLJNy-n7eLuNgSw5_ZETp4m22RMgy7dGpKzmyJkimnEa1r734ywu5tmim3YRk",
+   "news": [
+    {
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.com/news/articles/c3j44v14x8wzo",
+     "source": "BBC"
+    },
+    {
+     "title": "Twelve suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa",
+     "url": "https://www.thehindu.com/news/international/twelve-suspects-arrested-in-connection-with-suicide-attack-in-pakistans-khyber-pakhtunkhwa/article71856539.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Terrorism, again",
+     "url": "https://www.dawn.com/news/2053637",
+     "source": "Dawn"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "पर",
+   "traffic": 100,
+   "startedAt": 1798250400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58OyX0NhiE3wEmeKpT_5y1B-eXPtrdgXXL4LC4U4_jU1Qi7O5Fg30PjXgdy8",
+   "news": [
+    {
+     "title": "अखिलेश की आपत्ति की परवाह क्यों नहीं कर रहे हैं राहुल गांधी?",
+     "url": "https://www.bbc.com/hindi/articles/cmn00126kj17o",
+     "source": "BBC"
+    },
+    {
+     "title": "सीटें तय होने से पहले ही सपा-कांग्रेस में 'गद्दार' पर खटपट, क्‍या नहीं होगा गठबंधन? अखिलेश ने द‍िया बड़ा बयान",
+     "url": "https://navbharatlive.com/uttar-pradesh/lucknow/samajwadi-party-congress-alliance-rahul-gandhi-akhilesh-gaddar-controversy-rhv05",
+     "source": "Navbharat Live"
+    },
+    {
+     "title": "राहुल गांधी के 'आई डोंट केयर' वाले बयान पर अखिलेश यादव का जवाब, बोले- मित्र वही जो कमी बता दे",
+     "url": "https://www.aajtak.in/elections/assembly-chunav/story/akhilesh-yadav-rahul-gandhi-i-dont-care-gaddar-samajwadi-party-congress-ntc-amkr-dskc-2730560-2026-12-25",
+     "source": "AajTak"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "ક્રિકેટ",
+   "traffic": 100,
+   "startedAt": 1798249800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGKPR6krzWc5I1WbDxYoNIHsgBLM-70pVj-5Rrtam9bhN7E7Yb-YL5rfe142o",
+   "news": [
+    {
+     "title": "Rahul Dravidની સલાહથી તૈયાર થઈ આ ખાસ બોલ, ક્રિકેટ જગતમાં મચાવશે ધૂમ!",
+     "url": "https://sandesh.com/cricket/news/super-50-cricket-ball-rahul-dravid-sg-price-features",
+     "source": "Sandesh"
+    },
+    {
+     "title": "NABના નવસારી જિલ્લા એકમ દ્વારા અનોખું આયોજન: ચેસ, કેરમ, ગોળાફેંક, લાંબી કૂદ, ક્રિકેટ અને દોડ સહિતની સ્પર્ધા...",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/navsari/news/unique-organization-by-navsari-district-unit-of-nab-dbp-140102020.html",
+     "source": "Divya Bhaskar"
+    },
+    {
+     "title": "Video: ડીસામાં નેત્રહીન ખેલાડીઓ માટે યોજાયો વિશેષ ખેલ મહાકુંભ",
+     "url": "https://www.gstv.in/news/gujarat/special-khel-mahakumbh-held-in-deesa-for-visually-impaired-athletes",
+     "source": "GSTV Gujarati news"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 185
+  },
+  {
+   "title": "आज शाम का मौसम",
+   "traffic": 100,
+   "startedAt": 1798249800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShSiONQO_vih2kQQc04rAq9kHvA9HJ99w_eQB6b3fcHmdpO7M5vp-mV-yxR9E",
+   "news": [
+    {
+     "title": "पंजाब, हरियाणा और पश्चिमी यूपी में बारिश के आसार, 27 दिसंबर से बढ़ेगी ठंड",
+     "url": "https://www.aajtak.in/short-videos/video/rain-likely-in-punjab-haryana-and-western-up-temperature-to-dip-from-december-27-ytvd-2730752-2026-12-25",
+     "source": "AajTak"
+    },
+    {
+     "title": "हरियाणा में वर्षा और ओलावृष्टि से बदला मौसम, अगले दो दिनों तक होगी बारिश",
+     "url": "https://www.jagran.com/haryana/hisar-rain-and-hailstorm-change-weather-in-haryana-rain-will-continue-for-the-next-two-days-40481348.html",
+     "source": "Jagran"
+    },
+    {
+     "title": "Hisar News: रात में गर्जन के साथ बरसे बादल, अब कड़ाके की ठंड के आसार",
+     "url": "https://www.amarujala.com/haryana/hisar/clouds-poured-down-with-thunder-during-the-night-now-intense-cold-is-expected-hisar-news-c-21-hsr1020-1017118-2026-12-26",
+     "source": "Amar Ujala"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 185
   }
  ]
 }

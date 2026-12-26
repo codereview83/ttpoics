@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "कृषि": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798156200000,
-   "status": "new",
-   "from": null
-  },
-  "அமைச்சர்": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798155600000,
-   "status": "new",
-   "from": null
-  },
-  "weather amritsar": {
-   "traffic": 500,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798155600000,
-   "status": "new",
-   "from": null
-  },
-  "chandigarh weather": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798155000000,
-   "status": "new",
-   "from": null
-  },
-  "सूर्यकुमार यादव": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798154400000,
-   "status": "new",
-   "from": null
-  },
-  "இந்தியா தேசிய கிரிக்கெட் அணி - இலங்கை தேசிய கிரிக்கெட் அணி": {
-   "traffic": 2000,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798153800000,
-   "status": "new",
-   "from": null
-  },
-  "t": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798152600000,
-   "status": "new",
-   "from": null
-  },
-  "weather jammu": {
-   "traffic": 200,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798152000000,
-   "status": "new",
-   "from": null
-  },
-  "natale": {
-   "traffic": 100,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798148400000,
-   "status": "new",
-   "from": null
-  },
-  "jake paul vs cedric doumbe": {
-   "traffic": 200,
-   "lastSeen": 1798157857425,
-   "grewAt": 1798147200000,
-   "status": "new",
-   "from": null
-  },
   "reality movie review telugu": {
    "traffic": 200,
    "lastSeen": 1798184543243,
@@ -86,10 +16,10 @@
    "from": null
   },
   "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி": {
-   "traffic": 1000,
-   "lastSeen": 1798184543243,
-   "grewAt": 1798182600000,
-   "status": "new",
+   "traffic": 500,
+   "lastSeen": 1798251741261,
+   "grewAt": 0,
+   "status": "falling",
    "from": null
   },
   "investment fund": {
@@ -278,6 +208,69 @@
    "traffic": 200,
    "lastSeen": 1798233638617,
    "grewAt": 1798226400000,
+   "status": "new",
+   "from": null
+  },
+  "ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798251000000,
+   "status": "new",
+   "from": null
+  },
+  "cm kamal.up.gov.in status check online": {
+   "traffic": 1000,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798250400000,
+   "status": "new",
+   "from": null
+  },
+  "pyaar ka pressure cooker": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798250400000,
+   "status": "new",
+   "from": null
+  },
+  "prajavani": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798250400000,
+   "status": "new",
+   "from": null
+  },
+  "pakistan": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798250400000,
+   "status": "new",
+   "from": null
+  },
+  "पर": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798250400000,
+   "status": "new",
+   "from": null
+  },
+  "भारतीय पुलिस सेवा": {
+   "traffic": 200,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798249800000,
+   "status": "new",
+   "from": null
+  },
+  "ક્રિકેટ": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798249800000,
+   "status": "new",
+   "from": null
+  },
+  "आज शाम का मौसम": {
+   "traffic": 100,
+   "lastSeen": 1798251741261,
+   "grewAt": 1798249800000,
    "status": "new",
    "from": null
   }
