@@ -1,268 +1,242 @@
 {
- "updatedAt": 1798385004568,
+ "updatedAt": 1798404097330,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "कल का मौसम",
-   "traffic": 1000000,
-   "startedAt": 1798384200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8At3BqnQY1B8blCHNDKia26oEedax5YyhveeLxICHJAlohPmJkpBQaOewP_Q",
+   "title": "harry potter and the philosopher's stone 2026",
+   "traffic": 5000,
+   "startedAt": 1798401600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_PufKFX3CilsLACerGoABKTbziUp63CfYFqztmI0KPBxGZpdLztLESnw3mIE",
    "news": [
     {
-     "title": "जम्मू-कश्मीर-लद्दाख में भारी बारिश का रेड अलर्ट, यूपी समेत कई राज्यों में बरसात के साथ गिर सकते हैं ओले; चल",
-     "url": "https://www.indiatv.in/india/national/imd-weather-forecast-heavy-rainfall-alert-in-jammu-kashmir-himachal-uttarakhand-up-haryana-punjab-and-others-2026-12-27-1261738",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम",
-     "url": "https://www.aajtak.in/india/news/story/delhi-ncr-north-india-weather-rain-hailstorm-snowfall-dense-fog-alert-ntc-apdy-dskc-2732045-2026-12-27",
-     "source": "AajTak"
-    },
-    {
-     "title": "पहाड़ों पर बर्फबारी से दिल्ली, यूपी-बिहार में बढ़ी ठंड; नए साल पर कैसा रहेगा मौसम का मिजाज? IMD का नया अपडेट",
-     "url": "https://www.jagran.com/news/national-india-weather-update-rain-snow-fog-cold-wave-alerts-news-in-hindi-40483119.html",
-     "source": "Jagran"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000000
-  },
-  {
-   "title": "south africa national cricket team vs england cricket team",
-   "traffic": 50000,
-   "startedAt": 1798383600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOlpjoB3x1RhNZ7_wEGUfP27RRn-eD8JJmdDpMmefa9ZLiJgH5IsnK0tZ4QuI",
-   "news": [
-    {
-     "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-     "url": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
+     "title": "Harry Potter fans and critics give their verdicts on new TV show",
+     "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
      "source": "BBC"
     },
     {
-     "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
-     "source": "Cricinfo"
+     "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+     "source": "The Guardian"
     },
     {
-     "title": "South Africa claims four wickets to leave England still trailing by 141 runs in Boxing Day test",
-     "url": "https://www.10tv.com/article/syndication/associatedpress/south-africa-claims-four-wickets-to-leave-england-still-trailing-by-141-runs-in-boxing-day-test/616-83685cd6-aeb6-46e1-ba60-f4b4a87b2231",
-     "source": "10TV"
+     "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+     "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+     "source": "Variety"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 100000
+   "perHour": 7208
   },
   {
-   "title": "al-nassr vs al wasl",
-   "traffic": 10000,
-   "startedAt": 1798384200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc1NRLdqdMQGUOwLoLeL3BKtIVD5q63xCiw1eQ5QOrxGaaAMDYILMVR_GSAgc",
-   "news": [
-    {
-     "title": "Cristiano Ronaldo's 1,000-Goal Pursuit Faces Pause as Ange Postecoglou Weighs Squad Rotation for Al Wasl Clash",
-     "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-1000-goal-pursuit-faces-pause-as-ange-postecoglou-weighs-squad-rotation-for-al-wasl-clash-20261225-0028.html",
-     "source": "Soy Futbol"
-    },
-    {
-     "title": "Al Nassr v Al Wasl: only two foreign players in the squad",
-     "url": "https://jadwallive.com/en/news/21853",
-     "source": "jadwallive.com"
-    },
-    {
-     "title": "Al-Nassr – Al-Wasl SC – live · stream · lineups | AFC Champions League Elite | All Football",
-     "url": "https://m.dongqiudi.com/en/live/4621430",
-     "source": "懂球帝"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 20000
-  },
-  {
-   "title": "kerala lottery results",
-   "traffic": 10000,
-   "startedAt": 1798383600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmlP-WjTju7yWQyzrD7DaArPHzKP8HT_Ewd2dwDFs4NItRTBMdq_pXPDEjA7M",
-   "news": [
-    {
-     "title": "Kerala lottery Samrudhi SM-87 result today 27/12/2026: ₹1 cr first prize for MD 686107 | Check complete list",
-     "url": "https://www.onmanorama.com/news/kerala/2026/12/27/samrudhi-sm-87-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
-     "source": "Onmanorama"
-    },
-    {
-     "title": "Kerala Lottery results Karunya KR-781 weekly lottery Saturday (December 26, 2026) winner list and how to claim prizes",
-     "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/26/kerala-lottery-result-karunya-kr-weekly-list-of-winners-claim-prizes-every-saturday-draw-rs-1-crore-first-prize-25-lakh-second-prize-10-lakh-third-prize.html",
-     "source": "The Week"
-    },
-    {
-     "title": "Kerala Lottery Results Today (23-12-2026) Live At 3PM For Dhanalekshmi DL 83; Full Winners List, How To Claim?",
-     "url": "https://www.goodreturns.in/news/kerala-lottery-results-today-23-12-2026-live-at-3pm-for-dhanalekshmi-dl-83-winners-list-how-to-claim-1556049.html",
-     "source": "Goodreturns"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 20000
-  },
-  {
-   "title": "aiden markram",
+   "title": "japan smfg yes bank",
    "traffic": 1000,
-   "startedAt": 1798384200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1xN7xF3x0_3JsYZMH4YG1YvvhmGREWk1txLwvN4XKeywu5DooxKRRiM4yrnE",
+   "startedAt": 1798399800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRseI9oc04O-MIzZ6175lM_oP-MI96cOBSBwzZDdl0ESnUkD8PiMQ__UL5sbuI",
    "news": [
     {
-     "title": "South Africa vs England - Ollie Robinson gets out Aiden Markram and David Bedingham",
-     "url": "https://www.skysports.com/cricket/video/13627449/south-africa-vs-england-ollie-robinson-gets-out-marques-ackerman-in-opening-over",
-     "source": "Sky Sports"
+     "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+     "url": "https://www.reuters.com/world/india/japans-smfg-plans-buy-indias-yes-bank-sources-say-2026-12-27/",
+     "source": "Reuters"
     },
     {
-     "title": "'Bat Markram at no.5': Kevin Pietersen calls for South Africa's opening shake-up after four- ball duck",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bat-markram-at-no-5-kevin-pietersen-calls-for-south-africas-opening-shake-up-after-four-ball-duck/articleshow/137063758.cms",
+     "title": "Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report",
+     "url": "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Japan's SMFG set to acquire India's Yes Bank",
+     "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+     "source": "Nikkei Asia"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 838
+  },
+  {
+   "title": "king movie worldwide collection",
+   "traffic": 200,
+   "startedAt": 1798402200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFfdc02BFyZ-IleSgz_21_GqmAyQRR0LhAnXsqEeQjej_VJjgHKO_mTRvARsg",
+   "news": [
+    {
+     "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+     "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Dethroned monarch",
+     "url": "https://www.telegraphindia.com/entertainment/dethroned-monarch-prnt/cid/2196294",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "'King' movie review: The Christmas gift when Santa hates you",
+     "url": "https://www.deccanherald.com/entertainment/king-movie-review-the-christmas-gift-when-santa-hates-you-4266801",
+     "source": "Deccan Herald"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 379
+  },
+  {
+   "title": "+82",
+   "traffic": 200,
+   "startedAt": 1798399200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqaAokDEOB9Dmd28pprgor5PsPwH_rRzb_T7aTQyq-8vxkgYE-SP5FNGQZ5kY",
+   "news": [
+    {
+     "title": "Foreigner Founder Mick Jones Reveals Parkinson's Diagnosis as He Turns 82",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/foreigner-founder-mick-jones-reveals-161100592.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "3 crash deaths, 32 DUIs reported in Ga. over Christmas holiday travel period",
+     "url": "https://www.wrdw.com/2026/12/26/3-crash-deaths-32-duis-reported-ga-over-christmas-holiday-travel-period/",
+     "source": "WRDW"
+    },
+    {
+     "title": "5 dead during Georgia Christmas travel period as troopers investigate 82 crashes",
+     "url": "https://www.yahoo.com/news/articles/5-dead-during-georgia-christmas-124300618.html",
+     "source": "Yahoo"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 147
+  },
+  {
+   "title": "premier league stats",
+   "traffic": 200,
+   "startedAt": 1798396800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR09SS5lf-sr13mlV-NTcFQ6mIajz0dRZhmb6lEPMlQXdtrlwTa8dn9rAqpZZ0",
+   "news": [
+    {
+     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+     "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+     "source": "BBC"
+    },
+    {
+     "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+     "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Why is Florian Wirtz not starting for Liverpool on Boxing Day?",
+     "url": "https://www.goal.com/en-in/news/why-is-florian-wirtz-not-starting-for-liverpool-on-boxing-day/blt5556fa7cce4a498f",
+     "source": "Goal.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 99
+  },
+  {
+   "title": "breaking bad",
+   "traffic": 100,
+   "startedAt": 1798400400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLgAEeAb8HHVZ0OTdq5e77RM9PmmjiMVcujgNjhxoKYKTxZSH4CH4EYdNecok",
+   "news": [
+    {
+     "title": "Forget ‘Breaking Bad,’ Jon Hamm’s Apple TV Crime Drama Is Your Next Antihero Binge",
+     "url": "https://collider.com/jon-hamm-your-friends-and-neighbors-apple-tv-crime-breaking-bad/",
+     "source": "Collider"
+    },
+    {
+     "title": "‘Breaking Bad’ Stars: Where Are They Now? (2 Co-Stars Went Into Business Together!)",
+     "url": "https://www.justjared.com/2026/12/26/breaking-bad-stars-where-are-they-now-2-co-stars-went-into-business-together-2/2/",
+     "source": "Just Jared"
+    },
+    {
+     "title": "‘Breaking Bad’ Stars: Where Are They Now? (2 Co-Stars Went Into Business Together!)",
+     "url": "https://www.justjared.com/2026/12/26/breaking-bad-stars-where-are-they-now-2-co-stars-went-into-business-together-2/",
+     "source": "Just Jared"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 97
+  },
+  {
+   "title": "aditya dhar",
+   "traffic": 100,
+   "startedAt": 1798399800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFlGU35uH1olFqZ_HLpnk04jYm2jUVbLLUVi4qoZe69k2I61sv8ZguoRIgHkY",
+   "news": [
+    {
+     "title": "Naseeruddin Shah’s Dhurandhar row didn’t deserve our attention. It’s a childish discourse",
+     "url": "https://theprint.in/opinion/naseeruddin-shah-dhurandhar-row/3135904/",
+     "source": "ThePrint"
+    },
+    {
+     "title": "Naseeruddin Shah hits back at Karan Johar: ‘Should I react to a wag’s garbled semantics?’",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+     "source": "The Indian Express"
+    },
+    {
+     "title": "'Naseeruddin Shah does not like successful people': Veteran actor has even slammed Amitabh Bachchan and Di",
+     "url": "https://m.economictimes.com/entertainment/bollywood/naseeruddin-shah-does-not-like-successful-people-veteran-actor-has-even-slammed-amitabh-bachchan-and-dilip-kumar-javed-akhtar-says-in-old-clip/articleshow/137085936.cms",
+     "source": "The Economic Times"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 84
+  },
+  {
+   "title": "fox",
+   "traffic": 100,
+   "startedAt": 1798397400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoQmht4GKqjc_nGPxLXAfBtMUo1RA2yQLJfUKsvb5MwMG7TFTtucGwbFjxQKg",
+   "news": [
+    {
+     "title": "Naval Academy Grad Turned Fox News Correspondent Lucas Tomlinson on Covering War Amid AI Fakes",
+     "url": "https://www.military.com/from-navy-officer-to-war-correspondent-fox-news-lucas-tomlinson-inside-conflict-journalism",
+     "source": "Military.com"
+    },
+    {
+     "title": "William Shatner recalls having no money and being homeless after ‘Star Trek’ was cancelled: ‘I had a divo",
+     "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/william-shatner-recalls-having-no-money-and-being-homeless-after-star-trek-was-cancelled-i-had-a-divorce-and-i-was-broke/articleshow/137074572.cms",
      "source": "The Times of India"
     },
     {
-     "title": "Aiden Markram registers his 8th duck in Test cricket: Stats",
-     "url": "https://www.newsbytesapp.com/news/sports/aiden-markram-s-poor-run-of-form-continues-versus-england/story",
-     "source": "NewsBytes"
+     "title": "Star Trek actor 'couldn't cash a $15 check' after portraying a sci-fi legend",
+     "url": "https://www.imdb.com/news/ni66169064/?ref_=tt_nwr_2",
+     "source": "IMDb"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2000
+   "perHour": 54
   },
   {
-   "title": "pune",
-   "traffic": 1000,
-   "startedAt": 1798383600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhXc3E28FrhuwfOuVdBhqxp2sK2BDVTZMYzyAJ-1PpuFKf8xzW28-NpcXTanE",
+   "title": "irandu vaanam box office collection",
+   "traffic": 100,
+   "startedAt": 1798397400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7useWW6ON4u1UoOUkV3My_UU0Z_LZ50C9FvMNVJkbC1qoSxTEgQ3-_dc1Xto",
    "news": [
     {
-     "title": "Pune Couple Arrested In Rs 92-Crore Bank Of Maharashtra Cyber Fraud Case",
-     "url": "https://www.ndtv.com/india-news/pune-couple-arrested-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-case-12517171",
-     "source": "NDTV"
-    },
-    {
-     "title": "Pune police arrest couple in Bank of Maharashtra's Rs 92.54-crore fraud case",
-     "url": "https://www.newindianexpress.com/states/maharashtra/2026/Dec/27/pune-police-arrest-couple-in-bank-of-maharashtras-rs-9254-crore-fraud-case",
+     "title": "Irandu Vaanam Movie Review: A gentle tale of defiant love",
+     "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/26/tamilreview2026dec25irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love",
      "source": "The New Indian Express"
     },
     {
-     "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
-     "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
-     "source": "The Hindu"
+     "title": "'Irandu Vaanam' Box Office Day 2: Mamitha Baiju and Vishnu Vishal-starrer surges 106% to cross ₹9 crore",
+     "url": "https://www.theweek.in/news/entertainment/2026/12/27/irandu-vaanam-box-office-day-2.html",
+     "source": "The Week"
+    },
+    {
+     "title": "Ram Kumar’s ‘Irandu Vaanam’ is a beautifully written romantic drama with beautiful performances by Vishnu Vishal and Mamitha Baiju",
+     "url": "https://baradwajrangan.wordpress.com/2026/12/25/irandu-vaanam/",
+     "source": "Baradwaj Rangan"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "జో రూట్",
-   "traffic": 500,
-   "startedAt": 1798383600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5ujF0Xmf4wpzxeZBb0Ay0JtXJ30nsorVXB61sP_xEJFZJTc57j1c3ebqRvVc",
-   "news": [
-    {
-     "title": "ENG vs SA: జో రూట్‌ ప్రపంచ రికార్డు.. తొలి ప్లేయర్‌గా",
-     "url": "https://www.sakshi.com/telugu-news/sports/joe-root-completes-7000-runs-wtc-becomes-1st-player-do-so-2998384",
-     "source": "Sakshi"
-    },
-    {
-     "title": "సచిన్ రికార్డును అతడు 100 శాతం బద్దలు కొడతాడు: జేమ్స్ ఆండర్సన్",
-     "url": "https://www.ap7am.com/tn/890909/joe-root-will-100-percent-break-sachin-record-says-james-anderson",
-     "source": "AP7AM"
-    },
-    {
-     "title": "సచిన్ టెండూల్కర్ రికార్డుకు మరింత దగ్గరగా జో రూట్... విరాట్ కోహ్లీ కొట్టకపోయినా, రూట్ కొట్టేసేలా ఉన్నాడే...",
-     "url": "https://telugu.timesnownews.com/sports/joe-root-scores-his-42nd-test-hundred-now-only-behind-sachin-tendulkar-and-kallis-article-156699272",
-     "source": "Times Now Telugu"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "highest score in t20i",
-   "traffic": 500,
-   "startedAt": 1798383600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROCafI7yNikT9ZMYWkF8HP5x7lqdxmZLWwbq0f7t-XC0XWhPytfzucr5aduLM",
-   "news": [
-    {
-     "title": "Listing the highest powerplay totals for India in T20Is",
-     "url": "https://www.newsbytesapp.com/news/sports/highest-powerplay-totals-for-india-in-t20i-cricket/story",
-     "source": "NewsBytes"
-    },
-    {
-     "title": "Highest T20I Powerplay Score: India record 100+ score for 3rd Time, create New Record",
-     "url": "https://www.mykhel.com/cricket/highest-t20i-powerplay-score-india-record-100-score-for-3rd-time-create-new-record-463197.html",
-     "source": "myKhel"
-    },
-    {
-     "title": "Most 50+ scores in a T20I calendar year for India",
-     "url": "https://www.aninews.in/gallery/most-50-scores-in-a-t20i-calendar-year-for-india20261226123816/",
-     "source": "ANI News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "ওয়েস্ট বেঙ্গল",
-   "traffic": 200,
-   "startedAt": 1798384200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRps8d6sR7ijvAXywslxWxxEiFAuZMdNqu3-HIfp8D7GXsWIpbyPodVFHqzvDE",
-   "news": [
-    {
-     "title": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে?",
-     "url": "https://eisamay.com/west-bengal-news/kolkata-news/west-bengal-name-change-paschim-banga-documents-impact/200583866.cms",
-     "source": "Ei Samay"
-    },
-    {
-     "title": "নাম দিয়ে যায় চেনা... পালাবদলের বঙ্গে নামবদলের হিড়িক! কোন কোন পরিবর্তনের সাক্ষী রাজ্যবাসী?",
-     "url": "https://www.sangbadpratidin.in/kolkata/look-back-2026-which-roads-in-the-state-have-received-proposals-for-renaming-in-the-year-2026/pid/1479658/",
-     "source": "Sangbad Pratidin"
-    },
-    {
-     "title": "নাম বদল এ বার বিশ্ব বাংলা স্টলের, মুখ্যমন্ত্রীর সবুজ সংকেত পেলেই কার্যকর করবে ক্ষুদ্র ও কুটির শিল্প দফতর",
-     "url": "https://www.anandabazar.com/west-bengal/name-change-now-for-biswa-bangla-stalls-msme-department-awaits-the-chief-minister-suvendu-adhikaris-green-signal-to-implement-it-dgtl/cid/1735166",
-     "source": "Anandabazar Patrika"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "india national cricket team vs zimbabwe national cricket team players",
-   "traffic": 200,
-   "startedAt": 1798384200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqYYL8I5NApfZPUVYHV49_iUt87jwOIsWLZLl7swTNMOKWdC4qBLvDDzGWfu8",
-   "news": [
-    {
-     "title": "1983 WC Winner Backs Yashasvi Jaiswal For Zimbabwe ODIs, Questions India's Rest Policy: 'He Could Have Been Played'",
-     "url": "https://www.outlookindia.com/sports/cricket/kris-srikkanth-backs-yashasvi-jaiswal-for-zimbabwe-odis-questions-indias-rest-policy-ind-vs-zim",
-     "source": "Outlook India"
-    },
-    {
-     "title": "Are India doing mistake by not making Yashasvi Jaiswal play in ODIs?",
-     "url": "https://khelnow.com/cricket/yashasvi-jaiswal-india-2027-world-cup-202612",
-     "source": "Khel Now"
-    },
-    {
-     "title": "\"Giving Free Indian Caps\": Krishnamachari Srikkanth's Explosive Rant Over BCCI Selection For Zimbabwe ODIs",
-     "url": "https://sports.ndtv.com/cricket/bcci-selectors-blasted-by-world-cup-winner-k-srikkanth-for-random-selection-for-zimbabwe-odis-ask-yashasvi-jaiswal-12514424",
-     "source": "NDTV Sports"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
+   "perHour": 54
   }
  ]
 }
