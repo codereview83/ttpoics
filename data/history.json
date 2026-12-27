@@ -8,76 +8,6 @@
    "status": "falling",
    "from": null
   },
-  "ajay singh spicejet": {
-   "traffic": 100,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798230600000,
-   "status": "new",
-   "from": null
-  },
-  "last christmas": {
-   "traffic": 200,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798230600000,
-   "status": "new",
-   "from": null
-  },
-  "nfl": {
-   "traffic": 100,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798230000000,
-   "status": "new",
-   "from": null
-  },
-  "punjab congress candidates": {
-   "traffic": 1000,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798229400000,
-   "status": "new",
-   "from": null
-  },
-  "tubi": {
-   "traffic": 100,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798228800000,
-   "status": "new",
-   "from": null
-  },
-  "werwulf": {
-   "traffic": 200,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798227600000,
-   "status": "new",
-   "from": null
-  },
-  "नसीरुद्दीन शाह": {
-   "traffic": 200,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798227600000,
-   "status": "new",
-   "from": null
-  },
-  "epfo provident fund amnesty extension": {
-   "traffic": 1000,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798227000000,
-   "status": "new",
-   "from": null
-  },
-  "celtics vs heat": {
-   "traffic": 500,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798226400000,
-   "status": "new",
-   "from": null
-  },
-  "nishikant dubey": {
-   "traffic": 200,
-   "lastSeen": 1798233638617,
-   "grewAt": 1798226400000,
-   "status": "new",
-   "from": null
-  },
   "ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್": {
    "traffic": 100,
    "lastSeen": 1798251741261,
@@ -348,6 +278,76 @@
    "traffic": 20000,
    "lastSeen": 1798318556777,
    "grewAt": 1798312200000,
+   "status": "new",
+   "from": null
+  },
+  "ऑस्ट्रेलिया बनाम न्यूजीलैंड": {
+   "traffic": 2000,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798332000000,
+   "status": "new",
+   "from": null
+  },
+  "రైతు": {
+   "traffic": 500,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798331400000,
+   "status": "new",
+   "from": null
+  },
+  "neet": {
+   "traffic": 2000,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798331400000,
+   "status": "new",
+   "from": null
+  },
+  "home": {
+   "traffic": 100,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798331400000,
+   "status": "new",
+   "from": null
+  },
+  "सुधाकर सिंह": {
+   "traffic": 200,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798330800000,
+   "status": "new",
+   "from": null
+  },
+  "michael rae": {
+   "traffic": 1000,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798330800000,
+   "status": "new",
+   "from": null
+  },
+  "pat cummins": {
+   "traffic": 200,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798330800000,
+   "status": "new",
+   "from": null
+  },
+  "alex carey": {
+   "traffic": 5000,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798330200000,
+   "status": "new",
+   "from": null
+  },
+  "cameron green": {
+   "traffic": 200,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798330200000,
+   "status": "new",
+   "from": null
+  },
+  "ஓய்வூதியம்": {
+   "traffic": 200,
+   "lastSeen": 1798332771723,
+   "grewAt": 1798329600000,
    "status": "new",
    "from": null
   }
