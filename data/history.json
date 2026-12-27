@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி": {
-   "traffic": 500,
-   "lastSeen": 1798251741261,
-   "grewAt": 0,
-   "status": "falling",
-   "from": null
-  },
-  "ವೆಂಕಟೇಶ್ ಪ್ರಸಾದ್": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798251000000,
-   "status": "new",
-   "from": null
-  },
-  "cm kamal.up.gov.in status check online": {
-   "traffic": 1000,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798250400000,
-   "status": "new",
-   "from": null
-  },
-  "pyaar ka pressure cooker": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798250400000,
-   "status": "new",
-   "from": null
-  },
-  "prajavani": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798250400000,
-   "status": "new",
-   "from": null
-  },
-  "pakistan": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798250400000,
-   "status": "new",
-   "from": null
-  },
-  "पर": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798250400000,
-   "status": "new",
-   "from": null
-  },
-  "भारतीय पुलिस सेवा": {
-   "traffic": 200,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798249800000,
-   "status": "new",
-   "from": null
-  },
-  "ક્રિકેટ": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798249800000,
-   "status": "new",
-   "from": null
-  },
-  "आज शाम का मौसम": {
-   "traffic": 100,
-   "lastSeen": 1798251741261,
-   "grewAt": 1798249800000,
-   "status": "new",
-   "from": null
-  },
   "sta vs sco": {
    "traffic": 500,
    "lastSeen": 1798279562985,
@@ -348,6 +278,76 @@
    "traffic": 200,
    "lastSeen": 1798332771723,
    "grewAt": 1798329600000,
+   "status": "new",
+   "from": null
+  },
+  "मंत्री": {
+   "traffic": 200,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354800000,
+   "status": "new",
+   "from": null
+  },
+  "melbourne city fc vs auckland fc": {
+   "traffic": 200,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354800000,
+   "status": "new",
+   "from": null
+  },
+  "सकरमाउथ कैटफिश": {
+   "traffic": 100,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354800000,
+   "status": "new",
+   "from": null
+  },
+  "uday saharan": {
+   "traffic": 5000,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354200000,
+   "status": "new",
+   "from": null
+  },
+  "డేవిడ్ వార్నర్": {
+   "traffic": 200,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354200000,
+   "status": "new",
+   "from": null
+  },
+  "टेंबा बावुमा": {
+   "traffic": 2000,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354200000,
+   "status": "new",
+   "from": null
+  },
+  "gujarat vs mumbai": {
+   "traffic": 200,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798354200000,
+   "status": "new",
+   "from": null
+  },
+  "australia national cricket team vs new zealand national cricket team": {
+   "traffic": 50000,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798353600000,
+   "status": "new",
+   "from": null
+  },
+  "ऑस्ट्रेलिया राष्ट्रीय क्रिकेट टीम बनाम न्यूज़ीलैंड क्रिकेट टीम": {
+   "traffic": 2000,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798353600000,
+   "status": "new",
+   "from": null
+  },
+  "వెండి": {
+   "traffic": 2000,
+   "lastSeen": 1798355882947,
+   "grewAt": 1798353600000,
    "status": "new",
    "from": null
   }
