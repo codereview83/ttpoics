@@ -1,268 +1,268 @@
 {
- "updatedAt": 1798355882947,
+ "updatedAt": 1798385004568,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "australia national cricket team vs new zealand national cricket team",
-   "traffic": 50000,
-   "startedAt": 1798353600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIV48GcUTjy2xGEpIQPT401QqljKgalNZqPXmvQWCwZ9ewZ9nhugbQ1DQb38E",
+   "title": "कल का मौसम",
+   "traffic": 1000000,
+   "startedAt": 1798384200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8At3BqnQY1B8blCHNDKia26oEedax5YyhveeLxICHJAlohPmJkpBQaOewP_Q",
    "news": [
     {
-     "title": "Australia v New Zealand: third men’s Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
-     "url": "https://www.reuters.com/sports/cricket/new-zealand-win-toss-field-third-test-v-australia-2026-12-25/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Australia vs NZ third Test LIVE: Victorian spinner strikes as NZ loses second wicket chasing 228",
-     "url": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html",
-     "source": "SMH.com.au"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 78845
-  },
-  {
-   "title": "uday saharan",
-   "traffic": 5000,
-   "startedAt": 1798354200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbY6bsar5gQXgAvYGHJOch5PiD7ypRdMD304pWlTWNW5RlhidiEqgJolzqEDQ",
-   "news": [
-    {
-     "title": "Vijay Hazare Trophy 2026-27: Punjab captain Uday Saharan, picked by LSG for IPL 2027, hits third century in six matches",
-     "url": "https://sportstar.thehindu.com/cricket/domestic/uday-saharan-century-punjab-vs-goa-vijay-hazare-trophy-2026-lsg-ipl-2027-stats/article71861463.ece",
-     "source": "Sportstar"
-    },
-    {
-     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-     "url": "https://www.cricbuzz.com/player-match-performance/match/166101/player/23881/batting?inningsId=1",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Punjab vs Goa Vijay Hazare Trophy Live Streaming: Where to Watch Uday Saharan & Harpreet Brar?",
-     "url": "https://www.sportsdunia.com/cricket-news/punjab-vs-goa-vht-live-streaming-elite-group-c-2026-27",
-     "source": "Sportsdunia"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 10000
-  },
-  {
-   "title": "टेंबा बावुमा",
-   "traffic": 2000,
-   "startedAt": 1798354200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDO8QHxAoOq0ZqG8_nZ-p6F0vqA__4XfPvzH3yNehRD7Yl925wN9Daw7lI9y4",
-   "news": [
-    {
-     "title": "दक्षिण अफ्रीका vs इंग्लैंड, दूसरा टेस्ट टेस्ट - Basil D'Oliveira Trophy, 2026/27 लाइव स्कोरकार्ड",
-     "url": "https://www.aajtak.in/live-score/cricket/south-africa-england-live-cricket-scorecard-269794",
-     "source": "AajTak"
-    },
-    {
-     "title": "टेम्बा बावुमा ने खेली अर्धशतकीय पारी, साउथ अफ्रीका ने ऑस्ट्रेलिया के खिलाफ बनाए 247 रन; डैन लॉरेंस ने लिए सबसे ज्यादा विकेट",
-     "url": "https://www.jansatta.com/khel/temba-bavuma-hit-84-runs-south-africa-scored-247-runs-vs-australia-in-1st-innings-2nd-test-dan-lawrence-ollie-robinson-jofra-archer/4832489/",
-     "source": "Jansatta"
-    },
-    {
-     "title": "सेंचुरियन टेस्ट में साउथ अफ्रीका की खराब शुरुआत: 32 रन पर 3 विकेट गंवाए; रॉबिन्सन ने मार्करम को जीरो पर बोल...",
-     "url": "https://www.bhaskar.com/g/g/sports/cricket/news/south-africa-vs-england-centurion-test-markram-robinson-cricket-140104860.html",
-     "source": "Dainik Bhaskar"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 4000
-  },
-  {
-   "title": "ऑस्ट्रेलिया राष्ट्रीय क्रिकेट टीम बनाम न्यूज़ीलैंड क्रिकेट टीम",
-   "traffic": 2000,
-   "startedAt": 1798353600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIV48GcUTjy2xGEpIQPT401QqljKgalNZqPXmvQWCwZ9ewZ9nhugbQ1DQb38E",
-   "news": [
-    {
-     "title": "Australia v New Zealand: third men’s Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Australia v New Zealand: third men’s Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
-     "url": "https://www.reuters.com/sports/cricket/new-zealand-win-toss-field-third-test-v-australia-2026-12-25/",
-     "source": "Reuters"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 3154
-  },
-  {
-   "title": "వెండి",
-   "traffic": 2000,
-   "startedAt": 1798353600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiU8xV50HLdNnzlnfNjdx4ttX53GjduktOXbAYLRe8ykY48kfAA3BHI3QIOg4",
-   "news": [
-    {
-     "title": "Gold and Silver Prices Today: తెలుగు రాష్ట్రాల్లోని ప్రధాన నగరాల్లో బంగారం, వెండి ధరలు ఇలా..(26-12-2026)",
-     "url": "https://www.eenadu.net/telugu-news/business/gold-and-silver-prices-today-in-cities-hyderabad-vijayawada-vizag-on-26th-december-2026/0101/126236240",
-     "source": "Eenadu"
-    },
-    {
-     "title": "2026లో 15% పడిపోయిన బంగారం.. 2027లో 20% పెరుగుతుందా? గోల్డ్‌మన్ సాక్స్, యూబీఎస్ అంచనాలివే..",
-     "url": "https://telugu.economictimes.com/markets/gold-silver-rates/gold-outlook-2027-wall-street-sees-20-percent-rebound-goldman-sachs-ubs-bofa-usd-5000-target/articleshow/137058256.cms",
-     "source": "The Economic Times Telugu"
-    },
-    {
-     "title": "పసిడి ధరల్లో డౌన్ ఫాల్- రేపటి నుంచే.. !!",
-     "url": "https://telugu.oneindia.com/news/business/gold-prices-ended-unchanged-in-the-domestic-market-as-weighed-the-possibility-of-further-us-fed-rate-520975.html",
-     "source": "Oneindia Telugu"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 3154
-  },
-  {
-   "title": "मंत्री",
-   "traffic": 200,
-   "startedAt": 1798354800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqAd37xuz00sopLIF4DN5FygXMFa-chSWnVCTRncmB7y1Wx0YcTdgvgfDOGBg",
-   "news": [
-    {
-     "title": "यूपी MLC चुनाव: मंत्री स्वतंत्र देव सिंह और ए के शर्मा को मौका क्यों नहीं? BJP की लिस्ट की बड़ी बातें",
-     "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-mlc-elections-bjp-list-swatantra-dev-singh-ak-sharma-dropped-reason-ntc-dhrj-dskc-2731754-2026-12-26",
-     "source": "AajTak"
-    },
-    {
-     "title": "UP MLC चुनाव के लिए भाजपा ने उम्मीदवारों के नाम का किया ऐलान, किस किसका है नाम, देखें पूरी लिस्ट",
-     "url": "https://www.indiatv.in/uttar-pradesh/up-mlc-elections-bjp-announces-candidates-names-dara-singh-chauhan-pooja-pal-see-full-list-2026-12-26-1261664",
+     "title": "जम्मू-कश्मीर-लद्दाख में भारी बारिश का रेड अलर्ट, यूपी समेत कई राज्यों में बरसात के साथ गिर सकते हैं ओले; चल",
+     "url": "https://www.indiatv.in/india/national/imd-weather-forecast-heavy-rainfall-alert-in-jammu-kashmir-himachal-uttarakhand-up-haryana-punjab-and-others-2026-12-27-1261738",
      "source": "India TV Hindi"
     },
     {
-     "title": "सपा ने विधान परिषद चुनाव के लिए तीन उम्मीदवारों के नाम घोषित किए",
-     "url": "https://hindi.theprint.in/india/sp-announced-the-names-of-three-candidates-for-the-legislative-council-elections-2/1107621/",
-     "source": "ThePrint Hindi"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "melbourne city fc vs auckland fc",
-   "traffic": 200,
-   "startedAt": 1798354800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRAnZIdy1NzQn4O8bYyR3bJpmQ3iQUuFMkNW-v4-RdQ36dZYf8CIWO-7H6pZ0",
-   "news": [
-    {
-     "title": "Melbourne City vs Auckland: match statistics and data",
-     "url": "https://betmines.com/matches/predictions-melbourne-city-auckland_19758775",
-     "source": "BetMines"
-    },
-    {
-     "title": "Melbourne City FC vs Auckland FC prediction and betting tips 27 December 2026",
-     "url": "https://dailysports.net/predictions/can-melbourne-city-put-together-a-convincing-performance-prediction-for-the-match-against-auckland-december-27/",
-     "source": "Dailysports"
-    },
-    {
-     "title": "Melbourne City FC vs Auckland FC Prediction and Betting Tips | December 27th 2026",
-     "url": "https://www.sportskeeda.com/football/melbourne-city-fc-vs-auckland-fc-prediction-betting-tips-december-27th-2026",
-     "source": "Sportskeeda"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "డేవిడ్ వార్నర్",
-   "traffic": 200,
-   "startedAt": 1798354200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa707vu3mPhwbvbgSBvXJ92aVjMS3gLgLH4ojgMScKHqFaMY2EECXfVDcjcJw",
-   "news": [
-    {
-     "title": "ఐపీఎల్‌కు గుడ్‌బై.. పాకిస్థాన్‌ లీగ్‌లో చేరడంపై డేవిడ్ వార్నర్ క్లారిటీ",
-     "url": "https://www.ap7am.com/tn/891633/david-warner-clarifies-joining-pakistan-super-league-after-ipl-exit",
-     "source": "AP7AM"
-    },
-    {
-     "title": "PSL - David Warner: పీఎస్‌ఎల్‌కు వార్నర్.. పాక్‌ ప్లేయర్లకు అంత డిమాండ్‌ లేదు",
-     "url": "https://www.eenadu.net/telugu-news/sports/david-warner-joins-pakistan-super-league-franchise/0401/126234707",
-     "source": "Eenadu"
-    },
-    {
-     "title": "పీఎస్ఎల్‌కు డేవిడ్ వార్నర్.. కొత్త ఫ్రాంచైజీతో ఒప్పందం!",
-     "url": "https://www.andhrajyothy.com/2026/sports/david-warner-joins-psl-2027-the-pindiz-signs-one-year-contract-srav-1588820.html",
-     "source": "Andhrajyothy"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "gujarat vs mumbai",
-   "traffic": 200,
-   "startedAt": 1798354200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnYFAawNsy4se3md-FDYeef6FmnBVLUXRfzDMGUgN_FS50BXNHuLDjgTf6LEQ",
-   "news": [
-    {
-     "title": "GB vs MUMR, Qualifier 3 (Winner of 60th and Winner of 90th), Indian Softball Cricket League 2026 - Commentary",
-     "url": "https://www.cricbuzz.com/live-cricket-scores/179391/gb-vs-mumr-qualifier-3-winner-of-60th-and-winner-of-90th-indian-softball-cricket-league-2026",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "GB vs MUMR, Qualifier 3 (Winner of 60th and Winner of 90th), Indian Softball Cricket League 2026 - Scorecard",
-     "url": "https://www.cricbuzz.com/live-cricket-scorecard/179391/gb-vs-mumr-qualifier-3-winner-of-60th-and-winner-of-90th-indian-softball-cricket-league-2026",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Guj vs Mumbai: Gujarat vs Mumbai, Match 85, 27 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-     "url": "https://www.bcci.tv/matches/c7439c22-d75d-4fb9-8fb9-7259c2e870ee/gujarat-vs-mumbai/stats",
-     "source": "BCCI"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "सकरमाउथ कैटफिश",
-   "traffic": 100,
-   "startedAt": 1798354800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1eDQoQR15RZQcWQt0O6cwU8I4WanUNnPlYzbTKi_XNV-PEtdh77q7Gg6uPU8",
-   "news": [
-    {
-     "title": "उज्‍जैन की शिप्रा नदी में कैसे पहुंची दक्षिण अमेरिकी मछली? सकरमाउथ कैटफिश से देशी मछलियों को खतरा",
-     "url": "https://www.aajtak.in/madhya-pradesh/story/ujjain-shipra-river-invasive-suckermouth-catfish-found-fisheries-department-warns-lcln-strc-2731037-2026-12-25",
+     "title": "दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम",
+     "url": "https://www.aajtak.in/india/news/story/delhi-ncr-north-india-weather-rain-hailstorm-snowfall-dense-fog-alert-ntc-apdy-dskc-2732045-2026-12-27",
      "source": "AajTak"
     },
     {
-     "title": "एमपी: रोहू-कतला समेत कई मछलियों के अस्तित्व पर खतरा, क्षिप्रा में मिली आक्रामक सकरमाउथ कैटफिश",
-     "url": "https://www.amarujala.com/madhya-pradesh/ujjain/invasive-suckermouth-catfish-spotted-in-kshipra-river-for-the-first-time-experts-warn-of-threat-to-dams-and-ecosystem-ujjain-news-c-1-1-noi1228-5073646-2026-12-26",
-     "source": "Amar Ujala"
-    },
-    {
-     "title": "क्षिप्रा नदी में दिखी दक्षिण अमेरिकी मछली सकरमाउथ कैटफिश: स्थानीय मछलियों के अस्तित्व और नदी के इकोसिस्टम प...",
-     "url": "https://www.bhaskar.com/local/mp/ujjain/news/shipra-river-ecosystem-threatened-suckermouth-catfish-ujjain-news-140107889.html",
-     "source": "Dainik Bhaskar"
+     "title": "पहाड़ों पर बर्फबारी से दिल्ली, यूपी-बिहार में बढ़ी ठंड; नए साल पर कैसा रहेगा मौसम का मिजाज? IMD का नया अपडेट",
+     "url": "https://www.jagran.com/news/national-india-weather-update-rain-snow-fog-cold-wave-alerts-news-in-hindi-40483119.html",
+     "source": "Jagran"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 2000000
+  },
+  {
+   "title": "south africa national cricket team vs england cricket team",
+   "traffic": 50000,
+   "startedAt": 1798383600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOlpjoB3x1RhNZ7_wEGUfP27RRn-eD8JJmdDpMmefa9ZLiJgH5IsnK0tZ4QuI",
+   "news": [
+    {
+     "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
+     "url": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
+     "source": "BBC"
+    },
+    {
+     "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "South Africa claims four wickets to leave England still trailing by 141 runs in Boxing Day test",
+     "url": "https://www.10tv.com/article/syndication/associatedpress/south-africa-claims-four-wickets-to-leave-england-still-trailing-by-141-runs-in-boxing-day-test/616-83685cd6-aeb6-46e1-ba60-f4b4a87b2231",
+     "source": "10TV"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 100000
+  },
+  {
+   "title": "al-nassr vs al wasl",
+   "traffic": 10000,
+   "startedAt": 1798384200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc1NRLdqdMQGUOwLoLeL3BKtIVD5q63xCiw1eQ5QOrxGaaAMDYILMVR_GSAgc",
+   "news": [
+    {
+     "title": "Cristiano Ronaldo's 1,000-Goal Pursuit Faces Pause as Ange Postecoglou Weighs Squad Rotation for Al Wasl Clash",
+     "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-1000-goal-pursuit-faces-pause-as-ange-postecoglou-weighs-squad-rotation-for-al-wasl-clash-20261225-0028.html",
+     "source": "Soy Futbol"
+    },
+    {
+     "title": "Al Nassr v Al Wasl: only two foreign players in the squad",
+     "url": "https://jadwallive.com/en/news/21853",
+     "source": "jadwallive.com"
+    },
+    {
+     "title": "Al-Nassr – Al-Wasl SC – live · stream · lineups | AFC Champions League Elite | All Football",
+     "url": "https://m.dongqiudi.com/en/live/4621430",
+     "source": "懂球帝"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 20000
+  },
+  {
+   "title": "kerala lottery results",
+   "traffic": 10000,
+   "startedAt": 1798383600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmlP-WjTju7yWQyzrD7DaArPHzKP8HT_Ewd2dwDFs4NItRTBMdq_pXPDEjA7M",
+   "news": [
+    {
+     "title": "Kerala lottery Samrudhi SM-87 result today 27/12/2026: ₹1 cr first prize for MD 686107 | Check complete list",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/27/samrudhi-sm-87-lottery-results-kerala-1-crore-first-prize-list-winners-live.html",
+     "source": "Onmanorama"
+    },
+    {
+     "title": "Kerala Lottery results Karunya KR-781 weekly lottery Saturday (December 26, 2026) winner list and how to claim prizes",
+     "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/26/kerala-lottery-result-karunya-kr-weekly-list-of-winners-claim-prizes-every-saturday-draw-rs-1-crore-first-prize-25-lakh-second-prize-10-lakh-third-prize.html",
+     "source": "The Week"
+    },
+    {
+     "title": "Kerala Lottery Results Today (23-12-2026) Live At 3PM For Dhanalekshmi DL 83; Full Winners List, How To Claim?",
+     "url": "https://www.goodreturns.in/news/kerala-lottery-results-today-23-12-2026-live-at-3pm-for-dhanalekshmi-dl-83-winners-list-how-to-claim-1556049.html",
+     "source": "Goodreturns"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 20000
+  },
+  {
+   "title": "aiden markram",
+   "traffic": 1000,
+   "startedAt": 1798384200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1xN7xF3x0_3JsYZMH4YG1YvvhmGREWk1txLwvN4XKeywu5DooxKRRiM4yrnE",
+   "news": [
+    {
+     "title": "South Africa vs England - Ollie Robinson gets out Aiden Markram and David Bedingham",
+     "url": "https://www.skysports.com/cricket/video/13627449/south-africa-vs-england-ollie-robinson-gets-out-marques-ackerman-in-opening-over",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "'Bat Markram at no.5': Kevin Pietersen calls for South Africa's opening shake-up after four- ball duck",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bat-markram-at-no-5-kevin-pietersen-calls-for-south-africas-opening-shake-up-after-four-ball-duck/articleshow/137063758.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Aiden Markram registers his 8th duck in Test cricket: Stats",
+     "url": "https://www.newsbytesapp.com/news/sports/aiden-markram-s-poor-run-of-form-continues-versus-england/story",
+     "source": "NewsBytes"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 2000
+  },
+  {
+   "title": "pune",
+   "traffic": 1000,
+   "startedAt": 1798383600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhXc3E28FrhuwfOuVdBhqxp2sK2BDVTZMYzyAJ-1PpuFKf8xzW28-NpcXTanE",
+   "news": [
+    {
+     "title": "Pune Couple Arrested In Rs 92-Crore Bank Of Maharashtra Cyber Fraud Case",
+     "url": "https://www.ndtv.com/india-news/pune-couple-arrested-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-case-12517171",
+     "source": "NDTV"
+    },
+    {
+     "title": "Pune police arrest couple in Bank of Maharashtra's Rs 92.54-crore fraud case",
+     "url": "https://www.newindianexpress.com/states/maharashtra/2026/Dec/27/pune-police-arrest-couple-in-bank-of-maharashtras-rs-9254-crore-fraud-case",
+     "source": "The New Indian Express"
+    },
+    {
+     "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
+     "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
+     "source": "The Hindu"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 2000
+  },
+  {
+   "title": "జో రూట్",
+   "traffic": 500,
+   "startedAt": 1798383600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5ujF0Xmf4wpzxeZBb0Ay0JtXJ30nsorVXB61sP_xEJFZJTc57j1c3ebqRvVc",
+   "news": [
+    {
+     "title": "ENG vs SA: జో రూట్‌ ప్రపంచ రికార్డు.. తొలి ప్లేయర్‌గా",
+     "url": "https://www.sakshi.com/telugu-news/sports/joe-root-completes-7000-runs-wtc-becomes-1st-player-do-so-2998384",
+     "source": "Sakshi"
+    },
+    {
+     "title": "సచిన్ రికార్డును అతడు 100 శాతం బద్దలు కొడతాడు: జేమ్స్ ఆండర్సన్",
+     "url": "https://www.ap7am.com/tn/890909/joe-root-will-100-percent-break-sachin-record-says-james-anderson",
+     "source": "AP7AM"
+    },
+    {
+     "title": "సచిన్ టెండూల్కర్ రికార్డుకు మరింత దగ్గరగా జో రూట్... విరాట్ కోహ్లీ కొట్టకపోయినా, రూట్ కొట్టేసేలా ఉన్నాడే...",
+     "url": "https://telugu.timesnownews.com/sports/joe-root-scores-his-42nd-test-hundred-now-only-behind-sachin-tendulkar-and-kallis-article-156699272",
+     "source": "Times Now Telugu"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "highest score in t20i",
+   "traffic": 500,
+   "startedAt": 1798383600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROCafI7yNikT9ZMYWkF8HP5x7lqdxmZLWwbq0f7t-XC0XWhPytfzucr5aduLM",
+   "news": [
+    {
+     "title": "Listing the highest powerplay totals for India in T20Is",
+     "url": "https://www.newsbytesapp.com/news/sports/highest-powerplay-totals-for-india-in-t20i-cricket/story",
+     "source": "NewsBytes"
+    },
+    {
+     "title": "Highest T20I Powerplay Score: India record 100+ score for 3rd Time, create New Record",
+     "url": "https://www.mykhel.com/cricket/highest-t20i-powerplay-score-india-record-100-score-for-3rd-time-create-new-record-463197.html",
+     "source": "myKhel"
+    },
+    {
+     "title": "Most 50+ scores in a T20I calendar year for India",
+     "url": "https://www.aninews.in/gallery/most-50-scores-in-a-t20i-calendar-year-for-india20261226123816/",
+     "source": "ANI News"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "ওয়েস্ট বেঙ্গল",
+   "traffic": 200,
+   "startedAt": 1798384200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRps8d6sR7ijvAXywslxWxxEiFAuZMdNqu3-HIfp8D7GXsWIpbyPodVFHqzvDE",
+   "news": [
+    {
+     "title": "রাজ্যের নাম ইংরেজিতে ‘পশ্চিমবঙ্গ’ হলে, আপনাকে ঠিক কোন কাজগুলি করতে হতে পারে?",
+     "url": "https://eisamay.com/west-bengal-news/kolkata-news/west-bengal-name-change-paschim-banga-documents-impact/200583866.cms",
+     "source": "Ei Samay"
+    },
+    {
+     "title": "নাম দিয়ে যায় চেনা... পালাবদলের বঙ্গে নামবদলের হিড়িক! কোন কোন পরিবর্তনের সাক্ষী রাজ্যবাসী?",
+     "url": "https://www.sangbadpratidin.in/kolkata/look-back-2026-which-roads-in-the-state-have-received-proposals-for-renaming-in-the-year-2026/pid/1479658/",
+     "source": "Sangbad Pratidin"
+    },
+    {
+     "title": "নাম বদল এ বার বিশ্ব বাংলা স্টলের, মুখ্যমন্ত্রীর সবুজ সংকেত পেলেই কার্যকর করবে ক্ষুদ্র ও কুটির শিল্প দফতর",
+     "url": "https://www.anandabazar.com/west-bengal/name-change-now-for-biswa-bangla-stalls-msme-department-awaits-the-chief-minister-suvendu-adhikaris-green-signal-to-implement-it-dgtl/cid/1735166",
+     "source": "Anandabazar Patrika"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "india national cricket team vs zimbabwe national cricket team players",
+   "traffic": 200,
+   "startedAt": 1798384200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqYYL8I5NApfZPUVYHV49_iUt87jwOIsWLZLl7swTNMOKWdC4qBLvDDzGWfu8",
+   "news": [
+    {
+     "title": "1983 WC Winner Backs Yashasvi Jaiswal For Zimbabwe ODIs, Questions India's Rest Policy: 'He Could Have Been Played'",
+     "url": "https://www.outlookindia.com/sports/cricket/kris-srikkanth-backs-yashasvi-jaiswal-for-zimbabwe-odis-questions-indias-rest-policy-ind-vs-zim",
+     "source": "Outlook India"
+    },
+    {
+     "title": "Are India doing mistake by not making Yashasvi Jaiswal play in ODIs?",
+     "url": "https://khelnow.com/cricket/yashasvi-jaiswal-india-2027-world-cup-202612",
+     "source": "Khel Now"
+    },
+    {
+     "title": "\"Giving Free Indian Caps\": Krishnamachari Srikkanth's Explosive Rant Over BCCI Selection For Zimbabwe ODIs",
+     "url": "https://sports.ndtv.com/cricket/bcci-selectors-blasted-by-world-cup-winner-k-srikkanth-for-random-selection-for-zimbabwe-odis-ask-yashasvi-jaiswal-12514424",
+     "source": "NDTV Sports"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
   }
  ]
 }
