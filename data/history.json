@@ -1,143 +1,10 @@
 {
  "geo": "IN",
  "topics": {
-  "erling haaland": {
-   "traffic": 200,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798317000000,
-   "status": "new",
-   "from": null
-  },
-  "amitabh bachchan": {
-   "traffic": 1000,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798315800000,
-   "status": "new",
-   "from": null
-  },
   "mammootty": {
    "traffic": 100,
    "lastSeen": 1798404097330,
    "grewAt": 1798315200000,
-   "status": "new",
-   "from": null
-  },
-  "matias fernandez-pardo": {
-   "traffic": 200,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798314600000,
-   "status": "new",
-   "from": null
-  },
-  "pm kisan yojana": {
-   "traffic": 100,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798314600000,
-   "status": "new",
-   "from": null
-  },
-  "sonmarg": {
-   "traffic": 100,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798314600000,
-   "status": "new",
-   "from": null
-  },
-  "jk rowling": {
-   "traffic": 500,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798313400000,
-   "status": "new",
-   "from": null
-  },
-  "gulmarg temperature": {
-   "traffic": 200,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798312800000,
-   "status": "new",
-   "from": null
-  },
-  "hull city": {
-   "traffic": 100,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798312800000,
-   "status": "new",
-   "from": null
-  },
-  "newcastle vs man city": {
-   "traffic": 20000,
-   "lastSeen": 1798318556777,
-   "grewAt": 1798312200000,
-   "status": "new",
-   "from": null
-  },
-  "ऑस्ट्रेलिया बनाम न्यूजीलैंड": {
-   "traffic": 2000,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798332000000,
-   "status": "new",
-   "from": null
-  },
-  "రైతు": {
-   "traffic": 500,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798331400000,
-   "status": "new",
-   "from": null
-  },
-  "neet": {
-   "traffic": 2000,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798331400000,
-   "status": "new",
-   "from": null
-  },
-  "home": {
-   "traffic": 100,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798331400000,
-   "status": "new",
-   "from": null
-  },
-  "सुधाकर सिंह": {
-   "traffic": 200,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798330800000,
-   "status": "new",
-   "from": null
-  },
-  "michael rae": {
-   "traffic": 1000,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798330800000,
-   "status": "new",
-   "from": null
-  },
-  "pat cummins": {
-   "traffic": 200,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798330800000,
-   "status": "new",
-   "from": null
-  },
-  "alex carey": {
-   "traffic": 5000,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798330200000,
-   "status": "new",
-   "from": null
-  },
-  "cameron green": {
-   "traffic": 200,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798330200000,
-   "status": "new",
-   "from": null
-  },
-  "ஓய்வூதியம்": {
-   "traffic": 200,
-   "lastSeen": 1798332771723,
-   "grewAt": 1798329600000,
    "status": "new",
    "from": null
   },
@@ -341,6 +208,76 @@
    "traffic": 200,
    "lastSeen": 1798404097330,
    "grewAt": 1798396800000,
+   "status": "new",
+   "from": null
+  },
+  "మైత్రీ రంగా డాల్బీ సినిమా": {
+   "traffic": 1000,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "जागतिक विक्रम": {
+   "traffic": 200,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "மாணிக்கம் தாகூர்": {
+   "traffic": 100,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "షారుఖ్ ఖాన్": {
+   "traffic": 200,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "తిలక్ వర్మ": {
+   "traffic": 200,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "weather gurgaon": {
+   "traffic": 200,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "இரண்டு வானம்": {
+   "traffic": 200,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "weather noida": {
+   "traffic": 1000,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798419000000,
+   "status": "new",
+   "from": null
+  },
+  "weather today": {
+   "traffic": 2000,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798418400000,
+   "status": "new",
+   "from": null
+  },
+  "today's weather": {
+   "traffic": 1000,
+   "lastSeen": 1798420259211,
+   "grewAt": 1798418400000,
    "status": "new",
    "from": null
   }
