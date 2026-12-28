@@ -1,159 +1,29 @@
 {
- "updatedAt": 1798445505408,
+ "updatedAt": 1798484779762,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "cuba news",
-   "traffic": 5000,
-   "startedAt": 1798442400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlI58BIBrrk7Zfw660devsEL3_cXIzRKGktcmw86r8WTiiZII_-hmOwHliZJ8",
-   "news": [
-    {
-     "title": "Live updates: US launches strike on Cuba",
-     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-     "source": "CNN"
-    },
-    {
-     "title": "US hit military targets in Cuba, says Trump",
-     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-     "source": "Reuters"
-    },
-    {
-     "title": "LIVE: Trump says US launched strike against Cuba",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
-     "source": "Al Jazeera"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 5796
-  },
-  {
-   "title": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
-   "traffic": 2000,
-   "startedAt": 1798443600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsxz4_-3c4cOlGsOyxcNnJ6H_vdX8mPWPIKauXtlqmDlPJQvm8Xcwf5ZA99rs",
-   "news": [
-    {
-     "title": "Shafali Verma, Richa Ghosh power India to 1-0",
-     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-report",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Shafali Verma, bowlers give India early series lead",
-     "url": "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Richa Ghosh: Diehard Dhoni fan second youngest Indian to reach 100 T20Is",
-     "url": "https://www.nationalheraldindia.com/cricket/richa-ghosh-diehard-dhoni-fan-second-youngest-indian-to-reach-100-t20is",
-     "source": "National Herald"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 3779
-  },
-  {
-   "title": "scorpio horoscope today",
-   "traffic": 500,
-   "startedAt": 1798444200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ00Ikokzb3RRRZP8gZdn5qBhl1uDuHGIEAkDJUc3BkgNicyTAYh1BjB9TbeZA",
-   "news": [
-    {
-     "title": "Horoscope Today: December 28, 2026",
-     "url": "https://www.vogue.in/content/horoscope-today-december-28-2026",
-     "source": "Vogue India"
-    },
-    {
-     "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 28, 2026",
-     "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-28-december-2026/18099406",
-     "source": "iDiva"
-    },
-    {
-     "title": "Horoscope today, December 28: Check astrological predictions for all zodiac signs",
-     "url": "https://www.mid-day.com/mumbai/mumbai-news/article/horoscope-today-december-28-check-astrological-predictions-for-all-zodiac-signs-23665784",
-     "source": "Mid-Day"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "hea vs str",
-   "traffic": 500,
-   "startedAt": 1798443600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBm3mximWe98tzbgYfGMwTGK8U0D43qlzidGRBq9XnLSMV4ryi1c1e-bH8qgQ",
-   "news": [
-    {
-     "title": "Brisbane Heat v Adelaide Strikers: match preview",
-     "url": "https://www.cricket.com.au/news/4628315/brisbane-heat-adelaide-strikers-gabba-copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
-     "source": "cricket.com.au"
-    },
-    {
-     "title": "Big Bash League 2026-27 Match 15 - Brisbane Heat vs Adelaide Strikers – Cricket Match Predictions: December 28th",
-     "url": "https://www.cricketworld.com/big-bash-league-2026-27-match-15-brisbane-heat-vs-adelaide-strikers-cricket-match-predictions-december-28th/114994.htm",
-     "source": "Cricket World"
-    },
-    {
-     "title": "Strikers name 14-player squad for Brisbane Heat match-up",
-     "url": "https://www.adelaidestrikers.com.au/news/4628436/strikers-name-14-player-squad-for-brisbane-heat-match-up",
-     "source": "Adelaide Strikers"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 945
-  },
-  {
-   "title": "ಆಹಾರ",
-   "traffic": 500,
-   "startedAt": 1798441200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcioGrjiAtkSUsXxGku0w50JW8aBquC50fnooBIQPenHajw0JG9YTDVb7V8g4",
-   "news": [
-    {
-     "title": "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ BIS ಹೊಸ ನಿಯಮ; ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
-     "url": "https://vishwavani.news/politics/ban-on-the-use-of-plastic-in-supplying-food-and-drinks-for-kids-97909.html",
-     "source": "Vishwavani TV News"
-    },
-    {
-     "title": "CONSUMER SAFETY : ಮಕ್ಕಳ ಆಹಾರ ಪಾತ್ರೆಗಳಲ್ಲಿ BPA, PVC ಬಳಕೆಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರ ನಿಷೇಧ: ಹೊಸ ಸುರಕ್ಷತಾ ಮಾನದಂಡ ಜಾರಿ",
-     "url": "https://kannadanewsnow.com/news.php?title=central-government-bans-use-of-bpa-pvc-in-baby-food-containers-new-safety-standards-enforced",
-     "source": "Kannada News Now"
-    },
-    {
-     "title": "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ ಹೊಸ ನಿಯಮ: ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
-     "url": "https://www.varthabharati.in/national/new-rules-for-food-supply-for-children-ban-on-the-use-of-plastic-2301732",
-     "source": "Vartha Bharati"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 418
-  },
-  {
-   "title": "mahamadou nagida",
+   "title": "meta glasses",
    "traffic": 200,
-   "startedAt": 1798444200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCzAxFvCEWWCAKIxrcllCydUBnTptAReu89WFAAFk5Ts9VUQ09Z2PbCdNUJ3A",
+   "startedAt": 1798483200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKnlUvMszodbX7WhfmB3BVeD9DtOPm1lB3QE2Cah_2pzRr6ptboTm2PvQMpuI",
    "news": [
     {
-     "title": "Manchester United veut piocher à Rennes cet hiver !",
-     "url": "https://www.footmercato.net/a4978423095587927170-manchester-united-veut-piocher-a-rennes-cet-hiver",
-     "source": "Foot Mercato"
+     "title": "Amsterdam judges slam the shutters on Meta’s smart glasses",
+     "url": "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/",
+     "source": "Indian Television Dot Com"
     },
     {
-     "title": "Mercato : Man United prêt à frapper fort en Ligue 1 !",
-     "url": "https://www.football365.fr/mercato-man-united-pret-a-frapper-fort-en-ligue-1-10335524.html",
-     "source": "Mercato365"
+     "title": "Did Smart Glasses Ban Just Shift Meta (META) Investment Narrative?",
+     "url": "https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/news/did-smart-glasses-ban-just-shift-meta-meta-investment-narrat",
+     "source": "Simply Wall St"
     },
     {
-     "title": "Stade Rennais : Cette pépite de 21 ans va rapporter un joli jackpot",
-     "url": "https://www.sport.fr/football/stade-rennais-cette-pepite-de-21-ans-va-rapporter-un-joli-jackpot-1513309.shtm",
-     "source": "Sport.fr"
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+     "source": "BBC"
     }
    ],
    "status": "new",
@@ -161,108 +31,233 @@
    "perHour": 400
   },
   {
-   "title": "sydney fc vs macarthur",
+   "title": "quadrantid meteor shower 2027",
    "traffic": 200,
-   "startedAt": 1798444200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQowe5HIVM2aIg_TL4dj6CUSlVne9NvOcRvFVudvyeSdzXRVigrZ4MJ_fh2yj0",
+   "startedAt": 1798482600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8BbcVlaW8uuy1JhRUURurMmGU2Xz1dBaj_Huw3h9gCbsMcjyTQEzrhcoB-r4",
    "news": [
     {
-     "title": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
-     "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
-     "source": "Dailysports"
-    },
-    {
-     "title": "Sydney FC vs Macarthur FC Prediction and Betting Tips | December 28th 2026",
-     "url": "https://www.sportskeeda.com/football/sydney-fc-vs-macarthur-fc-prediction-betting-tips-december-28th-2026",
-     "source": "Sportskeeda"
-    },
-    {
-     "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
-     "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/",
-     "source": "A-Leagues"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "bbc",
-   "traffic": 200,
-   "startedAt": 1798443000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt83M0_6E4Tn9L6wuDtWZRzKFjfMkm79mhL7hsUaee3QbcjKqeOwHSjvzx8X0",
-   "news": [
-    {
-     "title": "Colder air to return to UK this week with chances for snow",
-     "url": "https://www.bbc.com/weather/articles/cm788w68y0vdo",
+     "title": "'Fireball' meteor shower to end the year and start 2027",
+     "url": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
      "source": "BBC"
     },
     {
-     "title": "Cold end to 2026 expected in UK with snow possible in some areas | UK weather",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+     "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/",
+     "source": "Forbes"
+    },
+    {
+     "title": "First major meteor shower of 2027 could bring up to 100 shooting stars an hour - When, where and how to wa",
+     "url": "https://m.economictimes.com/world/us/first-major-meteor-shower-of-2027-could-bring-up-to-100-shooting-stars-an-hour-when-where-and-how-to-watch/articleshow/137111632.cms",
+     "source": "The Economic Times"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 330
+  },
+  {
+   "title": "marítimo vs braga",
+   "traffic": 100,
+   "startedAt": 1798483200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
+   "news": [
+    {
+     "title": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
+     "url": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
+     "source": "A Bola"
+    },
+    {
+     "title": "Marítimo quer corrigir erros e pontuar (vídeo)",
+     "url": "https://madeira.rtp.pt/desporto/maritimo-quer-corrigir-erros-e-pontuar-video/",
+     "source": "RTP Madeira"
+    },
+    {
+     "title": "João Pereira: «Queremos passar de uma equipa de bons sinais para uma que vence jogos»",
+     "url": "https://sapo.pt/artigo/joao-pereira-queremos-passar-de-uma-equipa-de-bons-sinais-para-uma-que-vence-jogos-6b3143dba27590ca0e03f29c",
+     "source": "SAPO Mag"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
+  },
+  {
+   "title": "bsf asi steno result",
+   "traffic": 200,
+   "startedAt": 1798480800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPJ2X2kRIv-gK9nzYUGJworpV0ba9E1QtdV1Lxk4LwNRRlUuqdXB82FZU9EXo",
+   "news": [
+    {
+     "title": "BSF ASI Steno Result 2026 OUT: 4,534 Candidates Shortlisted for Skill Test, Download PDF at rectt.bsf.gov.in",
+     "url": "https://www.jagranjosh.com/articles/bsf-asi-steno-result-2026-out-4534-candidates-shortlisted-for-skill-test-download-pdf-at-rectt-bsf-gov-in-1800021240-1",
+     "source": "Jagran Josh"
+    },
+    {
+     "title": "CRPF shortlists 888 candidates for ministerial and stenographer recruitment stages",
+     "url": "https://whispersinthecorridors.in/news/crpf-shortlists-888-candidates-for-ministerial-and-stenographer-recruitment-stages",
+     "source": "Whispers in the Corridors"
+    },
+    {
+     "title": "ITBP ASI Steno & HC Min Result 2026 Out, 742 Personnel Shortlisted for PET",
+     "url": "https://www.pw.live/news/itbp-asi-steno-hc-min-result-2026",
+     "source": "PW"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 181
+  },
+  {
+   "title": "six kings slam 2026",
+   "traffic": 100,
+   "startedAt": 1798482600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr9ZIAPsMUcG6V703Kut58AGOIwemFu-gOIcctY9KyFA5QahSRGXf_2hNwBtU",
+   "news": [
+    {
+     "title": "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz",
+     "url": "https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "With Sinner out, Alcaraz eyes elusive Six Kings Slam title",
+     "url": "https://www.arabnews.com/tennis/with-sinner-out-alcaraz-eyes-elusive-six-kings-slam-title-3018043",
+     "source": "Arab News"
+    },
+    {
+     "title": "GEA’s Riyadh Season Brings Third Edition of Six Kings Slam to The Venue",
+     "url": "https://markets.businessinsider.com/news-release/2026/12/27/3427545/0/en/gea-s-riyadh-season-brings-third-edition-of-six-kings-slam-to-the-venue-sn4a3t",
+     "source": "Business Insider"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 165
+  },
+  {
+   "title": "weather moradabad",
+   "traffic": 100,
+   "startedAt": 1798482600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn-cfZI57M9iP8gkjdD8zbDU2Gdu696a89-l-9y9ehkugSakHC_MTEwiI2P6g",
+   "news": [
+    {
+     "title": "स्वेटर-जैकेट उतरवा रही दिसंबर की धूप! मुरादाबाद में 6 डिग्री बढ़ा तापमान, IMD ने दिया बारिश का अलर्ट",
+     "url": "https://www.jagran.com/uttar-pradesh/moradabad-city-moradabad-weather-update-december-temperature-rises-6-degrees-rain-alert-dec-27-28-40482318.html",
+     "source": "Jagran"
+    },
+    {
+     "title": "ग्वालियर में क्रिसमस पर सर्दी ‘गायब’, 76 साल में सबसे गर्म दिसंबर, 28-29 दिसंबर को तेज हवाओं के साथ बारिश का अलर्ट",
+     "url": "https://www.patrika.com/gwalior-news/other-cyclonic-systems-in-regions-including-the-bay-of-bengal-21324371",
+     "source": "Patrika News"
+    },
+    {
+     "title": "Weather Update: दिसंबर में गर्मी का एहसास, ग्वालियर में पारा 16.1 डिग्री दर्ज; तीन दिन बाद बारिश के आसार",
+     "url": "https://www.naidunia.com/madhya-pradesh/gwalior-christmas-minimum-temperature-16-point-1-degree-near-57-year-old-record-mp-warmest-nights-8486234",
+     "source": "Nai Dunia"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 165
+  },
+  {
+   "title": "mashrafe mortaza",
+   "traffic": 200,
+   "startedAt": 1798480200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxZPXVkpBD0SJglmjIpmwjSj8KHU6IPyjJrJA1ujoyCzSqPrlk-v47sPGilzA",
+   "news": [
+    {
+     "title": "Mashrafe Mortaza arrested by Dhaka police",
+     "url": "https://www.cricinfo.com/story/mashrafe-mortaza-arrested-by-dhaka-police-1568688",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka",
+     "url": "https://www.cricbuzz.com/cricket-news/141457/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Former Bangladesh captain Mashrafe Mortaza, father arrested: Reports",
+     "url": "https://www.telegraphindia.com/sports/cricket/former-bangladesh-captain-mashrafe-mortaza-father-arrested-reports/cid/2196532",
+     "source": "Telegraph India"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 157
+  },
+  {
+   "title": "digger",
+   "traffic": 200,
+   "startedAt": 1798480200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl2de8gYehKS6x7RUCome6SOeR8gMNJJF2uLIHaW36HQmO2-EV4cYnUQSKZNc",
+   "news": [
+    {
+     "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
+     "url": "https://apnews.com/article/movie-flops-2026-digger-madden-ff84ec311cb8b9fb7df2aecc088b18f5",
+     "source": "AP News"
+    },
+    {
+     "title": "The 17 worst movies of 2026",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/17-worst-movies-2026-110000498.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Christmas turkeys: the 11 worst films released in 2026",
+     "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
      "source": "The Guardian"
-    },
-    {
-     "title": "Met Office forecasts abrupt end to mild 12C spell with rain, hail and snow heading to the South West",
-     "url": "https://www.devonlive.com/news/devon-news/met-office-forecasts-abrupt-end-11294267",
-     "source": "Devon Live"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 287
+   "perHour": 157
   },
   {
-   "title": "vivo y700 pro max release",
-   "traffic": 200,
-   "startedAt": 1798442400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP43g2_XrHqU_OnjQ_Dq9LrNML1XJjiRaRKWyrmarBjV0b1i2pdlxe41vjkwU",
+   "title": "carlos alcaraz",
+   "traffic": 100,
+   "startedAt": 1798482000000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwqbsJ9-6ilZfA-ZvkWSqpFNrisK6XpIuklQTIA7M7ofRi10INfIouRZ6oJfg",
    "news": [
     {
-     "title": "vivo teases a new Pro Max phone, could belong to the Y600 series - GSMArena.com news",
-     "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-     "source": "GSMArena.com"
+     "title": "Carlos Alcaraz - Lorenzo Musetti, en directo, el partido del Six Kings Slams | Musetti elimina a Alcaraz en dos sets",
+     "url": "https://elpais.com/deportes/tenis/2026-12-28/carlos-alcaraz-lorenzo-musetti-en-directo-el-partido-del-six-kings-slams.html",
+     "source": "EL PAÍS"
     },
     {
-     "title": "Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery",
-     "url": "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/",
-     "source": "Gizmochina"
+     "title": "Qué es el Six Kings Slam, el torneo de tenis que paga 6 millones al campeón",
+     "url": "https://www.365scores.com/es/news/que-es-el-six-kings-slam-formato-duelos/",
+     "source": "365Scores"
     },
     {
-     "title": "Vivo teases a new Pro Max phone with metal frame, five durability technologies; could be Y600 Pro Max",
-     "url": "https://www.91mobiles.com/hub/vivo-tease-new-pro-max-phone-y600-pro-max/",
-     "source": "91Mobiles"
+     "title": "Novak Djokovic y Carlos Alcaraz, criticados por la promoción del Six Kings Slam",
+     "url": "https://www.tennisworldes.com/tenis/news/Tenis_Historias/95215/novak-djokovic-y-carlos-alcaraz-criticados-por-la-promocion-del-six-kings-slam/",
+     "source": "Tennis World ES"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 232
+   "perHour": 130
   },
   {
-   "title": "சென்னை உயர் நீதிமன்றம்",
-   "traffic": 200,
-   "startedAt": 1798442400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9Sxhytwt6n8Fw7LCR33AFgAifLKpluFqbwcBih0yrrwwyIJNqa2kl2etw9-A",
+   "title": "श्रेया बुगडे",
+   "traffic": 100,
+   "startedAt": 1798481400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPzo3GA96I2_hBgkQWH4-z_sMZ0ThNFa1p3eCszg1uxZ6Zj2hpvx9Et1vh8F8",
    "news": [
     {
-     "title": "விசாரணை நிலை குறித்து புகாா்தாரா்களுக்கு 90 நாள்களுக்குள் தகவல்! உயா்நீதிமன்றம் உத்தரவு",
-     "url": "https://www.dinamani.com/tamilnadu/2026/Dec/26/high-court-orders-complainants-to-be-informed-about-the-status-of-the-investigation-within-90-days",
-     "source": "DinaMani"
+     "title": "श्रेया बुगड़े की 12वीं वेडिंग एनिवर्सरी का जश्न, देखें सेलिब्रेशन की 9 खूबसूरत तस्वीरें",
+     "url": "https://navbharatlive.com/ampstories/web-stories/shreya-bugde-12th-wedding-anniversary-celebration-photos-gsp26",
+     "source": "Navbharat Live"
     },
     {
-     "title": "வழக்கின் நிலை என்ன? 90 நாளில் புகார்தாரருக்குச் சொல்லுங்க: சென்னை ஐகோர்ட் அதிரடி",
-     "url": "https://www.maalaimalar.com/news/tamilnadu/madras-hc-order-what-is-the-status-of-the-case-inform-the-complainant-within-90-days",
-     "source": "Maalai Malar"
-    },
-    {
-     "title": "வழக்கு விசாரணை விவரங்கள்; 90 நாளில் புகார்தாரருக்கு தெரிவிக்க ஐகோர்ட் கெடு",
-     "url": "https://www.dinamalar.com/news/tamil-nadu-news/details-of-the-trial-high-court-to-inform-the-complainant-in-90-days/4413828",
-     "source": "Dinamalar"
+     "title": "'मैं आसान नहीं हूं, लेकिन उसने मुझे संभाल लिया…', शादी के 12 साल पूरे होने पर श्रेया बुगड़े का इमोशनल पोस्ट",
+     "url": "https://navbharatlive.com/maharashtra/shreya-bugde-nikhil-sheth-12th-wedding-anniversary-post-gsp26",
+     "source": "Navbharat Live"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 232
+   "perHour": 107
   }
  ]
 }
