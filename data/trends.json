@@ -1,143 +1,159 @@
 {
- "updatedAt": 1798420259211,
+ "updatedAt": 1798445505408,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "weather today",
+   "title": "cuba news",
+   "traffic": 5000,
+   "startedAt": 1798442400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlI58BIBrrk7Zfw660devsEL3_cXIzRKGktcmw86r8WTiiZII_-hmOwHliZJ8",
+   "news": [
+    {
+     "title": "Live updates: US launches strike on Cuba",
+     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+     "source": "CNN"
+    },
+    {
+     "title": "US hit military targets in Cuba, says Trump",
+     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+     "source": "Reuters"
+    },
+    {
+     "title": "LIVE: Trump says US launched strike against Cuba",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+     "source": "Al Jazeera"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 5796
+  },
+  {
+   "title": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
    "traffic": 2000,
-   "startedAt": 1798418400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfGTPx8yX2PqJHuED5B2xYHT40QKROTk8wMHnOhu8Y9rDUFL_-aJ9sMfrBbuM",
+   "startedAt": 1798443600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsxz4_-3c4cOlGsOyxcNnJ6H_vdX8mPWPIKauXtlqmDlPJQvm8Xcwf5ZA99rs",
    "news": [
     {
-     "title": "“Chequered Flag” in sight, NEM 2026 set to rally around for one final push over coastal TN",
-     "url": "https://kwschennai.com/blog/chequered-flag-in-sight-nem-2026-set-to-rally-around-for-one-final-push-over-coastal-tn/",
-     "source": "KWS Chennai"
+     "title": "Shafali Verma, Richa Ghosh power India to 1-0",
+     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-report",
+     "source": "Cricinfo"
     },
     {
-     "title": "Rain likely across Tamil Nadu from December 28: RMC",
-     "url": "https://www.dtnext.in/news/tamilnadu/rain-likely-across-tamil-nadu-from-tomorrow-rmc",
-     "source": "DT Next"
+     "title": "Shafali Verma, bowlers give India early series lead",
+     "url": "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom",
+     "source": "Cricbuzz"
     },
     {
-     "title": "Rain likely in coastal areas of TN, Puducherry; showers to intensify from Dec 29",
-     "url": "https://www.thehansindia.com/news/national/rain-likely-in-coastal-areas-of-tn-puducherry-showers-to-intensify-from-dec-29-1156637",
-     "source": "The Hans India"
+     "title": "Richa Ghosh: Diehard Dhoni fan second youngest Indian to reach 100 T20Is",
+     "url": "https://www.nationalheraldindia.com/cricket/richa-ghosh-diehard-dhoni-fan-second-youngest-indian-to-reach-100-t20is",
+     "source": "National Herald"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 3873
+   "perHour": 3779
   },
   {
-   "title": "మైత్రీ రంగా డాల్బీ సినిమా",
-   "traffic": 1000,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Yk-_GkMAoYOvObumKtor-jm-6_X9Z7xCvdpv_itmoKkpzME06oA_OFwMA00",
+   "title": "scorpio horoscope today",
+   "traffic": 500,
+   "startedAt": 1798444200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ00Ikokzb3RRRZP8gZdn5qBhl1uDuHGIEAkDJUc3BkgNicyTAYh1BjB9TbeZA",
    "news": [
     {
-     "title": "Mythri Ranga : ప్రపంచంలోనే తొలి స్టాండ్-అలోన్ డాల్బీ సినిమా..రేపే 'మైత్రీ రంగ' గ్రాండ్ లాంచ్",
-     "url": "https://ntvtelugu.com/movie-news/cinema-news/mythri-ranga-jeedimetla-standalone-dolby-cinema-nagarjuna-sukumar-launch-1049032.html",
-     "source": "NTV Telugu"
+     "title": "Horoscope Today: December 28, 2026",
+     "url": "https://www.vogue.in/content/horoscope-today-december-28-2026",
+     "source": "Vogue India"
     },
     {
-     "title": "'కింగ్ 100'ను మైత్రీ రంగలో తప్పక ప్రదర్శిస్తాం: నాగార్జున",
-     "url": "https://www.ap7am.com/tn/891711/nagarjuna-says-king-100-will-definitely-be-screened-at-mythri-ranga",
-     "source": "AP7AM"
+     "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 28, 2026",
+     "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-28-december-2026/18099406",
+     "source": "iDiva"
     },
     {
-     "title": "Theater : ఇండియాలోనే తొలి స్టాండలోన్ సింగిల్ స్క్రీన్ థియేట‌ర్‌గా మైత్రీ రంగా - అప్పుడు ఏఎన్నాఆర్ - ఇప్పుడు నాగార్జున | Hindustan Times Telugu",
-     "url": "https://www.hindustantimes.com/telugu/entertainment/nagarjuna-relaunches-mythri-ranga-theater-india-first-standalone-dolby-atmos-single-screen-theatre-in-hyderabad-261798417392452.html",
-     "source": "Hindustan Times"
+     "title": "Horoscope today, December 28: Check astrological predictions for all zodiac signs",
+     "url": "https://www.mid-day.com/mumbai/mumbai-news/article/horoscope-today-december-28-check-astrological-predictions-for-all-zodiac-signs-23665784",
+     "source": "Mid-Day"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2000
+   "perHour": 1000
   },
   {
-   "title": "weather noida",
-   "traffic": 1000,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA3qzM-ZzQeUq_-nW8CardPoSmP5qZGB0JEX-Wg6do3KbfsHUUMp2hUDMC3fc",
+   "title": "hea vs str",
+   "traffic": 500,
+   "startedAt": 1798443600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBm3mximWe98tzbgYfGMwTGK8U0D43qlzidGRBq9XnLSMV4ryi1c1e-bH8qgQ",
    "news": [
     {
-     "title": "Delhi records ‘very poor’ quality with 312 AQI",
-     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece",
-     "source": "The Hindu"
+     "title": "Brisbane Heat v Adelaide Strikers: match preview",
+     "url": "https://www.cricket.com.au/news/4628315/brisbane-heat-adelaide-strikers-gabba-copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+     "source": "cricket.com.au"
     },
     {
-     "title": "Delhi’s air quality worsens marginally, remains in ‘very poor’ category",
-     "url": "https://theprint.in/india/delhis-air-quality-worsens-marginally-remains-in-very-poor-category/3137639/",
-     "source": "ThePrint"
+     "title": "Big Bash League 2026-27 Match 15 - Brisbane Heat vs Adelaide Strikers – Cricket Match Predictions: December 28th",
+     "url": "https://www.cricketworld.com/big-bash-league-2026-27-match-15-brisbane-heat-vs-adelaide-strikers-cricket-match-predictions-december-28th/114994.htm",
+     "source": "Cricket World"
     },
     {
-     "title": "IMD issues red warning for dense fog in UP, rain alert for J-K, Punjab",
-     "url": "https://www.business-standard.com/india-news/imd-issues-red-warning-for-dense-fog-in-up-rain-alert-for-j-k-punjab-126122700070_1.html",
-     "source": "Business Standard"
+     "title": "Strikers name 14-player squad for Brisbane Heat match-up",
+     "url": "https://www.adelaidestrikers.com.au/news/4628436/strikers-name-14-player-squad-for-brisbane-heat-match-up",
+     "source": "Adelaide Strikers"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 2000
+   "perHour": 945
   },
   {
-   "title": "today's weather",
-   "traffic": 1000,
-   "startedAt": 1798418400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM8gg4NbRRBZAgIzUlXz-qCNVrrPzAa4wxvz_oyPG3ZZvm4Na7VmPyEIpgqWg",
+   "title": "ಆಹಾರ",
+   "traffic": 500,
+   "startedAt": 1798441200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcioGrjiAtkSUsXxGku0w50JW8aBquC50fnooBIQPenHajw0JG9YTDVb7V8g4",
    "news": [
     {
-     "title": "Good morning, Toronto! Here's today's weather!",
-     "url": "https://www.torontotoday.ca/good-morning/toronto-weather-today-13155780",
-     "source": "TorontoToday.ca"
+     "title": "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ BIS ಹೊಸ ನಿಯಮ; ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
+     "url": "https://vishwavani.news/politics/ban-on-the-use-of-plastic-in-supplying-food-and-drinks-for-kids-97909.html",
+     "source": "Vishwavani TV News"
     },
     {
-     "title": "Merry Christmas, Halton Hills! Here's today's weather!",
-     "url": "https://www.haltonhillstoday.ca/good-morning/good-morning-halton-hills-heres-todays-weather-13165718",
-     "source": "Halton Hills News"
+     "title": "CONSUMER SAFETY : ಮಕ್ಕಳ ಆಹಾರ ಪಾತ್ರೆಗಳಲ್ಲಿ BPA, PVC ಬಳಕೆಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರ ನಿಷೇಧ: ಹೊಸ ಸುರಕ್ಷತಾ ಮಾನದಂಡ ಜಾರಿ",
+     "url": "https://kannadanewsnow.com/news.php?title=central-government-bans-use-of-bpa-pvc-in-baby-food-containers-new-safety-standards-enforced",
+     "source": "Kannada News Now"
     },
     {
-     "title": "Good morning, Toronto! Here's today's weather!",
-     "url": "https://www.torontotoday.ca/good-morning/toronto-weather-today-13155593",
-     "source": "TorontoToday.ca"
+     "title": "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ ಹೊಸ ನಿಯಮ: ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
+     "url": "https://www.varthabharati.in/national/new-rules-for-food-supply-for-children-ban-on-the-use-of-plastic-2301732",
+     "source": "Vartha Bharati"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1936
+   "perHour": 418
   },
   {
-   "title": "जागतिक विक्रम",
+   "title": "mahamadou nagida",
    "traffic": 200,
-   "startedAt": 1798419000000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "షారుఖ్ ఖాన్",
-   "traffic": 200,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxDpCts_2wbEMiQK7ER-pRUrQ1OgT7Kgv_RJwgCEk2j2O0lVbXGfiw89b4wvM",
+   "startedAt": 1798444200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCzAxFvCEWWCAKIxrcllCydUBnTptAReu89WFAAFk5Ts9VUQ09Z2PbCdNUJ3A",
    "news": [
     {
-     "title": "King: షారుక్‌ ‘కింగ్’ సినిమాకు లీగల్ నోటీసులు.. దుర్గాదేవి వేషధారణపై అభ్యంతరం",
-     "url": "https://www.eenadu.net/telugu-news/movies/shah-rukh-khan-king-gets-legal-notice-over-maa-durga-fight-sequence/0201/126236068",
-     "source": "Eenadu"
+     "title": "Manchester United veut piocher à Rennes cet hiver !",
+     "url": "https://www.footmercato.net/a4978423095587927170-manchester-united-veut-piocher-a-rennes-cet-hiver",
+     "source": "Foot Mercato"
     },
     {
-     "title": "మా మనోభావాలు గాయపడ్డాయ్: షారుఖ్ సినిమాకు లీగల్ నోటీసులు",
-     "url": "https://telugu.oneindia.com/entertainment/shah-rukh-khan-king-faces-legal-notice-over-maa-durga-fight-scene-to-trishul-and-trishuls-in-a-scene-520855.html",
-     "source": "Oneindia Telugu"
+     "title": "Mercato : Man United prêt à frapper fort en Ligue 1 !",
+     "url": "https://www.football365.fr/mercato-man-united-pret-a-frapper-fort-en-ligue-1-10335524.html",
+     "source": "Mercato365"
     },
     {
-     "title": "'కింగ్' మూవీ దుర్గా పూజ సీన్ వివాదం.. దిగొచ్చిన షారుఖ్ ఖాన్.. సినిమా నుంచి ఆ సన్నివేశం తొలగింపు!",
-     "url": "https://telugu.news18.com/news/movies/king-movie-controversy-shah-rukh-khan-reacts-to-durga-pandal-scene-backlash-arv-3288311.html",
-     "source": "News18 Telugu"
+     "title": "Stade Rennais : Cette pépite de 21 ans va rapporter un joli jackpot",
+     "url": "https://www.sport.fr/football/stade-rennais-cette-pepite-de-21-ans-va-rapporter-un-joli-jackpot-1513309.shtm",
+     "source": "Sport.fr"
     }
    ],
    "status": "new",
@@ -145,25 +161,25 @@
    "perHour": 400
   },
   {
-   "title": "తిలక్ వర్మ",
+   "title": "sydney fc vs macarthur",
    "traffic": 200,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiN9m9o5so_0XDpW4ZXjZKeNpGYED3d2vhkcEWY2giRm_IpxcHSdHCWdg9at4",
+   "startedAt": 1798444200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQowe5HIVM2aIg_TL4dj6CUSlVne9NvOcRvFVudvyeSdzXRVigrZ4MJ_fh2yj0",
    "news": [
     {
-     "title": "టీ20ల్లో తిలక్ అరుదైన ఘనత.. 24 ఏళ్లకే 2 వేల పరుగులు",
-     "url": "https://www.eenadu.net/telugu-news/sports/tilak-varma-youngest-indian-to-2000-t20i-runs/0401/126236864",
-     "source": "Eenadu"
+     "title": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
+     "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
+     "source": "Dailysports"
     },
     {
-     "title": "Tilak Varma: హైదరాబాద్ కుర్రాడి మాస్ జాతర.. రోహిత్, అభిషేక్ రికార్డులు బద్దలు కొట్టిన తిలక్ వర్మ",
-     "url": "https://telugu.asianetnews.com/gallery/cricket-sports/tilak-varma-becomes-youngest-indian-to-reach-2000-runs-in-mens-t20i-e2ztt6h",
-     "source": "Asianet News Telugu"
+     "title": "Sydney FC vs Macarthur FC Prediction and Betting Tips | December 28th 2026",
+     "url": "https://www.sportskeeda.com/football/sydney-fc-vs-macarthur-fc-prediction-betting-tips-december-28th-2026",
+     "source": "Sportskeeda"
     },
     {
-     "title": "టీ20ల్లో తిలక్ వర్మ సరికొత్త రికార్డు.. రోహిత్ శర్మ ఘనత తెరమరుగు",
-     "url": "https://www.ap7am.com/tn/891710/tilak-varma-creates-new-record-in-t20s-breaks-rohit-sharma-milestone",
-     "source": "AP7AM"
+     "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
+     "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/",
+     "source": "A-Leagues"
     }
    ],
    "status": "new",
@@ -171,82 +187,82 @@
    "perHour": 400
   },
   {
-   "title": "weather gurgaon",
+   "title": "bbc",
    "traffic": 200,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCmF6GZQTe5y6klc2h1w_ycWm-XgPJ96dNBZDUFN_lRUxTwQM-s2mBFkhNyw",
+   "startedAt": 1798443000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt83M0_6E4Tn9L6wuDtWZRzKFjfMkm79mhL7hsUaee3QbcjKqeOwHSjvzx8X0",
    "news": [
     {
-     "title": "Gurugram News: कोहरे की आगोश में रहा शहर, दिनभर छाये रहे बादल और बढ़ी ठंड",
-     "url": "https://www.amarujala.com/delhi-ncr/gurgaon/the-city-remained-shrouded-in-fog-clouds-persisted-throughout-the-day-and-the-cold-intensified-gurgaon-news-c-24-1-gur1002-111733-2026-12-27",
-     "source": "Amar Ujala"
+     "title": "Colder air to return to UK this week with chances for snow",
+     "url": "https://www.bbc.com/weather/articles/cm788w68y0vdo",
+     "source": "BBC"
     },
     {
-     "title": "गुरुग्राम जिले के 21 दुर्घटना-स्थलों पर सुरक्षा सुधार के निर्देश",
-     "url": "https://www.nyoooz.com/hi/gurugram/jile-ke-21-durghatana-sthalon-par-suraksha-sudhar-ke-nirdesh-2026-12-24",
-     "source": "NYOOOZ"
+     "title": "Cold end to 2026 expected in UK with snow possible in some areas | UK weather",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+     "source": "The Guardian"
     },
     {
-     "title": "कोहरे के बीच वाहन रेंग-रेंगकर चले",
-     "url": "https://www.livehindustan.com/ncr/gurgaon/dense-fog-disrupts-traffic-and-delays-trains-and-buses-in-gurugram-201798135811526.html",
-     "source": "Hindustan"
+     "title": "Met Office forecasts abrupt end to mild 12C spell with rain, hail and snow heading to the South West",
+     "url": "https://www.devonlive.com/news/devon-news/met-office-forecasts-abrupt-end-11294267",
+     "source": "Devon Live"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 287
   },
   {
-   "title": "இரண்டு வானம்",
+   "title": "vivo y700 pro max release",
    "traffic": 200,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBMca5n8LsN5i4hCXwxwTfC27ZXWBznKygHTmqfLeH4W2Og5GAisBY_aQxz1s",
+   "startedAt": 1798442400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP43g2_XrHqU_OnjQ_Dq9LrNML1XJjiRaRKWyrmarBjV0b1i2pdlxe41vjkwU",
    "news": [
     {
-     "title": "தமிழ் சினிமாவின் பிட்காயின்களில் ஒருவர்... பாராட்டுகளைப் பெறும் விஷ்ணு விஷால்!",
-     "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/26/fans-praise-to-vishnu-vishal",
+     "title": "vivo teases a new Pro Max phone, could belong to the Y600 series - GSMArena.com news",
+     "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+     "source": "GSMArena.com"
+    },
+    {
+     "title": "Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery",
+     "url": "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/",
+     "source": "Gizmochina"
+    },
+    {
+     "title": "Vivo teases a new Pro Max phone with metal frame, five durability technologies; could be Y600 Pro Max",
+     "url": "https://www.91mobiles.com/hub/vivo-tease-new-pro-max-phone-y600-pro-max/",
+     "source": "91Mobiles"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 232
+  },
+  {
+   "title": "சென்னை உயர் நீதிமன்றம்",
+   "traffic": 200,
+   "startedAt": 1798442400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9Sxhytwt6n8Fw7LCR33AFgAifLKpluFqbwcBih0yrrwwyIJNqa2kl2etw9-A",
+   "news": [
+    {
+     "title": "விசாரணை நிலை குறித்து புகாா்தாரா்களுக்கு 90 நாள்களுக்குள் தகவல்! உயா்நீதிமன்றம் உத்தரவு",
+     "url": "https://www.dinamani.com/tamilnadu/2026/Dec/26/high-court-orders-complainants-to-be-informed-about-the-status-of-the-investigation-within-90-days",
      "source": "DinaMani"
     },
     {
-     "title": "Irandu Vaanam | Dhanush | Mamitha Baiju | `இரண்டு வானம்' கதையை நிராகரித்த தனுஷ்? - ஓபன் டாக்",
-     "url": "https://www.thanthitv.com/news/cinema/did-dhanush-reject-the-story-irandu-vaanam-an-open-discussion",
-     "source": "Thanthi TV"
+     "title": "வழக்கின் நிலை என்ன? 90 நாளில் புகார்தாரருக்குச் சொல்லுங்க: சென்னை ஐகோர்ட் அதிரடி",
+     "url": "https://www.maalaimalar.com/news/tamilnadu/madras-hc-order-what-is-the-status-of-the-case-inform-the-complainant-within-90-days",
+     "source": "Maalai Malar"
     },
     {
-     "title": "“ஒரு மாயாஜாலத்தைப் போல அமைந்திருக்கிறது” - ‘இரண்டு வானம்’ படத்தைப் பாராட்டிய நடிகர் நானி",
-     "url": "https://www.dailythanthi.com/cinema/cinemanews/it-feels-like-a-piece-of-magic-actor-nani-praises-the-film-irandu-vaanam",
-     "source": "Daily Thanthi"
+     "title": "வழக்கு விசாரணை விவரங்கள்; 90 நாளில் புகார்தாரருக்கு தெரிவிக்க ஐகோர்ட் கெடு",
+     "url": "https://www.dinamalar.com/news/tamil-nadu-news/details-of-the-trial-high-court-to-inform-the-complainant-in-90-days/4413828",
+     "source": "Dinamalar"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "மாணிக்கம் தாகூர்",
-   "traffic": 100,
-   "startedAt": 1798419000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn7jRymRc-LDnVpLg2CXcjnmffRbD0pBkqm7Qz8IyruUHr_5Ab8Scivsoq_yg",
-   "news": [
-    {
-     "title": "காவிரி விவகாரத்தில் அனைத்துக் கட்சிகளும் ஒன்றிணைவது அவசியம்: மாணிக்கம் தாகூர்",
-     "url": "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/26/it-is-essential-for-all-parties-to-unite-on-the-cauvery-issue-manickam-tagore",
-     "source": "DinaMani"
-    },
-    {
-     "title": "`காவிரி பிரச்னை; தமிழக காங்கிரஸோடு பாஜக உள்ளிட்ட கட்சிகளும் ஒன்றாக நிற்க வேண்டும்'-மாணிக்கம் தாகூர்",
-     "url": "https://www.vikatan.com/government-and-politics/manickam-tagore-on-cauvery-issue",
-     "source": "Vikatan"
-    },
-    {
-     "title": "மேகதாது அணை! கர்நாடக முதல்வர் டி.கே.சிவகுமாருக்கும் எனக்கும் ஏகப்பட்ட பஞ்சாயத்து! மாணிக்கம் தாகூர்",
-     "url": "https://tamil.oneindia.com/news/thanjavur/manickam-tagore-says-that-all-politicians-should-be-united-in-mekedatu-dam-issue-856655.html",
-     "source": "Oneindia Tamil"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
+   "perHour": 232
   }
  ]
 }
