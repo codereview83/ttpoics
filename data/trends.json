@@ -1,29 +1,55 @@
 {
- "updatedAt": 1798484779762,
+ "updatedAt": 1798511206219,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "meta glasses",
-   "traffic": 200,
-   "startedAt": 1798483200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKnlUvMszodbX7WhfmB3BVeD9DtOPm1lB3QE2Cah_2pzRr6ptboTm2PvQMpuI",
+   "title": "राजस्थान रॉयल्स",
+   "traffic": 500,
+   "startedAt": 1798510200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtWy6rlVuAOGQbsHi97Qv1QJcD2tn8s_nQT0D9JbfRNzdqoMkmGR_57svukrM",
    "news": [
     {
-     "title": "Amsterdam judges slam the shutters on Meta’s smart glasses",
-     "url": "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/",
-     "source": "Indian Television Dot Com"
+     "title": "15 साल के वैभव सूर्यवंशी ने पटना में खरीदी ₹31.5 करोड़ की जमीन! सोशल मीडिया पर चर्चा तेज",
+     "url": "https://www.jagran.com/business/biz-vaibhav-suryavanshi-15-year-old-cricketer-buys-315crore-land-in-patna-report-40484398.html",
+     "source": "Jagran"
     },
     {
-     "title": "Did Smart Glasses Ban Just Shift Meta (META) Investment Narrative?",
-     "url": "https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/news/did-smart-glasses-ban-just-shift-meta-meta-investment-narrat",
-     "source": "Simply Wall St"
+     "title": "ABP Exclusive: राजस्थान रॉयल्स का साथ छोड़ सकते हैं वैभव सूर्यवंशी, मेगा ऑक्शन में टूटेंगे",
+     "url": "https://www.abplive.com/sports/cricket/abp-exclusive-vaibhav-sooryavanshi-may-part-ways-with-rajasthan-royals-all-records-could-be-shattered-in-the-mega-auction-3232632",
+     "source": "ABP News"
     },
     {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-     "source": "BBC"
+     "title": "15 साल के वैभव सूर्यवंशी ने पटना में खरीदी करोड़ों की जमीन!",
+     "url": "https://www.prabhatkhabar.com/sports/vaibhav-sooryavanshi-patna-property-9-katha-land-price-315-crore-mumbai-plot-claim",
+     "source": "Prabhat Khabar"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "weather forecast",
+   "traffic": 200,
+   "startedAt": 1798510200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbEGpBpaMTyd7oimadCPl5rengfuaMxXVaBcALzNUgf8DpOZl-IeyCq8DwQUA",
+   "news": [
+    {
+     "title": "Weather and snow update 28th December 2026",
+     "url": "https://sanjacjon.com/2026/12/28/weather-and-snow-update-28th-december-2026/",
+     "source": "San Jacinto Trail Report"
+    },
+    {
+     "title": "Monday, Dec. 28, 2026: Patchy morning fog, temps in the 60s",
+     "url": "https://www.krgv.com/news/monday-dec-28-2026-patchy-morning-fog-temps-in-the-60s/",
+     "source": "KRGV"
+    },
+    {
+     "title": "Storm Team 12 a.m. Forecast for Monday, Dec. 28, 2026",
+     "url": "https://www.kwch.com/video/2026/12/28/storm-team-12-am-forecast-monday-dec-28-2026/",
+     "source": "KWCH"
     }
    ],
    "status": "new",
@@ -31,51 +57,103 @@
    "perHour": 400
   },
   {
-   "title": "quadrantid meteor shower 2027",
+   "title": "neetu kapoor",
    "traffic": 200,
-   "startedAt": 1798482600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8BbcVlaW8uuy1JhRUURurMmGU2Xz1dBaj_Huw3h9gCbsMcjyTQEzrhcoB-r4",
+   "startedAt": 1798509600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq_b-ljzaulJY-jcv5XKKUVxzxHLu17LMaVuqgJwr8uOgiqbTFJkLVcVMW8bM",
    "news": [
     {
-     "title": "'Fireball' meteor shower to end the year and start 2027",
-     "url": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
-     "source": "BBC"
+     "title": "Neetu Kapoor gets emotional recalling Ranbir’s thoughtful gesture: ‘I feel so blessed’",
+     "url": "https://indianexpress.com/article/lifestyle/neetu-kapoor-emotional-ranbir-kapoor-thoughtful-gesture-mattress-sleep-expert-11017770/",
+     "source": "The Indian Express"
     },
     {
-     "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
-     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/",
-     "source": "Forbes"
+     "title": "Here's how Bollywood celebrities embraced Christmas 2026",
+     "url": "https://www.indulgexpress.com/galleries/2026/Dec/26/heres-how-bollywood-celebrities-embraced-christmas-2026",
+     "source": "IndulgExpress"
     },
     {
-     "title": "First major meteor shower of 2027 could bring up to 100 shooting stars an hour - When, where and how to wa",
-     "url": "https://m.economictimes.com/world/us/first-major-meteor-shower-of-2027-could-bring-up-to-100-shooting-stars-an-hour-when-where-and-how-to-watch/articleshow/137111632.cms",
-     "source": "The Economic Times"
+     "title": "Kareena Kapoor Shares Sons Taimur And Jeh's Sweet Christmas Notes To 'Amma And Abba'",
+     "url": "https://www.ndtv.com/lifestyle/kareena-kapoor-shares-sons-taimur-and-jehs-sweet-christmas-notes-to-amma-and-abba-12513878",
+     "source": "NDTV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 330
+   "perHour": 400
   },
   {
-   "title": "marítimo vs braga",
-   "traffic": 100,
-   "startedAt": 1798483200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
+   "title": "tendulkar record broken vs sl",
+   "traffic": 200,
+   "startedAt": 1798509600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjnoHpKC7wl2hpyI44gnAX1eU00ZsSar6PUMH7ZoyghtiNTowHZUZMv5R75x0",
    "news": [
     {
-     "title": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
-     "url": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
-     "source": "A Bola"
+     "title": "Injustice is being done to Imran Khan Wasim Akram breaks silence",
+     "url": "https://sandesh.com/cricket/news/injustice-is-being-done-to-imran-khan-wasim-akram-breaks-silence",
+     "source": "Sandesh"
     },
     {
-     "title": "Marítimo quer corrigir erros e pontuar (vídeo)",
-     "url": "https://madeira.rtp.pt/desporto/maritimo-quer-corrigir-erros-e-pontuar-video/",
-     "source": "RTP Madeira"
+     "title": "ત્રીજી T20માં 3 ફેરફાર ઇચ્છે છે અજિત અગરકર: સિરાજ, ગુરનૂર અને શાહબાઝને તક આપવાની સલાહ; સિરીઝ ભારત જીતી ચૂક્...",
+     "url": "https://www.divyabhaskar.co.in/sports/cricket/news/ajit-agarkar-india-squad-changes-third-t20-pune-140103896.html",
+     "source": "Divya Bhaskar"
     },
     {
-     "title": "João Pereira: «Queremos passar de uma equipa de bons sinais para uma que vence jogos»",
-     "url": "https://sapo.pt/artigo/joao-pereira-queremos-passar-de-uma-equipa-de-bons-sinais-para-uma-que-vence-jogos-6b3143dba27590ca0e03f29c",
-     "source": "SAPO Mag"
+     "title": "People reached the stadium wearing gold chains the atmosphere at MCG came to a standstill at 350 pm",
+     "url": "https://sandesh.com/cricket/news/people-reached-the-stadium-wearing-gold-chains-the-atmosphere-at-mcg-came-to-a-standstill-at-350-pm",
+     "source": "Sandesh"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 400
+  },
+  {
+   "title": "motor vehicle",
+   "traffic": 200,
+   "startedAt": 1798509000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzE1Jc4rm7E8ELX8ZUACDIOdKRfnovQnv1ZT7PNiSlmxioOrcfc1S_40aJroI",
+   "news": [
+    {
+     "title": "Motor vehicles Bill moots points system for road violations that can trigger licence cancellation",
+     "url": "https://www.thehindu.com/news/national/motor-vehicles-bill-moots-points-system-for-road-violations-that-can-trigger-licence-cancellation/article71865127.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Road transport law overhaul: Govt proposes licence points, double fines for severe speeding",
+     "url": "https://www.telegraphindia.com/india/road-transport-law-overhaul-govt-proposes-licence-points-double-fines-for-severe-speeding/cid/2196487",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "Centre proposes new traffic rules: Negative points system to graded speeding fines",
+     "url": "https://theprint.in/india/centre-proposes-new-traffic-rules-negative-points-system-to-graded-speeding-fines/3138522/",
+     "source": "ThePrint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 326
+  },
+  {
+   "title": "nayab singh saini",
+   "traffic": 100,
+   "startedAt": 1798510200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzw1B_YhzOu_1DCKXd3qg9Ez_LEVZa5xet_fP4VK4gYw7rDxXZ6jjaKOloD9w",
+   "news": [
+    {
+     "title": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS",
+     "url": "https://www.indianewscalling.com/news/194221-news-received-from-haryana-state-under-the-leadership-of-cmshnayab-singh-saini-and-other-news.aspx",
+     "source": ":: India News Calling ::"
+    },
+    {
+     "title": "Haryana government to announce fresh job vacancies in New Year: Saini | Hindustan Times",
+     "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-government-to-announce-fresh-job-vacancies-in-new-year-saini-101798395917064.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharchi', says CM Saini",
+     "url": "https://m.economictimes.com/news/politics-and-nation/haryana-over-2-lakh-jobs-given-in-past-12-years-without-parchi-kharchi-says-cm-saini/articleshow/137084621.cms",
+     "source": "The Economic Times"
     }
    ],
    "status": "new",
@@ -83,181 +161,108 @@
    "perHour": 200
   },
   {
-   "title": "bsf asi steno result",
-   "traffic": 200,
-   "startedAt": 1798480800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPJ2X2kRIv-gK9nzYUGJworpV0ba9E1QtdV1Lxk4LwNRRlUuqdXB82FZU9EXo",
-   "news": [
-    {
-     "title": "BSF ASI Steno Result 2026 OUT: 4,534 Candidates Shortlisted for Skill Test, Download PDF at rectt.bsf.gov.in",
-     "url": "https://www.jagranjosh.com/articles/bsf-asi-steno-result-2026-out-4534-candidates-shortlisted-for-skill-test-download-pdf-at-rectt-bsf-gov-in-1800021240-1",
-     "source": "Jagran Josh"
-    },
-    {
-     "title": "CRPF shortlists 888 candidates for ministerial and stenographer recruitment stages",
-     "url": "https://whispersinthecorridors.in/news/crpf-shortlists-888-candidates-for-ministerial-and-stenographer-recruitment-stages",
-     "source": "Whispers in the Corridors"
-    },
-    {
-     "title": "ITBP ASI Steno & HC Min Result 2026 Out, 742 Personnel Shortlisted for PET",
-     "url": "https://www.pw.live/news/itbp-asi-steno-hc-min-result-2026",
-     "source": "PW"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 181
-  },
-  {
-   "title": "six kings slam 2026",
+   "title": "ತೇಜಸ್ವಿ ಸೂರ್ಯ",
    "traffic": 100,
-   "startedAt": 1798482600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr9ZIAPsMUcG6V703Kut58AGOIwemFu-gOIcctY9KyFA5QahSRGXf_2hNwBtU",
+   "startedAt": 1798510200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGUirr39V3sAyL89lQu4ypOiu9US6YwzZy-sDG4Lfsp5sKGAoL_S0h37p3yrQ",
    "news": [
     {
-     "title": "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz",
-     "url": "https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
-     "source": "Sky Sports"
+     "title": "ಉಡುಪಿ: 3 ದ್ವೀಪಗಳ ಖಾಸಗೀಕರಣಕ್ಕೆ ವಿರೋಧ; ಮಲ್ಪೆ ಬಂದರಿನಲ್ಲಿ ಇಂದು ಮೀನುಗಾರರ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ.",
+     "url": "https://kannada.asianetnews.com/karnataka-districts/udupi-fishermen-massive-protest-in-maple-port-over-karnataka-govt-privatization-of-3-islands-rav/articleshow-awxop2q",
+     "source": "Asianet News Kannada"
     },
     {
-     "title": "With Sinner out, Alcaraz eyes elusive Six Kings Slam title",
-     "url": "https://www.arabnews.com/tennis/with-sinner-out-alcaraz-eyes-elusive-six-kings-slam-title-3018043",
-     "source": "Arab News"
+     "title": "ಮೀನುಗಾರರ 'ತಾಯಿಮಡಿಲು' ಮಲ್ಪೆ ಕೊಡೆವು",
+     "url": "https://www.vijayavani.net/district/udupi/we-will-not-give-up-malpe-the-mothers-lap-for-fishermen-fishermans-leader-dayananda-k-suvarna-warns-the-state-government",
+     "source": "Vijayavani | Kannada News"
     },
     {
-     "title": "GEA’s Riyadh Season Brings Third Edition of Six Kings Slam to The Venue",
-     "url": "https://markets.businessinsider.com/news-release/2026/12/27/3427545/0/en/gea-s-riyadh-season-brings-third-edition-of-six-kings-slam-to-the-venue-sn4a3t",
-     "source": "Business Insider"
+     "title": "ಮಲ್ಪೆ ದ್ವೀಪ ಟೆಂಡರ್ ರದ್ದಿಗೆ ತೇಜಸ್ವಿ ಸೂರ್ಯ ಆಗ್ರಹ",
+     "url": "https://kannada.thebengalurulive.com/malpe-islands-tourism-tender-tejasvi-surya-letter-cm-shivakumar/",
+     "source": "The Bengaluru Live"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 165
+   "perHour": 200
   },
   {
-   "title": "weather moradabad",
+   "title": "અભિષેક શર્મા",
    "traffic": 100,
-   "startedAt": 1798482600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn-cfZI57M9iP8gkjdD8zbDU2Gdu696a89-l-9y9ehkugSakHC_MTEwiI2P6g",
+   "startedAt": 1798510200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQklC-_t_VyntJCGruYHKmUy4E3xhhPSvlxLHw6LbFJPImVn7Lt7xsSnefQg",
    "news": [
     {
-     "title": "स्वेटर-जैकेट उतरवा रही दिसंबर की धूप! मुरादाबाद में 6 डिग्री बढ़ा तापमान, IMD ने दिया बारिश का अलर्ट",
-     "url": "https://www.jagran.com/uttar-pradesh/moradabad-city-moradabad-weather-update-december-temperature-rises-6-degrees-rain-alert-dec-27-28-40482318.html",
-     "source": "Jagran"
+     "title": "Former Sri Lankan Test cricketer passes away",
+     "url": "https://sandesh.com/cricket/news/former-sri-lankan-test-cricketer-passes-away",
+     "source": "Sandesh"
     },
     {
-     "title": "ग्वालियर में क्रिसमस पर सर्दी ‘गायब’, 76 साल में सबसे गर्म दिसंबर, 28-29 दिसंबर को तेज हवाओं के साथ बारिश का अलर्ट",
-     "url": "https://www.patrika.com/gwalior-news/other-cyclonic-systems-in-regions-including-the-bay-of-bengal-21324371",
-     "source": "Patrika News"
+     "title": "આગામી 7 મહિના સુધી T20Iમાં નહીં જોવા મળે અભિષેક શર્મા-વૈભવ સૂર્યવંશી, જાણો કારણ?",
+     "url": "https://www.gujaratsamachar.com/news/sports/abhishek-sharma-vaibhav-suryavanshi-will-not-be-seen-in-t20is-for-the-next-7-months-know-the-reason-29295471397",
+     "source": "Gujarat Samachar"
     },
     {
-     "title": "Weather Update: दिसंबर में गर्मी का एहसास, ग्वालियर में पारा 16.1 डिग्री दर्ज; तीन दिन बाद बारिश के आसार",
-     "url": "https://www.naidunia.com/madhya-pradesh/gwalior-christmas-minimum-temperature-16-point-1-degree-near-57-year-old-record-mp-warmest-nights-8486234",
-     "source": "Nai Dunia"
+     "title": "વૈભવ સૂર્યવંશી માટે આ બોલર સૌથી મુશ્કેલ છેઃ જોકે હવે તેણે ડરવા જેવું નથી!",
+     "url": "https://bombaysamachar.com/news/vaibhav-suryavanshi-mohammed-shami-rajasthan-royals",
+     "source": "Mumbai Samachar"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 165
+   "perHour": 200
   },
   {
-   "title": "mashrafe mortaza",
-   "traffic": 200,
-   "startedAt": 1798480200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxZPXVkpBD0SJglmjIpmwjSj8KHU6IPyjJrJA1ujoyCzSqPrlk-v47sPGilzA",
-   "news": [
-    {
-     "title": "Mashrafe Mortaza arrested by Dhaka police",
-     "url": "https://www.cricinfo.com/story/mashrafe-mortaza-arrested-by-dhaka-police-1568688",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka",
-     "url": "https://www.cricbuzz.com/cricket-news/141457/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Former Bangladesh captain Mashrafe Mortaza, father arrested: Reports",
-     "url": "https://www.telegraphindia.com/sports/cricket/former-bangladesh-captain-mashrafe-mortaza-father-arrested-reports/cid/2196532",
-     "source": "Telegraph India"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 157
-  },
-  {
-   "title": "digger",
-   "traffic": 200,
-   "startedAt": 1798480200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl2de8gYehKS6x7RUCome6SOeR8gMNJJF2uLIHaW36HQmO2-EV4cYnUQSKZNc",
-   "news": [
-    {
-     "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
-     "url": "https://apnews.com/article/movie-flops-2026-digger-madden-ff84ec311cb8b9fb7df2aecc088b18f5",
-     "source": "AP News"
-    },
-    {
-     "title": "The 17 worst movies of 2026",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/17-worst-movies-2026-110000498.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Christmas turkeys: the 11 worst films released in 2026",
-     "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-     "source": "The Guardian"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 157
-  },
-  {
-   "title": "carlos alcaraz",
+   "title": "cmo",
    "traffic": 100,
-   "startedAt": 1798482000000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwqbsJ9-6ilZfA-ZvkWSqpFNrisK6XpIuklQTIA7M7ofRi10INfIouRZ6oJfg",
+   "startedAt": 1798509600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_mlJjnEiPhKr7opEk86NiuOJmqBG79ast0rjWvrUU-Rz69khF8LwaEOFI-YM",
    "news": [
     {
-     "title": "Carlos Alcaraz - Lorenzo Musetti, en directo, el partido del Six Kings Slams | Musetti elimina a Alcaraz en dos sets",
-     "url": "https://elpais.com/deportes/tenis/2026-12-28/carlos-alcaraz-lorenzo-musetti-en-directo-el-partido-del-six-kings-slams.html",
-     "source": "EL PAÍS"
+     "title": "CMO Chronicles: Newgen’s Runki Goswami on Brand, Trust and Making Technology Matter",
+     "url": "https://www.expresscomputer.in/cmo-chronicles/cmo-chronicles-newgens-runki-goswami-on-brand-trust-and-making-technology-matter/142884/",
+     "source": "Express Computer"
     },
     {
-     "title": "Qué es el Six Kings Slam, el torneo de tenis que paga 6 millones al campeón",
-     "url": "https://www.365scores.com/es/news/que-es-el-six-kings-slam-formato-duelos/",
-     "source": "365Scores"
+     "title": "Mobikwik CMO Jaskaran Singh Kapany moves on",
+     "url": "https://brandequity.economictimes.indiatimes.com/news/the-people-report/mobikwik-cmo-jaskaran-singh-kapany-moves-on/137099691",
+     "source": "ET BrandEquity"
     },
     {
-     "title": "Novak Djokovic y Carlos Alcaraz, criticados por la promoción del Six Kings Slam",
-     "url": "https://www.tennisworldes.com/tenis/news/Tenis_Historias/95215/novak-djokovic-y-carlos-alcaraz-criticados-por-la-promocion-del-six-kings-slam/",
-     "source": "Tennis World ES"
+     "title": "Jaskaran Singh Kapany exits MobiKwik after two-year stint",
+     "url": "https://indiantelevision.com/mam/jaskaran-singh-kapany-exits-mobikwik-after-two-year-stint/",
+     "source": "Indian Television Dot Com"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 130
+   "perHour": 200
   },
   {
-   "title": "श्रेया बुगडे",
+   "title": "capital efficiency stocks watch 2027",
    "traffic": 100,
-   "startedAt": 1798481400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPzo3GA96I2_hBgkQWH4-z_sMZ0ThNFa1p3eCszg1uxZ6Zj2hpvx9Et1vh8F8",
+   "startedAt": 1798509000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX0EsTulf4AAnby1d9Dk6t1cup_eKq8XXm6HdgFm2UUh0bVcij1D-lk6GEA-4",
    "news": [
     {
-     "title": "श्रेया बुगड़े की 12वीं वेडिंग एनिवर्सरी का जश्न, देखें सेलिब्रेशन की 9 खूबसूरत तस्वीरें",
-     "url": "https://navbharatlive.com/ampstories/web-stories/shreya-bugde-12th-wedding-anniversary-celebration-photos-gsp26",
-     "source": "Navbharat Live"
+     "title": "US stock bull market under pressure as 2027 kicks off",
+     "url": "https://www.reuters.com/business/finance/us-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28/",
+     "source": "Reuters"
     },
     {
-     "title": "'मैं आसान नहीं हूं, लेकिन उसने मुझे संभाल लिया…', शादी के 12 साल पूरे होने पर श्रेया बुगड़े का इमोशनल पोस्ट",
-     "url": "https://navbharatlive.com/maharashtra/shreya-bugde-nikhil-sheth-12th-wedding-anniversary-post-gsp26",
-     "source": "Navbharat Live"
+     "title": "The Single Biggest Force Driving Markets in 2027",
+     "url": "https://www.barrons.com/articles/federal-reserve-biggest-market-force-2027-06f7da6c",
+     "source": "Barron's"
+    },
+    {
+     "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
+     "url": "https://finance.yahoo.com/economy/policy/articles/u-enters-recession-2027-top-170501975.html",
+     "source": "Yahoo Finance"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 107
+   "perHour": 163
   }
  ]
 }
