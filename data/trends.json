@@ -1,185 +1,133 @@
 {
- "updatedAt": 1798617398322,
+ "updatedAt": 1798649321560,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "ಚಿನ್ನದ ಬೆಲೆ",
-   "traffic": 5000,
-   "startedAt": 1798614600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgdT9nWzuTzjc4TWw9GjJmm8i7_qcpjclgQtJjyZWQhXqtX3CK1wPF3ZFvip4",
+   "title": "india vs south africa",
+   "traffic": 200000,
+   "startedAt": 1798647000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIxvhg2M4JzS6vTakk6tTf29OaAsL9yJgWC2brkQDbFsrp_0oP5-wA-oYKKmc",
    "news": [
     {
-     "title": "2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ",
-     "url": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-price-outlook-2027-can-bullion-rebound-20-percent-after-its-15pc-slide/articleshow/137076303.cms",
-     "source": "The Economic Times Kannada"
+     "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
+     "source": "Cricinfo"
     },
     {
-     "title": "Today's Bengaluru Gold Rate: ದಿಢೀರ್ ಇಳಿಕೆ ಕಂಡ ಚಿನ್ನದ ಬೆಲೆ, 22 ಕ್ಯಾರೆಟ್ ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ದಾಖಲೆ 1,700 ರೂ ಇಳಿಕೆ,",
-     "url": "https://kannada.timesnownews.com/news/todays-bengaluru-gold-rate-gold-prices-see-a-sudden-drop-the-price-of-22-carat-gold-in-bengaluru-has-fallen-by-a-record-rs-1700-today-bringing-joy-to-jewelry-enthusiasts-article-156739559",
-     "source": "Times Now Kannada"
+     "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
+     "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run",
+     "source": "Cricbuzz"
     },
     {
-     "title": "ಚಿನ್ನ ಬೆಳ್ಳಿ ದರ 2027 ರಲ್ಲಿ ಮತ್ತೆ ಇಳಿಕೆಯಾಗುತ್ತಾ? ಹೊಸ ದಾಖಲೆ ಬರೆಯುತ್ತಾ? ಜಾಗತಿಕ ಬ್ಯಾಂಕ್‌ಗಳ ಭವಿಷ್ಯವಾಣಿ ಇಲ್ಲಿದೆ",
-     "url": "https://vijaykarnataka.com/business/gold-silver-price/gold-silver-prices-2027-prediction-drop-again-or-new-record-here-the-forecasts-from-global-banks/articleshow/137035639.cms",
-     "source": "Vijay Karnataka"
+     "title": "South Africa Women vs India Women 2026 - 2nd T20I",
+     "url": "https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
+     "source": "BCCI"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 6432
+   "perHour": 310136
   },
   {
-   "title": "nse sagar defence engineering",
+   "title": "बंगाल क्रिकेट टीम",
    "traffic": 2000,
-   "startedAt": 1798615200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh2kyr735nWRmNrSQPY6hqF1-sxYxuojX7nUrM-ljvSdt45OG9Tu-3ipDpvjs",
+   "startedAt": 1798648200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6bshI_sqHkDjmRzMxTEu9jF9n7-VD68dtaosnhhS2sTzemhzJnHbb3aMsaX4",
    "news": [
     {
-     "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
-     "url": "https://www.reuters.com/world/india/sagar-defence-engineering-valued-23-billion-after-india-market-debut-2026-12-30/",
-     "source": "Reuters"
+     "title": "अभिषेक ने बनाए 92 गेंदों पर 110 रन, शाहबाज अहमद का भी शतक; बंगाल ने 452 रन बनाकर हासिल की बड़ी जीत",
+     "url": "https://www.jansatta.com/khel/abhishek-porel-scored-110-run-shahbaz-ahmed-hit-102-runs-took-3-wickets-bengal-beat-assam-vijay-hazare-trophy-2026-27-vht/4836259/",
+     "source": "Jansatta"
     },
     {
-     "title": "Sagar Defence Engineering IPO listing: Shares debut at ₹105, a 7.1% premium",
-     "url": "https://www.thehindubusinessline.com/markets/sagar-defence-engineering-shares-list-at-71-premium-over-ipo-price/article71871289.ece",
-     "source": "BusinessLine"
+     "title": "श्रीलंका सीरीज में बेंच पर बैठे रहे खिलाड़ी ने मौका मिलते ही जड़ा शतक, वनडे में",
+     "url": "https://www.abplive.com/sports/shahbaz-ahmed-century-bengal-all-rounder-smashes-102-runs-off-51-balls-in-vijay-hazare-trophy-3233223",
+     "source": "ABP News"
     },
     {
-     "title": "Sagar Defence shares list on the bourses at a 7% premium compared to their issue price",
-     "url": "https://www.cnbctv18.com/market/sagar-defence-share-price-listing-premium-to-issue-price-ipo-subscription-retail-size-lot-outlook-20062522.htm",
-     "source": "CNBC TV18"
+     "title": "VHT 2026: गंभीर और अय्यर ने जिसे नहीं दिया मौका, उसने विजय हजारे में मचाया तांडव; 200 की स्ट्राइक रेट से ठोका शतक",
+     "url": "https://www.jagran.com/cricket/headlines-shahbaz-ahmed-score-century-in-vijay-hazare-trophy-for-bengal-against-assam-40485020.html",
+     "source": "Jagran"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 3275
+   "perHour": 4000
   },
   {
-   "title": "tax",
-   "traffic": 500,
-   "startedAt": 1798616400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnEzL395pYlRw_QaSe03gsPg9ILSbSfUQpZ_xlvgbEKCzDDIuldxi0EfhFn8",
-   "news": [
-    {
-     "title": "Blackstone says IIFL Finance investment to close after CCI approval, irrespective of Rs 9,292 cr tax proceed..",
-     "url": "https://bfsi.economictimes.indiatimes.com/articles/blackstone-says-iifl-finance-investment-to-close-after-cci-approval-irrespective-of-rs-9292-cr-tax-proceedings/137116097",
-     "source": "bfsi.economictimes.indiatimes.com"
-    },
-    {
-     "title": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
-     "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
-     "source": "Livemint"
-    },
-    {
-     "title": "Buy IIFL Finance Ltd For Target Rs.610 by Motilal Oswal Financial Services Ltd",
-     "url": "https://investmentguruindia.com/newsdetail/buy-iifl-finance-ltd-for-target-rs-610-by-motilal-oswal-financial-services-ltd749336",
-     "source": "Investment Guru India"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "अटल पेंशन योजना",
+   "title": "मकर संक्रान्ति",
    "traffic": 1000,
-   "startedAt": 1798612800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQlNDsEDsHppAvoSOA8l2iicoQRgfs2iMoELBVQitgFXpGYT1fnFA32oMAjsc",
+   "startedAt": 1798647000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbX6Zzv1juuaXbExH5MM6vMQ-Mk2yhQ-3CsnUjTJQuy7ARwHUR_GvErLWW1s",
    "news": [
     {
-     "title": "असंगठित क्षेत्र के श्रमिकों के लिए पेंशन योजना, 60 साल के बाद हर महीने मिलेंगे 3 हजार रुपये, जानिए पात्रता,...",
-     "url": "https://hindi.news18.com/news/uttar-pradesh/sambhal-pension-scheme-for-unorganized-sector-workers-sambhal-providing-3000-rupees-monthly-after-age-60-local18-ws-l-11095133.html",
-     "source": "News18 Hindi"
+     "title": "Makar Sankranti 2027: मकर संक्रांति पर 18 साल बाद शुभ योग, इन 3 राशियों की चांदी ही चांदी",
+     "url": "https://www.aajtak.in/religion/news/story/makar-sankranti-2027-rashifal-rahu-surya-budh-trigrahi-yog-after-18-years-lucky-zodiac-signs-predictions-tvisu-dskc-2734738-2026-12-30",
+     "source": "AajTak"
     },
     {
-     "title": "अटल पेंशन योजना: क्या आपके बैंक खाते में भी हर महीने आ सकते हैं 5000 रुपये? यहां जानें इसका जवाब",
-     "url": "https://www.amarujala.com/photo-gallery/utility/atal-pension-yojana-are-you-eligible-for-5000-rupees-pension-of-atal-pension-yojana-2026-12-28",
-     "source": "Amar Ujala"
+     "title": "कहीं उत्तरायण तो कहीं पोंगल, भारत के इन राज्यों में अलग अंदाज में मनाया जाता है मकर संक्रांति का पर्व",
+     "url": "https://navbharatlive.com/religion/in-these-indian-states-the-festival-of-makar-sankranti-is-celebrated-in-a-unique-way-ssk08",
+     "source": "Navbharat Live"
     },
     {
-     "title": "बुढ़ापे में मिलेगी ₹5,000/महीने तक की गारंटीड पेंशन! स्कीम से जुड़े 10 करोड़ लोग; जानें कौन और कैसे कर सकता है अप्लाई?",
-     "url": "https://www.zeebiz.com/hindi/personal-finance/atal-pension-yojana-crosses-10-crore-enrolments-monthly-pension-contribution-eligibility-271210",
-     "source": "Zee Business"
+     "title": "10 जनवरी को बनेगा राहु और बुध का संयोग; मकर, धनु, मेष और तुला राशि वालों को करियर- बिजनेस में तरक्की के योग",
+     "url": "https://www.jansatta.com/horoscope/rahu-budh-yuti-2027-capricorn-sagittarius-aries-libra-luck-can-be-more-shine/4835851/",
+     "source": "Jansatta"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 783
+   "perHour": 1551
   },
   {
-   "title": "patanjali share price",
+   "title": "aadhar app",
    "traffic": 1000,
-   "startedAt": 1798612800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8OWBhI7wRx1Ynm8-P4mKyFpVBB4zl03c3qXfsRDo_pHvRyQDnAoZFKQIyCok",
+   "startedAt": 1798645800000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx3a0rFo2Rl_nIbjoSQwuKDYBTUIsnUEBxkLbUBh2NFDL7fA6qRWLHQ6fy2LU",
    "news": [
     {
-     "title": "Patanjali Foods shares tank 20% after nearly 3 crore shares worth Rs 780 crore change hands. Buy this dip?",
-     "url": "https://m.economictimes.com/markets/stocks/news/patanjali-foods-shares-tank-20-after-nearly-3-crore-shares-worth-rs-780-crore-change-hands-buy-this-dip/articleshow/137162202.cms",
-     "source": "The Economic Times"
+     "title": "Aadhaar App crosses 10 crore downloads, marking a new phase in India’s digital public infrastructure",
+     "url": "https://government.economictimes.indiatimes.com/news/digital-india/aadhaar-app-crosses-10-crore-downloads-marking-a-new-phase-in-indias-digital-public-infrastructure/137137443",
+     "source": "ET Government"
     },
     {
-     "title": "Patanjali Foods Limited falls to ₹294.60 after buyback pause",
-     "url": "https://www.multibagg.ai/market-pulse/articles/patanjali-foods-buyback-pause-fall",
-     "source": "Multibagg AI"
+     "title": "Aadhaar Update Status: Changes You Must Complete Before 31 December 2026",
+     "url": "https://www.caclubindia.com/articles/aadhaar-update-status-changes-you-must-complete-before-31-december-2026-57010.asp",
+     "source": "CAclubindia"
     },
     {
-     "title": "Patanjali Foods Buyback: Board To Review Rs 965 Crore Share Repurchase Terms On Jan. 4",
-     "url": "https://www.ndtvprofit.com/markets/patanjali-foods-buyback-board-to-review-rs-965-crore-share-repurchase-terms-on-jan-4-12492035",
-     "source": "NDTV Profit"
+     "title": "Update your email ID on Aadhaar app for free before Dec 31 deadline",
+     "url": "https://www.deccanherald.com/technology/update-your-email-id-on-aadhaar-app-for-free-before-dec-31-deadline-4272391",
+     "source": "Deccan Herald"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 783
+   "perHour": 1022
   },
   {
-   "title": "ரூபாய்",
-   "traffic": 500,
-   "startedAt": 1798614000000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrb2BAGeT_dcwda2tiC0yMQIFDf9IDpBTAPtFgpkp4Tsc5baRg7eK9vqkj9I",
-   "news": [
-    {
-     "title": "நடப்பு நிதியாண்டில் டாலருக்கு நிகரான ரூபாய் மதிப்பு 2.65% உயர்வு: மத்திய அரசு",
-     "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-appreciates-265-against-usd-in-fy27",
-     "source": "DinaMani"
-    },
-    {
-     "title": "பங்குச்சந்தை, கச்சா எண்ணெய், டாலருக்கு நிகரான ரூபாய் மதிப்பு; இன்றைய நிலவரம் இதோ!",
-     "url": "https://www.dinamalar.com/news/india-tamil-news/stock-market-crude-oil-rupee-to-dollar-value-heres-todays-situation/4417184",
-     "source": "Dinamalar"
-    },
-    {
-     "title": "டாலருக்கு நிகரான ரூபாய் மதிப்பு 2 காசுகள் சரிந்து ரூ. 93.60 ஆக நிறைவு!",
-     "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar",
-     "source": "DinaMani"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 530
-  },
-  {
-   "title": "thu vs sco",
+   "title": "diogenes vinicius",
    "traffic": 200,
-   "startedAt": 1798616400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQveIAgLMheSgavxW1eLvhRjnJUEoAmZH3Xq4DJZrBrYGtUA50frtlEz4BydaY",
+   "startedAt": 1798647600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKcAP49leiLUnVogD-3wj1UEoXiPsQsz1F8V1Ck279BYZBrydmPeeWQ5uVwc4",
    "news": [
     {
-     "title": "Bosisto joins squad for Perth clash at Optus Stadium",
-     "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium",
-     "source": "Sydney Thunder"
+     "title": "Principal hipótese é que onda fez barco inclinar e lançar passageiros ao mar em Búzios, diz Marinha",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/principal-hipotese-e-que-onda-fez-barco-inclinar-e-lancar-passageiros-ao-mar-em-buzios-diz-marinha.shtml",
+     "source": "Folha de S.Paulo"
     },
     {
-     "title": "Perth Scorchers v Sydney Thunder: match preview",
-     "url": "https://www.cricket.com.au/news/4628918/big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
-     "source": "cricket.com.au"
+     "title": "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/caso-diogenes-maioria-dos-tripulantes-estava-sem-colete-e-condutor-se-desesperou-afirma-delegado.ghtml",
+     "source": "O GLOBO"
     },
     {
-     "title": "Match Predictions: Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder - December 30th",
-     "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-17th-match-perth-scorchers-vs-sydney-thunder-december-30th/115015.htm",
-     "source": "Cricket World"
+     "title": "Esposa de Diógenes recebe alta hospitalar após acidente que matou goleiro",
+     "url": "https://www.metropoles.com/esportes/esposa-de-diogenes-recebe-alta-hospitalar-apos-acidente-que-matou-goleiro",
+     "source": "Metrópoles"
     }
    ],
    "status": "new",
@@ -187,25 +135,25 @@
    "perHour": 400
   },
   {
-   "title": "why market is down today",
+   "title": "सुहाना ख़ान",
    "traffic": 200,
-   "startedAt": 1798616400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRppzpwdxnqPg-b0zb1jp-k3MQPRSmht4ZBv214hybW_lVexeW7Eq73AEaEgNM",
+   "startedAt": 1798647600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyIiaE81MZxvMOjRA_YT4i9e90uy6mHQRpYmhOH3mS38bHeCnf_7-PpqeY-bk",
    "news": [
     {
-     "title": "Stock Market Today Live, December 30: Sensex down 400 pts, Nifty trades at 25,116.40; BSE, Jio Finance top losers",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece",
-     "source": "BusinessLine"
+     "title": "'Balance, Technique, Confidence': Suhana Khan's Coach Reveals How She Trained For King's Stunts Over 2 Years",
+     "url": "https://www.ndtv.com/lifestyle/suhana-khans-action-coach-for-king-reveals-how-she-prepared-for-the-film-over-two-years-12530455",
+     "source": "NDTV"
     },
     {
-     "title": "Rising crude, global tensions Sink indices",
-     "url": "https://www.newindianexpress.com/business/2026/Dec/30/rising-crude-global-tensions-sink-indices",
-     "source": "The New Indian Express"
+     "title": "Shah Rukh Khan gives a glimpse of Suhana’s gruelling action prep for King - watch",
+     "url": "https://www.mid-day.com/text-shots/may-you-always-work-this-hard-shah-rukh-khan-shares-suhana-intense-action-training-for-king-watch-23665839",
+     "source": "Mid-Day"
     },
     {
-     "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275",
-     "url": "https://www.telegraphindia.com/business/rising-oil-prices-us-bond-yields-drag-sensex-down-337-points-nifty-ends-at-25275/cid/2196650",
-     "source": "Telegraph India"
+     "title": "Farah calls Suhana ‘a revelation’",
+     "url": "https://www.ahmedabadmirror.com/farah-calls-suhana-a-revelation/81928803.html",
+     "source": "Ahmedabad Mirror"
     }
    ],
    "status": "new",
@@ -213,56 +161,103 @@
    "perHour": 400
   },
   {
-   "title": "jio finance share",
+   "title": "കക്കോടി",
    "traffic": 200,
-   "startedAt": 1798615200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHz0swFBKaUNR-9hrVFBxxl6gR6taufAjGI0XmUazoAOcf7YidWGQZe2yFmFk",
+   "startedAt": 1798647000000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCOFFv3PvJis1w2fSVMfC1u9oCBUZemIAnT0UD6Um_t4HFWyRqbxh1WorwKbY",
    "news": [
     {
-     "title": "Irdai grants licence to Jio Allianz General Insurance to operate in India",
-     "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html",
-     "source": "Business Standard"
+     "title": "രാഷ്ട്രീയ സംഘർഷം; കോഴിക്കോട്ടെ കുരുവട്ടൂർ, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളിൽ നിരോധനാജ്ഞ",
+     "url": "https://www.mathrubhumi.com/news/kerala/kozhikode-section-163-kuruvattur-kakodi-restrictions-l86w1olk",
+     "source": "Mathrubhumi"
     },
     {
-     "title": "Jio Allianz General Insurance receives IRDAI registration to enter Indian market",
-     "url": "https://www.reinsurancene.ws/jio-allianz-general-insurance-receives-irdai-registration-to-enter-indian-market/",
-     "source": "Reinsurance News"
-    },
-    {
-     "title": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
-     "url": "https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html",
-     "source": "Livemint"
+     "title": "കോഴിക്കോട്ടെ കുരുവട്ടൂര്‍, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളില്‍ നിരോധനാജ്ഞ",
+     "url": "https://www.thejasnews.com/news/kerala/prohibitory-orders-in-various-areas-of-kuruvattoor-and-kakkodi-grama-panchayats-in-kozhikode-279517",
+     "source": "Thejas News"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 328
+   "perHour": 310
   },
   {
-   "title": "ജന നായകന്",
+   "title": "baththa",
    "traffic": 200,
-   "startedAt": 1798614000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3vWRHE6EuzxSlRJHSAo-1b6RyKQb48vVD4NGXBVM8kPRGdAcG406ll5T5QL4",
+   "startedAt": 1798646400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYNSdNBYRlC5KAS2G5cF3gLauocN7UXISi5UmMlGcU0k8keveFa1sfX0GAi4",
    "news": [
     {
-     "title": "100 കോടി കിട്ടിയിട്ടും 60 കോടി നഷ്ടം; ജന നായകന് ശേഷം തമിഴില്‍ ഈ വര്‍ഷത്തെ വന്‍ പരാജയമായി ഓ.എം",
-     "url": "https://www.doolnews.com/trackers-saying-that-om-movie-made-a-loss-of-65-crores-for-the-producers-64-144.html",
-     "source": "DoolNews"
+     "title": "10 Best South Movies Of 2026",
+     "url": "https://www.rediff.com/movies/special/10-best-south-movies-of-2026/20261230.htm",
+     "source": "Rediff.com"
     },
     {
-     "title": "കരിയർ ബെസ്റ്റ് പ്രകടനവുമായി മമിത; എഴുത്തിൽ രാക്ഷസനെന്ന് വീണ്ടും തെളിയിച്ച് രാം കുമാർ: ഇരണ്ടു വാനം റിവ്യൂ",
-     "url": "https://www.manoramaonline.com/movies/movie-reviews/2026/12/29/irandu-vaanam-malayalam-review-mamitha-baiju-ram-kumar.html",
-     "source": "Manorama Online"
+     "title": "'Bethlehem Kudumba Unit,' 'Mandaadi,' to 'DC': Five South cinema's biggest box office surprises of 2026",
+     "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/bethlehem-kudumba-unit-mandaadi-to-dc-five-south-cinemas-biggest-box-office-surprises-of-2026/photostory/137082094.cms",
+     "source": "The Times of India"
     },
     {
-     "title": "'മമിതയായിരുന്നില്ല നായിക, ലുക്ക് ടെസ്റ്റിന് വിളിച്ചപ്പോള്‍ അവര്‍ വരുന്നില്ലെന്ന് പറഞ്ഞു'; വെളിപ്പെടുത്തി സംവിധായകന്‍",
-     "url": "https://www.manoramanews.com/entertainment/latest/2026/12/28/mamitha-baiju-irandu-vaanam-casting-story-director-ramkumar-revelation.html",
-     "source": "Manorama News"
+     "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+     "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+     "source": "The Hindu"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 212
+   "perHour": 246
+  },
+  {
+   "title": "javokhir sindarov",
+   "traffic": 200,
+   "startedAt": 1798646400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH2ZTK1vwuKc0-p65OWSo1Vlwsd69VHDdx3M7rRhrrqyi-7TP39H_hjVCJ0rw",
+   "news": [
+    {
+     "title": "‘He is a real man of honour’: Sindarov lauds Gukesh’s conduct during World Chess Championship",
+     "url": "https://sportstar.thehindu.com/chess/sindarov-gukesh-fist-pump-no-respect-hate-world-championship-classy-good-arjun-2026/article71873098.ece",
+     "source": "Sportstar"
+    },
+    {
+     "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
+     "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+     "source": "The Indian Express"
+    },
+    {
+     "title": "Why does Javokhir Sindarov want to avoid the pressure of being world champion?",
+     "url": "https://zamin.uz/en/sport/231198-why-does-javokhir-sindarov-want-to-avoid-the-pressure-of-being-world-champion.html",
+     "source": "Zamin.uz"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 246
+  },
+  {
+   "title": "करेंट अफेयर्स",
+   "traffic": 200,
+   "startedAt": 1798645800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrWJQlLC3xjsKqMhnFYoTgIzWjjafh616lRdE8xWs4gX-GBGtxIl4O3R9vKUk",
+   "news": [
+    {
+     "title": "प्रधानमंत्री ने प्रणव वी. को फिडे विश्व रैपिड शतरंज खिताब जीतने पर बधाई दी",
+     "url": "https://www.pmindia.gov.in/hi/news_updates/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%B5-%E0%A4%B5%E0%A5%80/?comment=disable",
+     "source": "PM India"
+    },
+    {
+     "title": "वर्ल्ड चेस में भारत का डंका, 20 साल की उम्र में प्रणव वेंकटेश ने रचा इतिहास, बने वर्ल्ड रैपिड चैंपियन",
+     "url": "https://www.indiatv.in/sports/other-sports/20-year-old-pranav-venkatesh-creates-history-becomes-world-rapid-champion-after-vishwanathan-anand-2026-12-28-1262025",
+     "source": "India TV Hindi"
+    },
+    {
+     "title": "कार्लसन देखते रह गए, 20 साल के प्रणव ने रच दिया इतिहास, भारत को दिलाया वर्ल्ड रैपिड टाइटल",
+     "url": "https://www.aajtak.in/sports/story/pranav-venkatesh-wins-fide-world-rapid-championship-india-ntc-acwi-dskc-2733502-2026-12-29",
+     "source": "AajTak"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 204
   }
  ]
 }
