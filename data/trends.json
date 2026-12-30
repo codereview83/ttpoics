@@ -1,221 +1,216 @@
 {
- "updatedAt": 1798570357683,
+ "updatedAt": 1798591336865,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "south africa cricket team",
-   "traffic": 10000,
-   "startedAt": 1798567200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAucWm_aCTfgy9FWpee-4bc1yVCLpZtS5K2-Imd_3YUlcHRLu7Ow9cvTffD1U",
+   "title": "steve smith",
+   "traffic": 50000,
+   "startedAt": 1798588200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVFO9RdoyIgy7OLZ1-30zzLJNPizq3x9HII4A3a3vzRbJwuhZjh3VxosRrq7A",
    "news": [
     {
-     "title": "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
-     "url": "https://www.bbc.com/sport/cricket/articles/cq2dd4551l01o",
-     "source": "BBC"
+     "title": "Australia v New Zealand: third men’s Test, day five – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+     "source": "The Guardian"
     },
     {
-     "title": "South Africa square series with lemming-like England",
-     "url": "https://www.cricbuzz.com/cricket-news/141468/south-africa-square-series-with-lemming-like-england",
-     "source": "Cricbuzz"
+     "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
+     "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell",
+     "source": "cricket.com.au"
     },
     {
-     "title": "Bedingham becomes a self-believer as his career doubts fall away",
-     "url": "https://www.cricinfo.com/story/eng-vs-sa-2nd-test-bedingham-becomes-a-self-believer-as-his-career-doubts-fall-away-1568691",
-     "source": "Cricinfo"
+     "title": "New Zealand remain on top in sizzling Melbourne Test",
+     "url": "https://www.icc-cricket.com/news/new-zealand-remain-on-top-in-sizzling-melbourne-test",
+     "source": "ICC"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 11401
+   "perHour": 57382
   },
   {
-   "title": "deepti sharma",
-   "traffic": 5000,
-   "startedAt": 1798564200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr3wPdLNEQPw0P6B0bCK764GDIaWDgUtGs93MX4_BMUhMTpU3reuK60I-KKds",
-   "news": [
-    {
-     "title": "IND v SA: Underbowling Deepti Sharma could prove costly for India against South Africa",
-     "url": "https://www.cnbctv18.com/sports/ind-v-sa-underbowling-deepti-sharma-could-prove-costly-for-india-against-south-africa-20062136.htm",
-     "source": "CNBC TV18"
-    },
-    {
-     "title": "Shafali Verma on Deepti Sharma: “We will try to motivate her and give more opportunities to bowl”",
-     "url": "https://revsportz.in/shafali-verma-on-deepti-sharma-we-will-try-to-motivate-her-and-give-more-opportunities-to-bowl/",
-     "source": "Revsportz"
-    },
-    {
-     "title": "Match-ups behind Deepti bowling just one over in Benoni T20I against SA, says Shafali Verma",
-     "url": "https://www.indiatribune.com/match-ups-behind-deepti-bowling-just-one-over-in-benoni-t20i-against-sa-says-shafali-verma",
-     "source": "India Tribune - Chicago"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2923
-  },
-  {
-   "title": "kashmir temperature",
+   "title": "विजय हजारे ट्रॉफी",
    "traffic": 1000,
-   "startedAt": 1798564200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG9xLNL6diEpPtxnDTpR94UCd1dMBuDhUzhABwh9jQa7CviJLi8lCwp9Ax21w",
+   "startedAt": 1798590000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ896R2XWdUk5Sya1tRohlBMySMjKfy2vkJRCnZz5_WveerJekH909Njkv3yCQ",
    "news": [
     {
-     "title": "Srinagar’s Dal Lake freezes following heavy snowfall",
-     "url": "https://www.thehindu.com/videos/shorts/srinagars-dal-lake-freezes-following-heavy-snowfall/article71867766.ece",
-     "source": "The Hindu"
+     "title": "न थकान, न आराम! 25 गेंदों में 66 के बाद अब VHT में गरजा वैभव सूर्यवंशी का बल्ला, ठोके ताबड़तोड़ रन",
+     "url": "https://www.aajtak.in/sports/cricket/story/vaibhav-sooryavanshi-hit-45-off-37-ball-bihar-in-the-vijay-hazare-trophy-after-two-day-sri-lanka-match-aksp-dskc-2734042-2026-12-29",
+     "source": "AajTak"
     },
     {
-     "title": "Kashmir Reels Under Severe Cold Wave, Roads Turn Into Sheets Of Ice",
-     "url": "https://www.ndtv.com/india-news/jammu-kashmir-reels-under-severe-cold-wave-roads-turn-into-sheets-of-ice-sonamarg-heavy-snowfall-12524837",
-     "source": "NDTV"
+     "title": "वैभव सूर्यवंशी ने लिस्ट A क्रिकेट में पूरे किए 1000 रन, वनडे में दिखाया है T20 वाला तूफानी अंदाज",
+     "url": "https://www.indiatv.in/sports/cricket/vaibhav-sooryavanshi-completes-1000-runs-in-list-a-cricket-brings-his-explosive-t20-batting-style-in-odis-2026-12-29-1262140",
+     "source": "India TV Hindi"
     },
     {
-     "title": "MeT Forecasts 5–7°C Drop in Night Temperatures Across J&K, Fresh Snowfall on Jan 3–4",
-     "url": "https://risingkashmir.com/weather/metnighttemperatures-12956427",
-     "source": "Rising Kashmir"
+     "title": "टीम इंडिया के बाद वैभव सूर्यवंशी ने बिहार का कप्तान बनकर फोड़ा, 8 बाउंड्री खेली",
+     "url": "https://www.abplive.com/sports/cricket/vaibhav-sooryavanshi-45-runs-innings-with-for-bihar-as-captain-two-days-after-playing-for-indian-team-3233213",
+     "source": "ABP News"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 585
+   "perHour": 2000
   },
   {
-   "title": "werwulf",
-   "traffic": 500,
-   "startedAt": 1798566600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVrCQsGQNlFPon04Mk1nDOBFoeOjja7lsFDTMFcqd_uglfGTcy7oFZGohaC4M",
+   "title": "డిసెంబర్ 30",
+   "traffic": 2000,
+   "startedAt": 1798587600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_Dl_tnNbh652E5dB7QBgaJRg3tOXmHiTPrARmJfckJjCRa7EUvOazjCRPNWM",
    "news": [
     {
-     "title": "A Full Moon Is No Match for Robert Eggers’s Pitch-Black ‘Werwulf’",
-     "url": "https://www.theringer.com/2026/12/23/movies/werwulf-review-robert-eggers-aaron-taylor-johnson-horror",
-     "source": "The Ringer"
+     "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (30/12/2026)",
+     "url": "https://www.eenadu.net/telugu-news/india/daily-horoscope-for-december-30th-2026-wednesday-in-telugu/0701/126238248",
+     "source": "Eenadu"
     },
     {
-     "title": "Robert Eggers on Why Werwulf's Ending Was Always Going to Be 'Incredibly Bleak and Merciless'",
-     "url": "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
-     "source": "Time Magazine"
+     "title": "రాశిఫలాలు 30 డిసెంబర్ 2026: కన్య, తులా సహా ఈ 5 రాశులకు వినాయకుని అనుగ్రహం లభించే అవకాశం!",
+     "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-30-december-2026-telugu-rasi-phalalu-these-zodiac-signs-may-receive-lord-ganeshas-blessings/articleshow/137145336.cms",
+     "source": "Samayam Telugu"
     },
     {
-     "title": "How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel",
-     "url": "https://petapixel.com/2026/12/28/how-werewulf-got-its-unique-bone-chilling-look-and-feel/",
-     "source": "PetaPixel"
+     "title": "Today Rasi Phalalu: నేడు ఓ రాశివారు ముఖ్యమైన విషయాల్లో జీవిత భాగస్వామి సలహా తీసుకోవడం మంచిది!",
+     "url": "https://telugu.asianetnews.com/gallery/astrology/daily-horoscope-for-30-december-2026-complete-astrology-predictions-for-all-zodiac-signs-z7kl9nc",
+     "source": "Asianet News Telugu"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 479
+   "perHour": 1927
   },
   {
-   "title": "windroid",
-   "traffic": 200,
-   "startedAt": 1798569000000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "tuition teacher",
-   "traffic": 200,
-   "startedAt": 1798569000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReMxIRZaHv28LrXhtlZyEshWQAc8gF8itRzg6HAYLyhwXjCamjn-3XT7U4Ebg",
+   "title": "शेख हसीना",
+   "traffic": 1000,
+   "startedAt": 1798589400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjtSLN-1HcVi9DxgCTNr_jJM9Erax2D7TUtbA3BlN_m3NMOFPZ5BLGFj-zFMo",
    "news": [
     {
-     "title": "School Teacher Viral Video 2027 – Latest Viral Teacher Student Moment",
-     "url": "https://steady.page/en/hub/posts/1cd9047a-dbfb-4899-86f4-95074a2f0e39",
-     "source": "Steady"
-    },
-    {
-     "title": "LATEST viral tuition teacher trending video ORIGINAL 2027",
-     "url": "https://steady.page/en/hdfasdf/posts/1b33bca8-775a-4adc-8566-f9a097dc8db6",
-     "source": "Steady"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "delhi temperature today",
-   "traffic": 200,
-   "startedAt": 1798567800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrWUOGHpRYWXYgJdcCslNYBqpinjoStCic1v9OBZSmq8xRinMgPXuK1DMQElI",
-   "news": [
-    {
-     "title": "North India flight disruptions: Delhi, Lucknow hit by fog, IndiGo issues passenger alert",
-     "url": "https://www.telegraphindia.com/business/north-india-flight-disruptions-delhi-lucknow-hit-by-fog-indigo-issues-passenger-alert/cid/2196598",
-     "source": "Telegraph India"
-    },
-    {
-     "title": "4 flights cancelled at Lucknow airport due to fog, low visibility",
-     "url": "https://theprint.in/india/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/3138904/",
-     "source": "ThePrint"
-    },
-    {
-     "title": "Delhi wakes up to light rain, air quality ‘very poor’",
-     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-light-rain-air-quality-very-poor/article71863969.ece",
-     "source": "The Hindu"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 282
-  },
-  {
-   "title": "wrexham vs blackburn rovers",
-   "traffic": 100,
-   "startedAt": 1798569000000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0GSRnscUmWnN2QKRNpV0XsOsQXFGzxyxNGAwZezffQ_DDvBToB9Wpw8yanNg",
-   "news": [
-    {
-     "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
+     "title": "शेख़ हसीना: बांग्लादेश की कड़ी प्रतिक्रिया पर आया भारत का जवाब, 'अपनी मर्ज़ी से लौटना चाहती थीं पूर्व पीएम'",
+     "url": "https://www.bbc.com/hindi/articles/cq4ggemy4gl0o",
      "source": "BBC"
     },
     {
-     "title": "Wrexham vs Blackburn - Prediction, where to watch, kick-off time and line-ups 29-12-2026",
-     "url": "https://onefootball.com/en/betting/predictions/wrexham-vs-blackburn-29-12-2026",
-     "source": "OneFootball"
+     "title": "हथकड़ी में हसीना? प्रत्यर्पण संधि के हिसाब से क्यों कमजोर है ढाका की डिमांड",
+     "url": "https://www.aajtak.in/opinion-analysis-/story/india-bangladesh-extradition-treaty-sheikh-hasina-handcuffs-demand-explainer-ntcpdr-dskc-2734059-2026-12-29",
+     "source": "AajTak"
     },
     {
-     "title": "Licensable picture: Wrexham v Blackburn Rovers, Sky Bet Championship",
-     "url": "https://www.reutersconnect.com/item/wrexham-v-blackburn-rovers-sky-bet-championship/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMFZRVURCNA",
-     "source": "Reuters Connect"
+     "title": "हसीना की बांग्लादेश वापसी की कोशिश पर ढाका नाराज़, भारत के उच्चायुक्त को किया तलब",
+     "url": "https://hindi.theprint.in/world/bangladesh-questions-new-delhis-role-in-hasinas-return-attempt-summons-indian-high-commissioner/1111657/",
+     "source": "ThePrint Hindi"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 1859
   },
   {
-   "title": "world blitz chess championship 2026",
-   "traffic": 100,
-   "startedAt": 1798566000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyj7iJhZwa265g45b5w3hLiLmqZh8z-lpZHVTZMEtk9Tz2YAuAQVuRXWC4gKE",
+   "title": "கிரிக்கெட்",
+   "traffic": 200,
+   "startedAt": 1798589400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8Lm8GyMgA9QCHak_haOY53rZISOtsuD5p3i7CagVzp2OTXC0lhxgiEEmBLQ4",
    "news": [
     {
-     "title": "2026 FIDE Blitz World Championships Day 1: Niemann Leads Open, Song Leads Women With 7-Game Streak",
-     "url": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1",
-     "source": "Chess.com"
+     "title": "விஎச்டி: காலிறுதிக்கு முன்னேறிய 8 அணிகள்..! ரன் ரேட்டில் தமிழ்நாடு வெளியேற்றம்!",
+     "url": "https://www.dinamani.com/sports/cricket/2026/Dec/29/vijay-hazare-trophy-2026-27-tamil-nadu-misses-out-on-knockout-based-on-net-run-rate",
+     "source": "DinaMani"
     },
     {
-     "title": "World Blitz Chess Championship 2026: Praggnanandhaa defeats defending champion Magnus Carlsen",
-     "url": "https://sportstar.thehindu.com/chess/world-blitz-championship-2026-praggnanandhaa-beats-carlsen-round-seven-results-score/article71869694.ece",
-     "source": "Sportstar"
+     "title": "விஜய் ஹசாரே கோப்பை 2026 | விதர்பாவிடம் தோல்வியடைந்து காலிறுதி வாய்ப்பை இழந்தது தமிழ்நாடு!",
+     "url": "https://www.etvbharat.com/ta/sports/vijay-hazare-trophy-2026-tamil-nadu-knocked-out-of-quarterfinal-race-after-loss-to-vidarbha-tns26122907100",
+     "source": "ETV Bharat"
     },
     {
-     "title": "The instructive rook endgame between Pragg and Carlsen at World Rapid 2026",
-     "url": "https://chessbase.in/news/the-instructive-game-between-praggnanandhaa-and-magnus-carlsen-at-world-rapid-2026",
-     "source": "ChessBase India"
+     "title": "விஜய் ஹசாரே டிராபியில் வெளியேறியது தமிழகம்",
+     "url": "https://www.dinamalar.com/news/sports-cricket/tamil-nadu-knocked-out-of-vijay-hazare-trophy/4416839",
+     "source": "Dinamalar"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 83
+   "perHour": 372
+  },
+  {
+   "title": "alex carey",
+   "traffic": 200,
+   "startedAt": 1798587600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCtDued-RQUf6VPjoy1WXlRVUcZtVidR7BnJhzGQaIiAD7-EEjsWKw7CD6qho",
+   "news": [
+    {
+     "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
+     "url": "https://www.bbc.com/sport/cricket/articles/cqlyy553xed5o",
+     "source": "BBC"
+    },
+    {
+     "title": "Healy in awe of Carey’s stunning catch",
+     "url": "https://www.codesports.com.au/cricket/healy-in-awe-of-careys-stunning-catch/video/ac0a3164a172c75f5998cd524c9fc78c",
+     "source": "CODE Sports"
+    },
+    {
+     "title": "Late twist sparks 72,000-strong MCG crowd but Australia must defy heat, surging Kiwis",
+     "url": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html?post=p5bnka&gb=1",
+     "source": "SMH.com.au"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 193
+  },
+  {
+   "title": "women's super smash",
+   "traffic": 100,
+   "startedAt": 1798588800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRziIRv6nsVGEXxEuieU-Ffim5bb25KfstE1V111TZNPTNBVt5HcoCCKKg9Oiw",
+   "news": [
+    {
+     "title": "Super Smash: round two ready!",
+     "url": "https://www.nzc.nz/super-smash-round-two-ready/",
+     "source": "NZC"
+    },
+    {
+     "title": "Super Smash 2026-27: Opening Day Match Predictions and Previews – December 27",
+     "url": "https://www.cricketworld.com/super-smash-2026-27-opening-day-match-predictions-and-previews-december-27/114980.htm",
+     "source": "Cricket World"
+    },
+    {
+     "title": "Auckland Name Unchanged Squads For Super Smash Trip To Christchurch",
+     "url": "https://www.scoop.co.nz/stories/CU2612/S00141/auckland-name-unchanged-squads-for-super-smash-trip-to-christchurch.htm",
+     "source": "Scoop - New Zealand News"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 142
+  },
+  {
+   "title": "premier league standings",
+   "traffic": 100,
+   "startedAt": 1798581000000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpH2xCrUapFqHMLNrVtlq70w9BVXLVqqugH1uthgFqJ_bmowCDAOzjgTD67Dg",
+   "news": [
+    {
+     "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Mikel on Fulham and Dowman’s importance",
+     "url": "https://www.arsenal.com/news/mikel-on-fulham-and-dowmans-importance-awtEL3m2GcBF",
+     "source": "Arsenal.com"
+    },
+    {
+     "title": "Max Dowman needed just one game to show Arsenal what he can do",
+     "url": "https://ca.sports.yahoo.com/news/max-dowman-needed-just-one-111500685.html",
+     "source": "Yahoo"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 35
   }
  ]
 }
