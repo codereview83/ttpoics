@@ -1,216 +1,268 @@
 {
- "updatedAt": 1798591336865,
+ "updatedAt": 1798617398322,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "steve smith",
-   "traffic": 50000,
-   "startedAt": 1798588200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVFO9RdoyIgy7OLZ1-30zzLJNPizq3x9HII4A3a3vzRbJwuhZjh3VxosRrq7A",
+   "title": "ಚಿನ್ನದ ಬೆಲೆ",
+   "traffic": 5000,
+   "startedAt": 1798614600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgdT9nWzuTzjc4TWw9GjJmm8i7_qcpjclgQtJjyZWQhXqtX3CK1wPF3ZFvip4",
    "news": [
     {
-     "title": "Australia v New Zealand: third men’s Test, day five – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
-     "source": "The Guardian"
+     "title": "2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ",
+     "url": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-price-outlook-2027-can-bullion-rebound-20-percent-after-its-15pc-slide/articleshow/137076303.cms",
+     "source": "The Economic Times Kannada"
     },
     {
-     "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
-     "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell",
-     "source": "cricket.com.au"
+     "title": "Today's Bengaluru Gold Rate: ದಿಢೀರ್ ಇಳಿಕೆ ಕಂಡ ಚಿನ್ನದ ಬೆಲೆ, 22 ಕ್ಯಾರೆಟ್ ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ದಾಖಲೆ 1,700 ರೂ ಇಳಿಕೆ,",
+     "url": "https://kannada.timesnownews.com/news/todays-bengaluru-gold-rate-gold-prices-see-a-sudden-drop-the-price-of-22-carat-gold-in-bengaluru-has-fallen-by-a-record-rs-1700-today-bringing-joy-to-jewelry-enthusiasts-article-156739559",
+     "source": "Times Now Kannada"
     },
     {
-     "title": "New Zealand remain on top in sizzling Melbourne Test",
-     "url": "https://www.icc-cricket.com/news/new-zealand-remain-on-top-in-sizzling-melbourne-test",
-     "source": "ICC"
+     "title": "ಚಿನ್ನ ಬೆಳ್ಳಿ ದರ 2027 ರಲ್ಲಿ ಮತ್ತೆ ಇಳಿಕೆಯಾಗುತ್ತಾ? ಹೊಸ ದಾಖಲೆ ಬರೆಯುತ್ತಾ? ಜಾಗತಿಕ ಬ್ಯಾಂಕ್‌ಗಳ ಭವಿಷ್ಯವಾಣಿ ಇಲ್ಲಿದೆ",
+     "url": "https://vijaykarnataka.com/business/gold-silver-price/gold-silver-prices-2027-prediction-drop-again-or-new-record-here-the-forecasts-from-global-banks/articleshow/137035639.cms",
+     "source": "Vijay Karnataka"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 57382
+   "perHour": 6432
   },
   {
-   "title": "विजय हजारे ट्रॉफी",
-   "traffic": 1000,
-   "startedAt": 1798590000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ896R2XWdUk5Sya1tRohlBMySMjKfy2vkJRCnZz5_WveerJekH909Njkv3yCQ",
-   "news": [
-    {
-     "title": "न थकान, न आराम! 25 गेंदों में 66 के बाद अब VHT में गरजा वैभव सूर्यवंशी का बल्ला, ठोके ताबड़तोड़ रन",
-     "url": "https://www.aajtak.in/sports/cricket/story/vaibhav-sooryavanshi-hit-45-off-37-ball-bihar-in-the-vijay-hazare-trophy-after-two-day-sri-lanka-match-aksp-dskc-2734042-2026-12-29",
-     "source": "AajTak"
-    },
-    {
-     "title": "वैभव सूर्यवंशी ने लिस्ट A क्रिकेट में पूरे किए 1000 रन, वनडे में दिखाया है T20 वाला तूफानी अंदाज",
-     "url": "https://www.indiatv.in/sports/cricket/vaibhav-sooryavanshi-completes-1000-runs-in-list-a-cricket-brings-his-explosive-t20-batting-style-in-odis-2026-12-29-1262140",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "टीम इंडिया के बाद वैभव सूर्यवंशी ने बिहार का कप्तान बनकर फोड़ा, 8 बाउंड्री खेली",
-     "url": "https://www.abplive.com/sports/cricket/vaibhav-sooryavanshi-45-runs-innings-with-for-bihar-as-captain-two-days-after-playing-for-indian-team-3233213",
-     "source": "ABP News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "డిసెంబర్ 30",
+   "title": "nse sagar defence engineering",
    "traffic": 2000,
-   "startedAt": 1798587600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_Dl_tnNbh652E5dB7QBgaJRg3tOXmHiTPrARmJfckJjCRa7EUvOazjCRPNWM",
+   "startedAt": 1798615200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh2kyr735nWRmNrSQPY6hqF1-sxYxuojX7nUrM-ljvSdt45OG9Tu-3ipDpvjs",
    "news": [
     {
-     "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (30/12/2026)",
-     "url": "https://www.eenadu.net/telugu-news/india/daily-horoscope-for-december-30th-2026-wednesday-in-telugu/0701/126238248",
-     "source": "Eenadu"
+     "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
+     "url": "https://www.reuters.com/world/india/sagar-defence-engineering-valued-23-billion-after-india-market-debut-2026-12-30/",
+     "source": "Reuters"
     },
     {
-     "title": "రాశిఫలాలు 30 డిసెంబర్ 2026: కన్య, తులా సహా ఈ 5 రాశులకు వినాయకుని అనుగ్రహం లభించే అవకాశం!",
-     "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-30-december-2026-telugu-rasi-phalalu-these-zodiac-signs-may-receive-lord-ganeshas-blessings/articleshow/137145336.cms",
-     "source": "Samayam Telugu"
+     "title": "Sagar Defence Engineering IPO listing: Shares debut at ₹105, a 7.1% premium",
+     "url": "https://www.thehindubusinessline.com/markets/sagar-defence-engineering-shares-list-at-71-premium-over-ipo-price/article71871289.ece",
+     "source": "BusinessLine"
     },
     {
-     "title": "Today Rasi Phalalu: నేడు ఓ రాశివారు ముఖ్యమైన విషయాల్లో జీవిత భాగస్వామి సలహా తీసుకోవడం మంచిది!",
-     "url": "https://telugu.asianetnews.com/gallery/astrology/daily-horoscope-for-30-december-2026-complete-astrology-predictions-for-all-zodiac-signs-z7kl9nc",
-     "source": "Asianet News Telugu"
+     "title": "Sagar Defence shares list on the bourses at a 7% premium compared to their issue price",
+     "url": "https://www.cnbctv18.com/market/sagar-defence-share-price-listing-premium-to-issue-price-ipo-subscription-retail-size-lot-outlook-20062522.htm",
+     "source": "CNBC TV18"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1927
+   "perHour": 3275
   },
   {
-   "title": "शेख हसीना",
+   "title": "tax",
+   "traffic": 500,
+   "startedAt": 1798616400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnEzL395pYlRw_QaSe03gsPg9ILSbSfUQpZ_xlvgbEKCzDDIuldxi0EfhFn8",
+   "news": [
+    {
+     "title": "Blackstone says IIFL Finance investment to close after CCI approval, irrespective of Rs 9,292 cr tax proceed..",
+     "url": "https://bfsi.economictimes.indiatimes.com/articles/blackstone-says-iifl-finance-investment-to-close-after-cci-approval-irrespective-of-rs-9292-cr-tax-proceedings/137116097",
+     "source": "bfsi.economictimes.indiatimes.com"
+    },
+    {
+     "title": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
+     "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
+     "source": "Livemint"
+    },
+    {
+     "title": "Buy IIFL Finance Ltd For Target Rs.610 by Motilal Oswal Financial Services Ltd",
+     "url": "https://investmentguruindia.com/newsdetail/buy-iifl-finance-ltd-for-target-rs-610-by-motilal-oswal-financial-services-ltd749336",
+     "source": "Investment Guru India"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "अटल पेंशन योजना",
    "traffic": 1000,
-   "startedAt": 1798589400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjtSLN-1HcVi9DxgCTNr_jJM9Erax2D7TUtbA3BlN_m3NMOFPZ5BLGFj-zFMo",
+   "startedAt": 1798612800000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQlNDsEDsHppAvoSOA8l2iicoQRgfs2iMoELBVQitgFXpGYT1fnFA32oMAjsc",
    "news": [
     {
-     "title": "शेख़ हसीना: बांग्लादेश की कड़ी प्रतिक्रिया पर आया भारत का जवाब, 'अपनी मर्ज़ी से लौटना चाहती थीं पूर्व पीएम'",
-     "url": "https://www.bbc.com/hindi/articles/cq4ggemy4gl0o",
-     "source": "BBC"
+     "title": "असंगठित क्षेत्र के श्रमिकों के लिए पेंशन योजना, 60 साल के बाद हर महीने मिलेंगे 3 हजार रुपये, जानिए पात्रता,...",
+     "url": "https://hindi.news18.com/news/uttar-pradesh/sambhal-pension-scheme-for-unorganized-sector-workers-sambhal-providing-3000-rupees-monthly-after-age-60-local18-ws-l-11095133.html",
+     "source": "News18 Hindi"
     },
     {
-     "title": "हथकड़ी में हसीना? प्रत्यर्पण संधि के हिसाब से क्यों कमजोर है ढाका की डिमांड",
-     "url": "https://www.aajtak.in/opinion-analysis-/story/india-bangladesh-extradition-treaty-sheikh-hasina-handcuffs-demand-explainer-ntcpdr-dskc-2734059-2026-12-29",
-     "source": "AajTak"
+     "title": "अटल पेंशन योजना: क्या आपके बैंक खाते में भी हर महीने आ सकते हैं 5000 रुपये? यहां जानें इसका जवाब",
+     "url": "https://www.amarujala.com/photo-gallery/utility/atal-pension-yojana-are-you-eligible-for-5000-rupees-pension-of-atal-pension-yojana-2026-12-28",
+     "source": "Amar Ujala"
     },
     {
-     "title": "हसीना की बांग्लादेश वापसी की कोशिश पर ढाका नाराज़, भारत के उच्चायुक्त को किया तलब",
-     "url": "https://hindi.theprint.in/world/bangladesh-questions-new-delhis-role-in-hasinas-return-attempt-summons-indian-high-commissioner/1111657/",
-     "source": "ThePrint Hindi"
+     "title": "बुढ़ापे में मिलेगी ₹5,000/महीने तक की गारंटीड पेंशन! स्कीम से जुड़े 10 करोड़ लोग; जानें कौन और कैसे कर सकता है अप्लाई?",
+     "url": "https://www.zeebiz.com/hindi/personal-finance/atal-pension-yojana-crosses-10-crore-enrolments-monthly-pension-contribution-eligibility-271210",
+     "source": "Zee Business"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1859
+   "perHour": 783
   },
   {
-   "title": "கிரிக்கெட்",
-   "traffic": 200,
-   "startedAt": 1798589400000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8Lm8GyMgA9QCHak_haOY53rZISOtsuD5p3i7CagVzp2OTXC0lhxgiEEmBLQ4",
+   "title": "patanjali share price",
+   "traffic": 1000,
+   "startedAt": 1798612800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8OWBhI7wRx1Ynm8-P4mKyFpVBB4zl03c3qXfsRDo_pHvRyQDnAoZFKQIyCok",
    "news": [
     {
-     "title": "விஎச்டி: காலிறுதிக்கு முன்னேறிய 8 அணிகள்..! ரன் ரேட்டில் தமிழ்நாடு வெளியேற்றம்!",
-     "url": "https://www.dinamani.com/sports/cricket/2026/Dec/29/vijay-hazare-trophy-2026-27-tamil-nadu-misses-out-on-knockout-based-on-net-run-rate",
+     "title": "Patanjali Foods shares tank 20% after nearly 3 crore shares worth Rs 780 crore change hands. Buy this dip?",
+     "url": "https://m.economictimes.com/markets/stocks/news/patanjali-foods-shares-tank-20-after-nearly-3-crore-shares-worth-rs-780-crore-change-hands-buy-this-dip/articleshow/137162202.cms",
+     "source": "The Economic Times"
+    },
+    {
+     "title": "Patanjali Foods Limited falls to ₹294.60 after buyback pause",
+     "url": "https://www.multibagg.ai/market-pulse/articles/patanjali-foods-buyback-pause-fall",
+     "source": "Multibagg AI"
+    },
+    {
+     "title": "Patanjali Foods Buyback: Board To Review Rs 965 Crore Share Repurchase Terms On Jan. 4",
+     "url": "https://www.ndtvprofit.com/markets/patanjali-foods-buyback-board-to-review-rs-965-crore-share-repurchase-terms-on-jan-4-12492035",
+     "source": "NDTV Profit"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 783
+  },
+  {
+   "title": "ரூபாய்",
+   "traffic": 500,
+   "startedAt": 1798614000000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrb2BAGeT_dcwda2tiC0yMQIFDf9IDpBTAPtFgpkp4Tsc5baRg7eK9vqkj9I",
+   "news": [
+    {
+     "title": "நடப்பு நிதியாண்டில் டாலருக்கு நிகரான ரூபாய் மதிப்பு 2.65% உயர்வு: மத்திய அரசு",
+     "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-appreciates-265-against-usd-in-fy27",
      "source": "DinaMani"
     },
     {
-     "title": "விஜய் ஹசாரே கோப்பை 2026 | விதர்பாவிடம் தோல்வியடைந்து காலிறுதி வாய்ப்பை இழந்தது தமிழ்நாடு!",
-     "url": "https://www.etvbharat.com/ta/sports/vijay-hazare-trophy-2026-tamil-nadu-knocked-out-of-quarterfinal-race-after-loss-to-vidarbha-tns26122907100",
-     "source": "ETV Bharat"
-    },
-    {
-     "title": "விஜய் ஹசாரே டிராபியில் வெளியேறியது தமிழகம்",
-     "url": "https://www.dinamalar.com/news/sports-cricket/tamil-nadu-knocked-out-of-vijay-hazare-trophy/4416839",
+     "title": "பங்குச்சந்தை, கச்சா எண்ணெய், டாலருக்கு நிகரான ரூபாய் மதிப்பு; இன்றைய நிலவரம் இதோ!",
+     "url": "https://www.dinamalar.com/news/india-tamil-news/stock-market-crude-oil-rupee-to-dollar-value-heres-todays-situation/4417184",
      "source": "Dinamalar"
+    },
+    {
+     "title": "டாலருக்கு நிகரான ரூபாய் மதிப்பு 2 காசுகள் சரிந்து ரூ. 93.60 ஆக நிறைவு!",
+     "url": "https://www.dinamani.com/trade/2026/Dec/29/rupee-slides-2-paise-to-settle-at-9360-against-us-dollar",
+     "source": "DinaMani"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 372
+   "perHour": 530
   },
   {
-   "title": "alex carey",
+   "title": "thu vs sco",
    "traffic": 200,
-   "startedAt": 1798587600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCtDued-RQUf6VPjoy1WXlRVUcZtVidR7BnJhzGQaIiAD7-EEjsWKw7CD6qho",
+   "startedAt": 1798616400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQveIAgLMheSgavxW1eLvhRjnJUEoAmZH3Xq4DJZrBrYGtUA50frtlEz4BydaY",
    "news": [
     {
-     "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-     "url": "https://www.bbc.com/sport/cricket/articles/cqlyy553xed5o",
-     "source": "BBC"
+     "title": "Bosisto joins squad for Perth clash at Optus Stadium",
+     "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium",
+     "source": "Sydney Thunder"
     },
     {
-     "title": "Healy in awe of Carey’s stunning catch",
-     "url": "https://www.codesports.com.au/cricket/healy-in-awe-of-careys-stunning-catch/video/ac0a3164a172c75f5998cd524c9fc78c",
-     "source": "CODE Sports"
+     "title": "Perth Scorchers v Sydney Thunder: match preview",
+     "url": "https://www.cricket.com.au/news/4628918/big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+     "source": "cricket.com.au"
     },
     {
-     "title": "Late twist sparks 72,000-strong MCG crowd but Australia must defy heat, surging Kiwis",
-     "url": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html?post=p5bnka&gb=1",
-     "source": "SMH.com.au"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 193
-  },
-  {
-   "title": "women's super smash",
-   "traffic": 100,
-   "startedAt": 1798588800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRziIRv6nsVGEXxEuieU-Ffim5bb25KfstE1V111TZNPTNBVt5HcoCCKKg9Oiw",
-   "news": [
-    {
-     "title": "Super Smash: round two ready!",
-     "url": "https://www.nzc.nz/super-smash-round-two-ready/",
-     "source": "NZC"
-    },
-    {
-     "title": "Super Smash 2026-27: Opening Day Match Predictions and Previews – December 27",
-     "url": "https://www.cricketworld.com/super-smash-2026-27-opening-day-match-predictions-and-previews-december-27/114980.htm",
+     "title": "Match Predictions: Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder - December 30th",
+     "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-17th-match-perth-scorchers-vs-sydney-thunder-december-30th/115015.htm",
      "source": "Cricket World"
-    },
-    {
-     "title": "Auckland Name Unchanged Squads For Super Smash Trip To Christchurch",
-     "url": "https://www.scoop.co.nz/stories/CU2612/S00141/auckland-name-unchanged-squads-for-super-smash-trip-to-christchurch.htm",
-     "source": "Scoop - New Zealand News"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 142
+   "perHour": 400
   },
   {
-   "title": "premier league standings",
-   "traffic": 100,
-   "startedAt": 1798581000000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpH2xCrUapFqHMLNrVtlq70w9BVXLVqqugH1uthgFqJ_bmowCDAOzjgTD67Dg",
+   "title": "why market is down today",
+   "traffic": 200,
+   "startedAt": 1798616400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRppzpwdxnqPg-b0zb1jp-k3MQPRSmht4ZBv214hybW_lVexeW7Eq73AEaEgNM",
    "news": [
     {
-     "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-     "source": "The Guardian"
+     "title": "Stock Market Today Live, December 30: Sensex down 400 pts, Nifty trades at 25,116.40; BSE, Jio Finance top losers",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece",
+     "source": "BusinessLine"
     },
     {
-     "title": "Mikel on Fulham and Dowman’s importance",
-     "url": "https://www.arsenal.com/news/mikel-on-fulham-and-dowmans-importance-awtEL3m2GcBF",
-     "source": "Arsenal.com"
+     "title": "Rising crude, global tensions Sink indices",
+     "url": "https://www.newindianexpress.com/business/2026/Dec/30/rising-crude-global-tensions-sink-indices",
+     "source": "The New Indian Express"
     },
     {
-     "title": "Max Dowman needed just one game to show Arsenal what he can do",
-     "url": "https://ca.sports.yahoo.com/news/max-dowman-needed-just-one-111500685.html",
-     "source": "Yahoo"
+     "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275",
+     "url": "https://www.telegraphindia.com/business/rising-oil-prices-us-bond-yields-drag-sensex-down-337-points-nifty-ends-at-25275/cid/2196650",
+     "source": "Telegraph India"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 35
+   "perHour": 400
+  },
+  {
+   "title": "jio finance share",
+   "traffic": 200,
+   "startedAt": 1798615200000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHz0swFBKaUNR-9hrVFBxxl6gR6taufAjGI0XmUazoAOcf7YidWGQZe2yFmFk",
+   "news": [
+    {
+     "title": "Irdai grants licence to Jio Allianz General Insurance to operate in India",
+     "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Jio Allianz General Insurance receives IRDAI registration to enter Indian market",
+     "url": "https://www.reinsurancene.ws/jio-allianz-general-insurance-receives-irdai-registration-to-enter-indian-market/",
+     "source": "Reinsurance News"
+    },
+    {
+     "title": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
+     "url": "https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html",
+     "source": "Livemint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 328
+  },
+  {
+   "title": "ജന നായകന്",
+   "traffic": 200,
+   "startedAt": 1798614000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3vWRHE6EuzxSlRJHSAo-1b6RyKQb48vVD4NGXBVM8kPRGdAcG406ll5T5QL4",
+   "news": [
+    {
+     "title": "100 കോടി കിട്ടിയിട്ടും 60 കോടി നഷ്ടം; ജന നായകന് ശേഷം തമിഴില്‍ ഈ വര്‍ഷത്തെ വന്‍ പരാജയമായി ഓ.എം",
+     "url": "https://www.doolnews.com/trackers-saying-that-om-movie-made-a-loss-of-65-crores-for-the-producers-64-144.html",
+     "source": "DoolNews"
+    },
+    {
+     "title": "കരിയർ ബെസ്റ്റ് പ്രകടനവുമായി മമിത; എഴുത്തിൽ രാക്ഷസനെന്ന് വീണ്ടും തെളിയിച്ച് രാം കുമാർ: ഇരണ്ടു വാനം റിവ്യൂ",
+     "url": "https://www.manoramaonline.com/movies/movie-reviews/2026/12/29/irandu-vaanam-malayalam-review-mamitha-baiju-ram-kumar.html",
+     "source": "Manorama Online"
+    },
+    {
+     "title": "'മമിതയായിരുന്നില്ല നായിക, ലുക്ക് ടെസ്റ്റിന് വിളിച്ചപ്പോള്‍ അവര്‍ വരുന്നില്ലെന്ന് പറഞ്ഞു'; വെളിപ്പെടുത്തി സംവിധായകന്‍",
+     "url": "https://www.manoramanews.com/entertainment/latest/2026/12/28/mamitha-baiju-irandu-vaanam-casting-story-director-ramkumar-revelation.html",
+     "source": "Manorama News"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 212
   }
  ]
 }
