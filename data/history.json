@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "digger": {
-   "traffic": 200,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798480200000,
-   "status": "new",
-   "from": null
-  },
-  "windroid": {
-   "traffic": 200,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798569000000,
-   "status": "new",
-   "from": null
-  },
-  "tuition teacher": {
-   "traffic": 200,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798569000000,
-   "status": "new",
-   "from": null
-  },
-  "wrexham vs blackburn rovers": {
-   "traffic": 100,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798569000000,
-   "status": "new",
-   "from": null
-  },
-  "delhi temperature today": {
-   "traffic": 200,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798567800000,
-   "status": "new",
-   "from": null
-  },
-  "south africa cricket team": {
-   "traffic": 10000,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798567200000,
-   "status": "new",
-   "from": null
-  },
-  "werwulf": {
-   "traffic": 500,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798566600000,
-   "status": "new",
-   "from": null
-  },
-  "world blitz chess championship 2026": {
-   "traffic": 100,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798566000000,
-   "status": "new",
-   "from": null
-  },
-  "deepti sharma": {
-   "traffic": 5000,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798564200000,
-   "status": "new",
-   "from": null
-  },
-  "kashmir temperature": {
-   "traffic": 1000,
-   "lastSeen": 1798570357683,
-   "grewAt": 1798564200000,
-   "status": "new",
-   "from": null
-  },
   "विजय हजारे ट्रॉफी": {
    "traffic": 1000,
    "lastSeen": 1798591336865,
@@ -121,11 +51,11 @@
    "from": null
   },
   "premier league standings": {
-   "traffic": 100,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798581000000,
-   "status": "new",
-   "from": null
+   "traffic": 1000,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798668532203,
+   "status": "growing",
+   "from": 100
   },
   "southampton vs west ham": {
    "traffic": 100,
@@ -278,6 +208,69 @@
    "traffic": 1000,
    "lastSeen": 1798649321560,
    "grewAt": 1798645800000,
+   "status": "new",
+   "from": null
+  },
+  "tyrone mings": {
+   "traffic": 200,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798666200000,
+   "status": "new",
+   "from": null
+  },
+  "premier league table": {
+   "traffic": 10000,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798665600000,
+   "status": "new",
+   "from": null
+  },
+  "trey nyoni": {
+   "traffic": 200,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798665600000,
+   "status": "new",
+   "from": null
+  },
+  "grok ai": {
+   "traffic": 100,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798663200000,
+   "status": "new",
+   "from": null
+  },
+  "fnp": {
+   "traffic": 100,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798661400000,
+   "status": "new",
+   "from": null
+  },
+  "malam tahun baru": {
+   "traffic": 200,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798660800000,
+   "status": "new",
+   "from": null
+  },
+  "andrey santos": {
+   "traffic": 100,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798660800000,
+   "status": "new",
+   "from": null
+  },
+  "mammootty": {
+   "traffic": 100,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798660800000,
+   "status": "new",
+   "from": null
+  },
+  "pl": {
+   "traffic": 5000,
+   "lastSeen": 1798668532203,
+   "grewAt": 1798659600000,
    "status": "new",
    "from": null
   }

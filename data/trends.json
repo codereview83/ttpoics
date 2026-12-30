@@ -1,206 +1,133 @@
 {
- "updatedAt": 1798649321560,
+ "updatedAt": 1798668532203,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "india vs south africa",
-   "traffic": 200000,
-   "startedAt": 1798647000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIxvhg2M4JzS6vTakk6tTf29OaAsL9yJgWC2brkQDbFsrp_0oP5-wA-oYKKmc",
+   "title": "premier league table",
+   "traffic": 10000,
+   "startedAt": 1798665600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUTFI1vZGpnE-MWZbh9O8ZihwAY_qcHemkbXrGLLuN1AwKMF9kImP_gqD0OMQ",
    "news": [
     {
-     "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
-     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
-     "source": "Cricinfo"
+     "title": "Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
+     "url": "https://www.bbc.com/sport/football/articles/cw2334r01velo",
+     "source": "BBC"
     },
     {
-     "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
-     "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run",
-     "source": "Cricbuzz"
+     "title": "Key talking points from Tuesday's matches",
+     "url": "https://www.premierleague.com/en/news/4805129/key-talking-points-from-tuesdays-matches",
+     "source": "Premier League"
     },
     {
-     "title": "South Africa Women vs India Women 2026 - 2nd T20I",
-     "url": "https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
-     "source": "BCCI"
+     "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+     "url": "https://www.espn.in/football/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+     "source": "ESPN India"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 310136
+   "perHour": 12277
   },
   {
-   "title": "बंगाल क्रिकेट टीम",
-   "traffic": 2000,
-   "startedAt": 1798648200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6bshI_sqHkDjmRzMxTEu9jF9n7-VD68dtaosnhhS2sTzemhzJnHbb3aMsaX4",
+   "title": "pl",
+   "traffic": 5000,
+   "startedAt": 1798659600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrXLhgbEo79vILV9RxekYGNxuYWCV1eaTsnx4oQTOVWtrc5Q6xF7fMGceVctI",
    "news": [
     {
-     "title": "अभिषेक ने बनाए 92 गेंदों पर 110 रन, शाहबाज अहमद का भी शतक; बंगाल ने 452 रन बनाकर हासिल की बड़ी जीत",
-     "url": "https://www.jansatta.com/khel/abhishek-porel-scored-110-run-shahbaz-ahmed-hit-102-runs-took-3-wickets-bengal-beat-assam-vijay-hazare-trophy-2026-27-vht/4836259/",
-     "source": "Jansatta"
+     "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+     "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news",
+     "source": "Newsmax Polska"
     },
     {
-     "title": "श्रीलंका सीरीज में बेंच पर बैठे रहे खिलाड़ी ने मौका मिलते ही जड़ा शतक, वनडे में",
-     "url": "https://www.abplive.com/sports/shahbaz-ahmed-century-bengal-all-rounder-smashes-102-runs-off-51-balls-in-vijay-hazare-trophy-3233223",
-     "source": "ABP News"
+     "title": "Polskie finanse publiczne na krawędzi. Najgorsze może nadejść przed przekroczeniem progu",
+     "url": "https://edgp.gazetaprawna.pl/magazyn/artykuly/11421692,z-garbem-na-klifie-finanse-publiczne-w-2027-r.html",
+     "source": "Gazeta Prawna"
     },
     {
-     "title": "VHT 2026: गंभीर और अय्यर ने जिसे नहीं दिया मौका, उसने विजय हजारे में मचाया तांडव; 200 की स्ट्राइक रेट से ठोका शतक",
-     "url": "https://www.jagran.com/cricket/headlines-shahbaz-ahmed-score-century-in-vijay-hazare-trophy-for-bengal-against-assam-40485020.html",
-     "source": "Jagran"
+     "title": "Pod kontrolą, mówi resort. W dziesięć miesięcy dług urósł o 364,5 mld zł",
+     "url": "https://dzienniknarodowy.pl/pod-kontrola-mowi-resort-w-dziesiec-miesiecy-dlug-urosl-o-3645-mld-zl/",
+     "source": "https://dzienniknarodowy.pl/"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 4000
+   "perHour": 2015
   },
   {
-   "title": "मकर संक्रान्ति",
+   "title": "premier league standings",
    "traffic": 1000,
-   "startedAt": 1798647000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbX6Zzv1juuaXbExH5MM6vMQ-Mk2yhQ-3CsnUjTJQuy7ARwHUR_GvErLWW1s",
+   "startedAt": 1798660200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ-DoT9GytwmSGh8cFTT55xETP3U0tVA6uYMndlkNU8-u3lXBQXZAAsSBJbF4",
    "news": [
     {
-     "title": "Makar Sankranti 2027: मकर संक्रांति पर 18 साल बाद शुभ योग, इन 3 राशियों की चांदी ही चांदी",
-     "url": "https://www.aajtak.in/religion/news/story/makar-sankranti-2027-rashifal-rahu-surya-budh-trigrahi-yog-after-18-years-lucky-zodiac-signs-predictions-tvisu-dskc-2734738-2026-12-30",
-     "source": "AajTak"
+     "title": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
+     "url": "https://www.espn.in/football/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
+     "source": "ESPN India"
     },
     {
-     "title": "कहीं उत्तरायण तो कहीं पोंगल, भारत के इन राज्यों में अलग अंदाज में मनाया जाता है मकर संक्रांति का पर्व",
-     "url": "https://navbharatlive.com/religion/in-these-indian-states-the-festival-of-makar-sankranti-is-celebrated-in-a-unique-way-ssk08",
-     "source": "Navbharat Live"
+     "title": "Mikel on Fulham and Dowman’s importance",
+     "url": "https://www.arsenal.com/news/mikel-on-fulham-and-dowmans-importance-awtEL3m2GcBF",
+     "source": "Arsenal.com"
     },
     {
-     "title": "10 जनवरी को बनेगा राहु और बुध का संयोग; मकर, धनु, मेष और तुला राशि वालों को करियर- बिजनेस में तरक्की के योग",
-     "url": "https://www.jansatta.com/horoscope/rahu-budh-yuti-2027-capricorn-sagittarius-aries-libra-luck-can-be-more-shine/4835851/",
-     "source": "Jansatta"
+     "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+     "source": "The Guardian"
     }
    ],
-   "status": "new",
-   "from": null,
-   "perHour": 1551
+   "status": "growing",
+   "from": 100,
+   "perHour": 432
   },
   {
-   "title": "aadhar app",
-   "traffic": 1000,
-   "startedAt": 1798645800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx3a0rFo2Rl_nIbjoSQwuKDYBTUIsnUEBxkLbUBh2NFDL7fA6qRWLHQ6fy2LU",
-   "news": [
-    {
-     "title": "Aadhaar App crosses 10 crore downloads, marking a new phase in India’s digital public infrastructure",
-     "url": "https://government.economictimes.indiatimes.com/news/digital-india/aadhaar-app-crosses-10-crore-downloads-marking-a-new-phase-in-indias-digital-public-infrastructure/137137443",
-     "source": "ET Government"
-    },
-    {
-     "title": "Aadhaar Update Status: Changes You Must Complete Before 31 December 2026",
-     "url": "https://www.caclubindia.com/articles/aadhaar-update-status-changes-you-must-complete-before-31-december-2026-57010.asp",
-     "source": "CAclubindia"
-    },
-    {
-     "title": "Update your email ID on Aadhaar app for free before Dec 31 deadline",
-     "url": "https://www.deccanherald.com/technology/update-your-email-id-on-aadhaar-app-for-free-before-dec-31-deadline-4272391",
-     "source": "Deccan Herald"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1022
-  },
-  {
-   "title": "diogenes vinicius",
+   "title": "tyrone mings",
    "traffic": 200,
-   "startedAt": 1798647600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKcAP49leiLUnVogD-3wj1UEoXiPsQsz1F8V1Ck279BYZBrydmPeeWQ5uVwc4",
+   "startedAt": 1798666200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnkquRiUxtzqXJWtUpsPrAU8P5wjiyksIWXfoX98HRM-F9ke3PkjCxm8j1epM",
    "news": [
     {
-     "title": "Principal hipótese é que onda fez barco inclinar e lançar passageiros ao mar em Búzios, diz Marinha",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/principal-hipotese-e-que-onda-fez-barco-inclinar-e-lancar-passageiros-ao-mar-em-buzios-diz-marinha.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Why Tyrone Mings was sent off vs Liverpool as statement issued",
+     "url": "https://sports.yahoo.com/articles/why-tyrone-mings-sent-off-213019459.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
-     "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/caso-diogenes-maioria-dos-tripulantes-estava-sem-colete-e-condutor-se-desesperou-afirma-delegado.ghtml",
-     "source": "O GLOBO"
+     "title": "Sky Sports pundit calls out Liverpool player over ‘lazy’ moment in first half at Villa Park",
+     "url": "https://www.empireofthekop.com/2026/12/30/alan-smith-mac-allister-lazy-penalty-villa-liverpool/",
+     "source": "The Empire of The Kop"
     },
     {
-     "title": "Esposa de Diógenes recebe alta hospitalar após acidente que matou goleiro",
-     "url": "https://www.metropoles.com/esportes/esposa-de-diogenes-recebe-alta-hospitalar-apos-acidente-que-matou-goleiro",
-     "source": "Metrópoles"
+     "title": "Tyrone Mings and Taylor Harwood-Bellis vindicate Unai Emery's defensive selection",
+     "url": "https://roundtable.io/sports/soccer/premier-league/aston-villa/news/tyrone-mings-and-taylor-harwood-bellis-vindicate-unai-emerys-defensive-selection",
+     "source": "roundtable.io"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 309
   },
   {
-   "title": "सुहाना ख़ान",
+   "title": "trey nyoni",
    "traffic": 200,
-   "startedAt": 1798647600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyIiaE81MZxvMOjRA_YT4i9e90uy6mHQRpYmhOH3mS38bHeCnf_7-PpqeY-bk",
+   "startedAt": 1798665600000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7tberACQJGkz8INosMVgq1towjuJ4jbe29gKXPK-EuF_rhMcfphxymC5qrvs",
    "news": [
     {
-     "title": "'Balance, Technique, Confidence': Suhana Khan's Coach Reveals How She Trained For King's Stunts Over 2 Years",
-     "url": "https://www.ndtv.com/lifestyle/suhana-khans-action-coach-for-king-reveals-how-she-prepared-for-the-film-over-two-years-12530455",
-     "source": "NDTV"
+     "title": "Trey Nyoni scores debut Premier League goal after brilliant solo run as Liverpool pull one back to make it 2-1 vs Aston Villa",
+     "url": "https://tribuna.com/en/blogs/trey-nyoni-scores-debut-premier-league-goal-after-brilliant/",
+     "source": "Tribuna.com"
     },
     {
-     "title": "Shah Rukh Khan gives a glimpse of Suhana’s gruelling action prep for King - watch",
-     "url": "https://www.mid-day.com/text-shots/may-you-always-work-this-hard-shah-rukh-khan-shares-suhana-intense-action-training-for-king-watch-23665839",
-     "source": "Mid-Day"
+     "title": "Trey Nyoni: Midfielder on his rise at Liverpool and why this is just the start",
+     "url": "https://www.bbc.com/sport/football/articles/cm70221j90ypo",
+     "source": "BBC"
     },
     {
-     "title": "Farah calls Suhana ‘a revelation’",
-     "url": "https://www.ahmedabadmirror.com/farah-calls-suhana-a-revelation/81928803.html",
-     "source": "Ahmedabad Mirror"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "കക്കോടി",
-   "traffic": 200,
-   "startedAt": 1798647000000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCOFFv3PvJis1w2fSVMfC1u9oCBUZemIAnT0UD6Um_t4HFWyRqbxh1WorwKbY",
-   "news": [
-    {
-     "title": "രാഷ്ട്രീയ സംഘർഷം; കോഴിക്കോട്ടെ കുരുവട്ടൂർ, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളിൽ നിരോധനാജ്ഞ",
-     "url": "https://www.mathrubhumi.com/news/kerala/kozhikode-section-163-kuruvattur-kakodi-restrictions-l86w1olk",
-     "source": "Mathrubhumi"
-    },
-    {
-     "title": "കോഴിക്കോട്ടെ കുരുവട്ടൂര്‍, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളില്‍ നിരോധനാജ്ഞ",
-     "url": "https://www.thejasnews.com/news/kerala/prohibitory-orders-in-various-areas-of-kuruvattoor-and-kakkodi-grama-panchayats-in-kozhikode-279517",
-     "source": "Thejas News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 310
-  },
-  {
-   "title": "baththa",
-   "traffic": 200,
-   "startedAt": 1798646400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYNSdNBYRlC5KAS2G5cF3gLauocN7UXISi5UmMlGcU0k8keveFa1sfX0GAi4",
-   "news": [
-    {
-     "title": "10 Best South Movies Of 2026",
-     "url": "https://www.rediff.com/movies/special/10-best-south-movies-of-2026/20261230.htm",
-     "source": "Rediff.com"
-    },
-    {
-     "title": "'Bethlehem Kudumba Unit,' 'Mandaadi,' to 'DC': Five South cinema's biggest box office surprises of 2026",
-     "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/bethlehem-kudumba-unit-mandaadi-to-dc-five-south-cinemas-biggest-box-office-surprises-of-2026/photostory/137082094.cms",
-     "source": "The Times of India"
-    },
-    {
-     "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
-     "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
-     "source": "The Hindu"
+     "title": "Trey Nyoni compared to Rodri as Liverpool teenager given 'elite' pathway",
+     "url": "https://www.liverpool.com/liverpool-fc-news/features/trey-nyoni-compared-rodri-liverpool-35081098",
+     "source": "Liverpool.com"
     }
    ],
    "status": "new",
@@ -208,56 +135,134 @@
    "perHour": 246
   },
   {
-   "title": "javokhir sindarov",
+   "title": "malam tahun baru",
    "traffic": 200,
-   "startedAt": 1798646400000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH2ZTK1vwuKc0-p65OWSo1Vlwsd69VHDdx3M7rRhrrqyi-7TP39H_hjVCJ0rw",
+   "startedAt": 1798660800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcaG3sStcEHctrfQNPAmjr8yMhxXyFzN6XzugehXHpsnjT-WuGbo_LNev6U58",
    "news": [
     {
-     "title": "‘He is a real man of honour’: Sindarov lauds Gukesh’s conduct during World Chess Championship",
-     "url": "https://sportstar.thehindu.com/chess/sindarov-gukesh-fist-pump-no-respect-hate-world-championship-classy-good-arjun-2026/article71873098.ece",
-     "source": "Sportstar"
+     "title": "Catat! Rekayasa Lalu Lintas Malam Tahun Baru 2027 di Sudirman-Thamrin Jakarta",
+     "url": "https://www.inews.id/news/megapolitan/catat-rekayasa-lalu-lintas-malam-tahun-baru-2027-di-sudirman-thamrin-jakarta",
+     "source": "iNews.ID"
     },
     {
-     "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
-     "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+     "title": "Malam Tahun Baru di HI Rano Karno Ada Rencana Pak Presiden Hadir",
+     "url": "https://republika.co.id/page/shorts/yt-tqv8g2100116659/malam-tahun-baru-di-hi-rano-karno-ada-rencana-pak-presiden-hadir",
+     "source": "Republika Online"
+    },
+    {
+     "title": "Polda Metro Akan Terjunkan 3.357 Personel Gabungan Amankan Malam Tahun Baru di Jakarta",
+     "url": "https://metropolitan.tvrinews.com/berita/tbybp9g-polda-metro-akan-terjunkan-3357-personel-gabungan-amankan-malam-tahun-baru-di-jakarta",
+     "source": "TVRI News"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 93
+  },
+  {
+   "title": "grok ai",
+   "traffic": 100,
+   "startedAt": 1798663200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI",
+   "news": [
+    {
+     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at Tesla too and Grok projects shut down",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
+     "source": "The Times of India"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 68
+  },
+  {
+   "title": "fnp",
+   "traffic": 100,
+   "startedAt": 1798661400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdPvsj2gIytxVXImp9kGSK8Db3YkM_tGzRTtHYYdgqvFf813m1GZHuoImyEA",
+   "news": [
+    {
+     "title": "Nachtarbeiten zwischen Bad Homburg – Friedrichsdorf, Friedberg (Hess) – Friedrichsdorf und Friedrichsdorf – Rödelheim",
+     "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Nachtarbeiten-zwischen-Bad-Homburg-Friedrichsdorf-Friedberg-Hess-Friedrichsdorf-und-Friedrichsdorf-Roedelheim-14121094",
+     "source": "DB Konzern"
+    },
+    {
+     "title": "Monatelange Nachtsperrungen bei der Bahn",
+     "url": "https://www.fnp.de/lokales/hochtaunus/bad-homburg-ort47554/s5-gesperrt-monatelange-nacht-baustellen-zwischen-roedelheim-und-friedrichsdorf-94658128.html",
+     "source": "fnp.de"
+    },
+    {
+     "title": "Deutsche Bahn: Einschränkungen auf Taunus-Strecken von Januar an",
+     "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/deutsche-bahn-einschraenkungen-auf-taunus-strecken-von-januar-an-201802756.html",
+     "source": "FAZ"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 50
+  },
+  {
+   "title": "andrey santos",
+   "traffic": 100,
+   "startedAt": 1798660800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSEmvj6alLUiEloySSpCJWLW_h3avDpZUTfyQq8prnn3km_c9Mz5bAD38SBus",
+   "news": [
+    {
+     "title": "Andrey Santos' pumped up celebrations with Noussair Mazraoui after crucial block vs Sunderland - spotted",
+     "url": "https://tribuna.com/en/blogs/andrey-santos-pumped-up-celebrations-with-noussair-mazraoui/",
+     "source": "Tribuna.com"
+    },
+    {
+     "title": "Man Utd get suspension blow for Brighton clash as star handed ban",
+     "url": "https://www.standard.co.uk/sport/football/man-utd-santos-suspension-brighton-b1310698.html",
+     "source": "London Evening Standard"
+    },
+    {
+     "title": "Man United beat Sunderland but lose important midfielder for Brighton contest at the Amex",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+     "source": "Sports Mole"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 47
+  },
+  {
+   "title": "mammootty",
+   "traffic": 100,
+   "startedAt": 1798660800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR3qs8sHKQTILFkQRoMaHIpH1TUNTI6BiuQK4IZtMI4vxbEocZcMRxUiDgdhI",
+   "news": [
+    {
+     "title": "‘I cried seeing Mammootty’: Mamitha Baiju’s old clip resurfaces as she chases Rs 1,000 cr in 2026",
+     "url": "https://indianexpress.com/article/entertainment/malayalam/i-cried-seeing-mammootty-says-irandu-vaanam-actor-mamitha-baiju-11025039/",
      "source": "The Indian Express"
     },
     {
-     "title": "Why does Javokhir Sindarov want to avoid the pressure of being world champion?",
-     "url": "https://zamin.uz/en/sport/231198-why-does-javokhir-sindarov-want-to-avoid-the-pressure-of-being-world-champion.html",
-     "source": "Zamin.uz"
+     "title": "Mamitha Baiju's Emotional Mammootty Fan Moment Resurfaces Online",
+     "url": "https://www.sakshipost.com/news/entertainment/mamitha-baijus-emotional-mammootty-fan-moment-resurfaces-online-484454",
+     "source": "Sakshi Post"
+    },
+    {
+     "title": "'I Cried Seeing Mammootty': Mamitha Baiju's Old Clip Of Fangirling Over The Actor Goes Viral Again",
+     "url": "https://www.ndtv.com/entertainment/i-cried-seeing-mammootty-mamitha-baijus-old-clip-of-fangirling-over-the-actor-goes-viral-again-12525951",
+     "source": "NDTV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 246
-  },
-  {
-   "title": "करेंट अफेयर्स",
-   "traffic": 200,
-   "startedAt": 1798645800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrWJQlLC3xjsKqMhnFYoTgIzWjjafh616lRdE8xWs4gX-GBGtxIl4O3R9vKUk",
-   "news": [
-    {
-     "title": "प्रधानमंत्री ने प्रणव वी. को फिडे विश्व रैपिड शतरंज खिताब जीतने पर बधाई दी",
-     "url": "https://www.pmindia.gov.in/hi/news_updates/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A8%E0%A5%87-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%B5-%E0%A4%B5%E0%A5%80/?comment=disable",
-     "source": "PM India"
-    },
-    {
-     "title": "वर्ल्ड चेस में भारत का डंका, 20 साल की उम्र में प्रणव वेंकटेश ने रचा इतिहास, बने वर्ल्ड रैपिड चैंपियन",
-     "url": "https://www.indiatv.in/sports/other-sports/20-year-old-pranav-venkatesh-creates-history-becomes-world-rapid-champion-after-vishwanathan-anand-2026-12-28-1262025",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "कार्लसन देखते रह गए, 20 साल के प्रणव ने रच दिया इतिहास, भारत को दिलाया वर्ल्ड रैपिड टाइटल",
-     "url": "https://www.aajtak.in/sports/story/pranav-venkatesh-wins-fide-world-rapid-championship-india-ntc-acwi-dskc-2733502-2026-12-29",
-     "source": "AajTak"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 204
+   "perHour": 47
   }
  ]
 }
