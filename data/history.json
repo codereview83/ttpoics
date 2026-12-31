@@ -1,75 +1,12 @@
 {
  "geo": "IN",
  "topics": {
-  "विजय हजारे ट्रॉफी": {
-   "traffic": 1000,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798590000000,
-   "status": "new",
-   "from": null
-  },
-  "கிரிக்கெட்": {
-   "traffic": 200,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798589400000,
-   "status": "new",
-   "from": null
-  },
-  "शेख हसीना": {
-   "traffic": 1000,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798589400000,
-   "status": "new",
-   "from": null
-  },
-  "women's super smash": {
-   "traffic": 100,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798588800000,
-   "status": "new",
-   "from": null
-  },
-  "steve smith": {
-   "traffic": 50000,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798588200000,
-   "status": "new",
-   "from": null
-  },
-  "డిసెంబర్ 30": {
-   "traffic": 2000,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798587600000,
-   "status": "new",
-   "from": null
-  },
-  "alex carey": {
-   "traffic": 200,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798587600000,
-   "status": "new",
-   "from": null
-  },
   "premier league standings": {
    "traffic": 1000,
    "lastSeen": 1798668532203,
    "grewAt": 1798668532203,
    "status": "growing",
    "from": 100
-  },
-  "southampton vs west ham": {
-   "traffic": 100,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798579200000,
-   "status": "new",
-   "from": null
-  },
-  "quadrantids meteor shower": {
-   "traffic": 100,
-   "lastSeen": 1798591336865,
-   "grewAt": 1798578000000,
-   "status": "new",
-   "from": null
   },
   "tax": {
    "traffic": 500,
@@ -271,6 +208,76 @@
    "traffic": 5000,
    "lastSeen": 1798668532203,
    "grewAt": 1798659600000,
+   "status": "new",
+   "from": null
+  },
+  "రాశి ఫలాలు": {
+   "traffic": 1000,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "warriors vs rockets": {
+   "traffic": 200,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "मध्य रेल्वे": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "बोर्ड परीक्षा": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "പോലീസ്": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "चीता": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798684200000,
+   "status": "new",
+   "from": null
+  },
+  "चंद्र": {
+   "traffic": 500,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798683600000,
+   "status": "new",
+   "from": null
+  },
+  "ಸುದೀಪ್": {
+   "traffic": 200,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798683600000,
+   "status": "new",
+   "from": null
+  },
+  "bulls vs celtics": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798683600000,
+   "status": "new",
+   "from": null
+  },
+  "കെ. മുരളീധരന്": {
+   "traffic": 100,
+   "lastSeen": 1798685136981,
+   "grewAt": 1798683600000,
    "status": "new",
    "from": null
   }
