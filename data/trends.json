@@ -1,128 +1,185 @@
 {
- "updatedAt": 1798714893363,
+ "updatedAt": 1798742994192,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "सोना",
-   "traffic": 5000,
-   "startedAt": 1798712400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDExu3RIjbM_4gFpfsWPpi6TGgZkNQ-GoPRbMIuVkQhj0gE6YefazbUBQZW-A",
+   "title": "adelaide strikers vs melbourne stars",
+   "traffic": 20000,
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYUekEcdueS2onqupwoZEXMpipx8VD8xj9Z-Fuydinn9rFLs5I32HrGx0btW0",
    "news": [
     {
-     "title": "Gold Prediction: सोने में भूचाल, इसी साल के हाई से 70 हजार रुपये हुआ सस्ता, अब 1 लाख दूर नहीं?",
-     "url": "https://www.aajtak.in/business/utility/story/why-are-gold-prices-falling-down-over-36-per-cent-from-january-2026-peak-tuta-dskc-2735091-2026-12-30",
-     "source": "AajTak"
-    },
-    {
-     "title": "गोल्ड में गिरावट, मजबूत डॉलर और फेड की ब्याज दरों में बढ़ोतरी की आशंका से दबाव द्वारा केडिया एडवाइजरी",
-     "url": "https://hi.investing.com/news/commodities-news/article-799645",
-     "source": "Investing.com भारत"
-    },
-    {
-     "title": "साल के आखिरी दिन कितना गिरा सोना? फटाफट चेक करें आज 10 ग्राम गोल्ड का रेट",
-     "url": "https://www.abplive.com/business/gold-silver-rate-today-on-31st-december-2027-check-24-carat-22-carat-and-18-carat-gold-latest-rate-in-mumbai-delhi-jaipur-kolkata-3233905",
-     "source": "ABP News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 7219
-  },
-  {
-   "title": "matthew spoors",
-   "traffic": 1000,
-   "startedAt": 1798712400000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVAOMgzSOdVFQXif1o8eYUDOubGLA0ZlHIuER24ffVB-JUUk4KtzMYSujg9iI",
-   "news": [
-    {
-     "title": "All-round Spoors powers Stars to the top of the table",
-     "url": "https://www.cricbuzz.com/cricket-news/141466/all-round-spoors-powers-stars-to-the-top-of-the-table-cricbuzzcom",
+     "title": "Stokes, Rauf propel Strikers to the top with big win over Stars",
+     "url": "https://www.cricbuzz.com/cricket-news/141485/ben-stokes-haris-rauf-propel-adelaide-strikers-to-the-top-with-big-win-over-melbourne-stars",
      "source": "Cricbuzz"
     },
     {
-     "title": "Hobart Hurricanes v Melbourne Stars | BBL|16",
-     "url": "https://www.cricket.com.au/videos/4629046/hobart-hurricanes-v-melbourne-stars-bbl16",
-     "source": "cricket.com.au"
+     "title": "Ball by Ball Commentary & Live Score - AS vs MS, 18th Match",
+     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/ball-by-ball-commentary",
+     "source": "Cricinfo"
     },
     {
-     "title": "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form",
-     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-17-and-18-dont-duck-donald-return-to-form-281226-194.html",
-     "source": "Betfair"
+     "title": "Match Predictions: Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars - December 31st",
+     "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-18th-match-adelaide-strikers-vs-melbourne-stars-december-31st/115021.htm",
+     "source": "Cricket World"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1444
+   "perHour": 40000
   },
   {
-   "title": "icc tournaments in 2027",
-   "traffic": 500,
-   "startedAt": 1798713000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWewHPiM76YHqIuzOGT_tYdCcThQ1JhJLPzaRrFzgeAP8U-D1Enuk2kf3TB4",
+   "title": "today",
+   "traffic": 2000,
+   "startedAt": 1798741200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaG_Z7_DO9pVMiJZHbgL5vRrekz5Rn4qCK-ujrU21SDVoW9UL06dmoEXD_Mnw",
    "news": [
     {
-     "title": "Indian sport in 2027: From cricket World Cup to Neeraj Chopra’s comeback, what to watch",
-     "url": "https://indianexpress.com/article/explained/explained-sports/indian-sports-2027-odi-world-cup-gambhir-neeraj-chopra-olympics-11027471/",
-     "source": "The Indian Express"
+     "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
+     "url": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
+     "source": "The Hindu"
     },
     {
-     "title": "Men's ODI World Cup To WTC Final: Full List Of ICC Events In 2027",
-     "url": "https://www.news18.com/cricket/mens-odi-world-cup-to-wtc-final-full-list-of-icc-events-in-2027-year-ws-l-10490485.html",
-     "source": "News18"
+     "title": "Rural families in drought-hit Mandya taluks to get up to 175 days of employment",
+     "url": "https://www.thehindu.com/news/national/karnataka/rural-families-in-drought-hit-mandya-taluks-to-get-up-to-175-days-of-work/article71877037.ece",
+     "source": "The Hindu"
     },
     {
-     "title": "India's big 2027: World Cups, Olympic dreams and more",
-     "url": "https://www.rediff.com/cricket/report/indias-big-2027-world-cups-olympic-dreams-and-more/20261231.htm",
-     "source": "Rediff.com"
+     "title": "March Deadline To Generate Employment Under VB-G Ram G Scheme",
+     "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/march-deadline-to-generate-employment-under-vb-g-ram-g-scheme-2018773",
+     "source": "Deccan Chronicle"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 951
+   "perHour": 4000
   },
   {
-   "title": "બીબીસી",
-   "traffic": 500,
-   "startedAt": 1798711200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqzhfV46pCHF7UK39s9DHSTyjCnzIHCKFTvJjTqGz_WT2V69UJgSeTRi6eTXE",
+   "title": "date today",
+   "traffic": 1000,
+   "startedAt": 1798741200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbshIvs7pY3OQQ7Djj0n3zN_xK_MvW_eGQ2UZdJNzRUiSj0lKe0hdWtXzAPq4",
    "news": [
     {
-     "title": "તિબેટી બૌદ્ધોના આધ્યાત્મિક ગુરુ દલાઈ લામાએ 2023માં જાહેરમાં આ બાળકને બોગ્દ પરંપરાના 'નવા અવતાર' તરીકે માન્યતા આપી હતી. આ પછી વિવાદ કેમ થયો છે? - લિંક કૉમેન્ટમાં",
-     "url": "https://www.facebook.com/BBCnewsGujarati/posts/%E0%AA%A4%E0%AA%BF%E0%AA%AC%E0%AB%87%E0%AA%9F%E0%AB%80-%E0%AA%AC%E0%AB%8C%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AB%8B%E0%AA%A8%E0%AA%BE-%E0%AA%86%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%AE%E0%AA%BF%E0%AA%95-%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81-%E0%AA%A6%E0%AA%B2%E0%AA%BE%E0%AA%88-%E0%AA%B2%E0%AA%BE%E0%AA%AE%E0%AA%BE%E0%AA%8F-2023%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%9C%E0%AA%BE%E0%AA%B9%E0%AB%87%E0%AA%B0%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%86-%E0%AA%AC%E0%AA%BE%E0%AA%B3%E0%AA%95%E0%AA%A8%E0%AB%87-%E0%AA%AC%E0%AB%8B%E0%AA%97%E0%AB%8D%E0%AA%A6-%E0%AA%AA%E0%AA%B0%E0%AA%82%E0%AA%AA%E0%AA%B0/1621749359999441/",
-     "source": "Facebook"
+     "title": "GST Annual Return Extension Update: Taxpayers Hope for Deadline Relief",
+     "url": "https://www.caclubindia.com/articles/gst-annual-return-extension-update-taxpayers-hope-for-deadline-relief--57015.asp",
+     "source": "CAclubindia"
     },
     {
-     "title": "11 વર્ષનો છોકરો મોંગોલિયાનો સર્વોચ્ચ બૌદ્ધ ધર્મગુરુ બનતાં ચીન કેમ ભડક્યું?",
-     "url": "https://www.bbc.com/gujarati/articles/cr933n3d55p0o",
-     "source": "BBC"
+     "title": "GST annual return deadline today: Will government extend GSTR-9, GSTR-9C filing date? What businesses should know",
+     "url": "https://www.livemint.com/money/personal-finance/gst-annual-return-deadline-today-will-government-extend-gstr-9-gstr-9c-filing-date-what-businesses-should-know-11798721353249.html",
+     "source": "Livemint"
+    },
+    {
+     "title": "GSTR-9 & GSTR-9C for FY 2025-26: Last-Minute Filing Checklist Before 31 December 2026",
+     "url": "https://taxguru.in/goods-and-service-tax/gstr-9-gstr-9c-fy-2025-26-minute-filing-checklist-31-december-2026.html",
+     "source": "TaxGuru"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 487
+   "perHour": 2000
   },
   {
-   "title": "પોલીસ",
+   "title": "bts",
+   "traffic": 500,
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAbTfMXhBOf0nxVH1lvnjGmxWIofNkTqzVI9qqXRWI3R219E0UBYSOP3lEFSA",
+   "news": [
+    {
+     "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’ | Bollywood",
+     "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
+     "source": "Hindustan Times"
+    },
+    {
+     "title": "The Making Of The Monster Glimpse | Salman Khan | Nayanthara | Vamshi Paidipally | Dil Raju",
+     "url": "https://www.bollywoodhungama.com/videos/making-of-movies/the-making-of-the-monster-glimpse-salman-khan-nayanthara-vamshi-paidipally-dil-raju/",
+     "source": "Bollywood Hungama"
+    },
+    {
+     "title": "Salman Khan Films drops BTS video of Monster teaser, actor performs action stunts involving live fire:...",
+     "url": "https://www.moneycontrol.com/entertainment/salman-khan-films-drops-bts-video-of-monster-teaser-actor-performs-action-stunts-involving-live-fire-watch-article-14114557.html",
+     "source": "Moneycontrol.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "time countdown",
+   "traffic": 500,
+   "startedAt": 1798741200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZmSiugXNVRmiFTcT7k9bCD5NokJ67w-tQeZb_wLc65044qzXrxkNuwjNBPZk",
+   "news": [
+    {
+     "title": "25 Years Later, The Lord of the Rings Officially Brings Back 5 Iconic Characters for a New Crossover",
+     "url": "https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/",
+     "source": "Collider"
+    },
+    {
+     "title": "Fortnite New Year’s 2027 Event countdown: Start time for all regions",
+     "url": "https://www.sportskeeda.com/fortnite/fortnite-new-year-s-2027-event-countdown-start-time-regions",
+     "source": "Sportskeeda"
+    },
+    {
+     "title": "Fortnite adds Sauron and The One Ring for New Year’s Eve: where to find him",
+     "url": "https://en.softonic.com/articles/fortnite-adds-sauron-and-the-one-ring-for-new-years-eve-where-to-find-him",
+     "source": "Softonic"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "times",
+   "traffic": 500,
+   "startedAt": 1798741200000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSvGmxPMNL3ShcAjoWJ5nkNZV-NR2_cbzURnP-4SmYI0ihmUNcwn16HQl0YAo",
+   "news": [
+    {
+     "title": "As Americans Wait for Organs, Montefiore Strikes Deals With Foreign States",
+     "url": "https://lavocedinewyork.com/en/new-york/2026/12/30/as-americans-wait-for-organs-montefiore-struck-deals-with-foreign-states/",
+     "source": "La Voce di New York"
+    },
+    {
+     "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+     "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Americans wait for organs as a hospital’s foreign deals draw scrutiny",
+     "url": "https://www.newsnationnow.com/health/organ-donation-foreign-patients-ways-and-means/",
+     "source": "NewsNation"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1000
+  },
+  {
+   "title": "happy new year wish for wife",
    "traffic": 200,
-   "startedAt": 1798713600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_8MVHxSNUmbxpKUHtq9Dy3uO_GmVgBf65HdPwNyJBVAj1NLAWdB3l15A9go4",
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAb6AHgyWs_2c7kmzt0e3Or3Cy_mnW-oe5l4aSUACza4s09LCP3MTg09sbJDY",
    "news": [
     {
-     "title": "31 ડિસેમ્બરને લઈ પાદરા પોલીસે વાહન ચેકિંગ કર્યું: અલગ-અલગ પોઇન્ટ પર તપાસ; નશામાં વાહન ચલાવતા લોકો ઝડપાયા",
-     "url": "https://www.divyabhaskar.co.in/local/gujarat/vadodara/padra/news/padra-police-drunk-driving-check-new-year-eve-2026-140152896.html",
-     "source": "Divya Bhaskar"
+     "title": "New Year 2027 Wishes: नवीन वर्षाच्या खास शुभेच्छा, मित्र अन् परिवाला द्या हटके मराठमोळ्या शुभेच्छा; पाहा एकापेक्षा एक सुंदर मेसेज",
+     "url": "https://www.loksatta.com/lifestyle/happy-new-year-2027-best-marathi-wishes-whatsapp-messages-hd-images-and-status-for-friends-and-family-sap-20-6356016/",
+     "source": "Loksatta"
     },
     {
-     "title": "ધોરાજીમાં 31 ડિસેમ્બર પહેલાં વાહન ચેકિંગ શરૂ: શહેરના પ્રવેશદ્વારે પોલીસ ટુ-વ્હીલર અને ફોર-વ્હીલરની તપાસ કરી",
-     "url": "https://www.divyabhaskar.co.in/local/gujarat/rajkot/dhoraji/news/dhoraji-police-vehicle-checking-new-year-celebration-security-140152557.html",
-     "source": "Divya Bhaskar"
+     "title": "New Year Wishes In Marathi : नवीन वर्षाच्या मराठमोळ्या शुभेच्छा..! नातेवाईकांना पाठवा या हटके शुभेच्छा, संदेश, मेसेज, नवीन वर्षाची सुरूवात करा या गोड Whatsapp, Instagram, Facebook स्टेटसने",
+     "url": "https://maharashtratimes.com/lifestyle-news/relationships/happy-new-year-wishes-in-marathi-quotes-messages-images-status-thoughts-navin-varshacha-shubhechcha-for-whatsapp-instagram-facebook/articleshow/137196328.cms",
+     "source": "Maharashtra Times"
     },
     {
-     "title": "Surendranagar Police Destroy Liquor Worth ₹7.84 Crore",
-     "url": "https://sandesh.com/gujarat/maru-saher-maru-gaam/news/surendranagar/police-destroy-liquor-worth-7-crore",
-     "source": "Sandesh"
+     "title": "New Year Wishes : शुभ नववर्ष ! नववर्षाच्या पहिल्या दिवशी मित्र-परिवाराला शेअर करा हे हृदयस्पर्शी संदेश",
+     "url": "https://agrowon.esakal.com/ampstories/web-stories/first-day-of-new-year-2027-special-messages-for-family-and-friends-aak11",
+     "source": "Agrowon - Agriculture News"
     }
    ],
    "status": "new",
@@ -130,134 +187,82 @@
    "perHour": 400
   },
   {
-   "title": "उमर अब्दुल्ला",
+   "title": "aaj tak live",
    "traffic": 200,
-   "startedAt": 1798713000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSObPL5ZBwU_ffV6juHK33opLi86ebkt_Aua2cpBIIBgenqE2kw18SSya2SCtg",
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb4PP3cB6g0vGb0JvlWU0TXKoNnE8UxtwYBrqhgD6qAEnMaBq6e1hMIsuO01c",
    "news": [
     {
-     "title": "'गुरेज में सड़क पर 8 फीट बर्फ, पहाड़ पर चढ़ा तब आया मोबाइल में नेटवर्क', JK में एवलांच पर ताजा अपडेट",
-     "url": "https://www.aajtak.in/india/jammu-kashmir/story/gurez-avalanche-news-massive-snow-strom-communication-cut-off-ntcppl-dskc-2735589-2026-12-31",
+     "title": "Werwulf India Ban: फिल्म में ऐसा क्या कि A सर्टिफिकेट के लायक भी नहीं, हुई भारत में बैन",
+     "url": "https://www.aajtak.in/entertainment/hollywood/story/werwulf-india-release-trouble-cbfc-refuses-certification-over-graphic-content-tmovg-dskc-2735724-2026-12-31",
      "source": "AajTak"
     },
     {
-     "title": "बांदीपोरा में भीषण हिमस्खलन, गांव ही बर्फ के नीचे दबा, सेना का बेस कैंप भी आया चपेट में, 60 से ज्यादा के मर",
-     "url": "https://www.indiatv.in/jammu-and-kashmir/massive-avalanche-in-bandipora-gg-sheikh-village-buried-under-snow-cm-abdullah-taking-situation-2026-12-31-1262485",
-     "source": "India TV Hindi"
+     "title": "वेरवूल्फ: क्या भारत में रिलीज होगी हॉलीवुड हॉरर फिल्म? नहीं मिला सर्टिफिकेशन; जानें क्या है वजह",
+     "url": "https://www.amarujala.com/entertainment/hollywood/hollywood-horror-film-werwulf-refused-certification-in-india-over-satanism-and-extreme-violence-2026-12-30",
+     "source": "Amar Ujala"
     },
     {
-     "title": "LIVE: कश्मीर में अब तक का सबसे बड़ा एवलांच, 65 से ज्यादा लोगों की मौत",
-     "url": "https://www.jagran.com/jammu-and-kashmir/srinagar-avalanche-hits-gund-gulshaik-village-at-tulail-valley-at-gurez-in-bandipora-more-than-60-people-feared-dead-many-missing-check-updates-lb-30000901.html",
-     "source": "Jagran"
+     "title": "‘वेरवुल्फ’ को शैतानवाद और हिंसा के चलते प्रमाणन से इनकार",
+     "url": "https://www.hindi.awazthevoice.in/india-news/robert-eggers-werwulf-refused-certification-over-satanism-cannibalism-and-extreme-violence-sources-106571.html",
+     "source": "Awaz The Voice"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 380
+   "perHour": 400
   },
   {
-   "title": "কোচ",
+   "title": "aqi",
    "traffic": 200,
-   "startedAt": 1798713000000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1lbtFmxXcrzAFmb3BHk0B43CQarN3IsXMYI7rSlTpAbu7ELrpeyQnmrmat7o",
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiZ0yJqnZLuv2plV2AQRXY7zzJWERIQXBLEziYGFz5Rem33sJUpTv0vjn7ww",
    "news": [
     {
-     "title": "ভারতে ঘূর্ণি উইকেট অপেক্ষা করছে, শুভমনদের সামলাতে অনিশ্চিত দুই ক্রিকেটারকে দলে চান অস্ট্রেলিয়ার কোচ",
-     "url": "https://www.anandabazar.com/sports/cricket/australia-coach-andrew-mcdonald-wants-steve-smith-to-play-in-india-dgtl/cid/1736667",
-     "source": "Anandabazar Patrika"
-    },
-    {
-     "title": "অবসর নয়, ভারত সফরে আসুন স্টিভ স্মিথ! বর্ডার-গাভাসকর ট্রফির আগে অনুরোধ অজি কোচের",
-     "url": "https://www.thewall.in/cricket/andrew-mcdonald-urges-steve-smith-india-tour-border-gavaskar-trophy-ajit-agarkar/tid/213198",
-     "source": "TheWall"
-    },
-    {
-     "title": "সিডনি টেস্টের পরই কি অবসর? ভারত সফরে আসবেন না অজি তারকা? স্টিভ স্মিথকে নিয়ে জল্পনা তুঙ্গে",
-     "url": "https://www.aajkaal.in/sports/australian-star-steve-smith-to-retire-before-border-gavaskar-trophy-2027-525653",
-     "source": "Aajkaal"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 380
-  },
-  {
-   "title": "मुद्रा",
-   "traffic": 200,
-   "startedAt": 1798711800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTasUF5KaupGqlvC-FxaiPqFnqpPBoHPndUCFCsvDSXNz0u9CacCrt67N5LEu0",
-   "news": [
-    {
-     "title": "रुपया एक महीने के निचले स्तर पर फिसला, डॉलर की मजबूत मांग से दबाव",
-     "url": "https://hi.investing.com/analysis/article-29453",
-     "source": "Investing.com भारत"
-    },
-    {
-     "title": "रुपया शुरुआती कारोबार में दो पैसे टूटकर 93.65 प्रति डॉलर पर",
-     "url": "https://hindi.theprint.in/india/economy/rupee-falls-2-paise-to-93-65-per-dollar-in-early-trade-2/1113288/",
-     "source": "ThePrint Hindi"
-    },
-    {
-     "title": "एक महीने से ज़्यादा समय में सबसे कमज़ोर लेवल पर पहुंचा रुपया | पिछले 9 ट्रेडिंग सेशन में रुपया लगभग 2% गिरा | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%8F%E0%A4%95-%E0%A4%AE%E0%A4%B9-%E0%A4%A8--%E0%A4%B8--%E0%A4%9C--%E0%A4%AF-%E0%A4%A6--%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%AE---%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%95%E0%A4%AE%E0%A4%9C--%E0%A4%B0-%E0%A4%B2-%E0%A4%B5%E0%A4%B2-%E0%A4%AA%E0%A4%B0-%E0%A4%AA%E0%A4%B9--%E0%A4%9A--%E0%A4%B0-%E0%A4%AA%E0%A4%AF--1798532932306",
-     "source": "Inshorts"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 233
-  },
-  {
-   "title": "kiribati time",
-   "traffic": 200,
-   "startedAt": 1798711800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAPcIh_MgZwMUQs7rkodkcW7a7IXbx4mIURKBEFlcxQB3lKnZDuIzRX0vjPzc",
-   "news": [
-    {
-     "title": "26 घंटे तक चलता है नए साल का स्वागत! कहीं सबसे पहले तो कहीं सबसे आखिर में मनता है जश्न",
-     "url": "https://www.aajtak.in/trending/story/first-country-to-celebrate-new-year-kiribati-time-zone-rttw-dskc-2735335-2026-12-31",
-     "source": "AajTak"
-    },
-    {
-     "title": "दुनिया में कौनसे देश सबसे पहले और कौनसे देश सबसे आखिर में मनाते हैं नया साल? | अमेरिकी समोआ सबसे आखिर में नया साल मनाने वाला दूसरा देश | Inshorts",
-     "url": "https://inshorts.com/hi/news/%E0%A4%A6-%E0%A4%A8-%E0%A4%AF--%E0%A4%AE---%E0%A4%95-%E0%A4%A8%E0%A4%B8--%E0%A4%A6-%E0%A4%B6-%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%AA%E0%A4%B9%E0%A4%B2--%E0%A4%94%E0%A4%B0-%E0%A4%95-%E0%A4%A8%E0%A4%B8--%E0%A4%A6-%E0%A4%B6-%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%86%E0%A4%96-%E0%A4%B0-%E0%A4%AE---%E0%A4%AE%E0%A4%A8-%E0%A4%A4--%E0%A4%B9---%E0%A4%A8%E0%A4%AF--%E0%A4%B8-%E0%A4%B2--1798680600678",
-     "source": "Inshorts"
-    },
-    {
-     "title": "New Year 2027: दुनिया का वह अनोखा देश, जहां सबसे पहले मनाया जाता है नया साल, भारत से 8 घंटे आगे है यह जगह",
-     "url": "https://www.jagranjosh.com/general-knowledge/which-country-first-celebrates-the-new-year-in-the-world-check-name-and-reasons-1820015431-2",
-     "source": "Jagran Josh"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 233
-  },
-  {
-   "title": "haryana governor",
-   "traffic": 200,
-   "startedAt": 1798711800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFK1C0-KSxKJt9S1RxPJL1IOGVJOmnSr4Dod6SXfUnVctkFjODxwkQoK9vyPo",
-   "news": [
-    {
-     "title": "Gulab Chand Kataria appointed to discharge duties as Haryana Governor",
-     "url": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+     "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data",
+     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece",
      "source": "The Hindu"
     },
     {
-     "title": "Haryana Governor Prof Ashim Kumar Ghosh ceases to hold office: Rashtrapati Bhavan",
-     "url": "https://theprint.in/india/haryana-governor-prof-ashim-kumar-ghosh-ceases-to-hold-office-rashtrapati-bhavan/3140961/",
+     "title": "Rain, wind improved Delhi’s air quality by 20% in Oct-Dec: CREA",
+     "url": "https://theprint.in/india/rain-wind-improved-delhis-air-quality-by-20-in-oct-dec-crea/3141289/",
      "source": "ThePrint"
     },
     {
-     "title": "Punjab guv Gulab Chand Kataria takes additional charge as Haryana guv",
-     "url": "https://www.rediff.com/news/commentary/2026/dec/31/punjab-guv-gulab-chand-kataria-takes-additional-charge-as-haryana-guv/b93f6f1ddd983e518dd7ee05b5809eeb",
-     "source": "Rediff.com"
+     "title": "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years",
+     "url": "https://www.ndtv.com/india-news/delhi-breathes-a-little-easier-in-2026-records-second-best-aqi-in-11-years-12535589",
+     "source": "NDTV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 233
+   "perHour": 400
+  },
+  {
+   "title": "family",
+   "traffic": 100,
+   "startedAt": 1798741800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpxrVzSScCNYzV9shZ7lOeVEw6mxmcXF4TjBqvAPaI74iUT_JqxNSU7JCtKeQ",
+   "news": [
+    {
+     "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
+     "url": "https://people.com/katherine-schwarzenegger-shares-family-christmas-photos-with-parents-maria-shriver-arnold-12433033",
+     "source": "People.com"
+    },
+    {
+     "title": "Joseph Baena Not In Photos From Schwarzenegger Christmas Celebration",
+     "url": "https://www.tmz.com/2026/12/31/joseph-baena-not-pictured-schwarzenegger-family-christmas-celebration/",
+     "source": "TMZ"
+    },
+    {
+     "title": "Arnold Schwarzenegger and ex-wife Maria Shriver reunite for family Christmas celebration",
+     "url": "https://ew.com/arnold-schwarzenegger-maria-shriver-reunite-for-family-christmas-photo-12433994",
+     "source": "Entertainment Weekly"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 200
   }
  ]
 }
