@@ -1,81 +1,128 @@
 {
- "updatedAt": 1798685136981,
+ "updatedAt": 1798714893363,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "రాశి ఫలాలు",
-   "traffic": 1000,
-   "startedAt": 1798684200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_Dl_tnNbh652E5dB7QBgaJRg3tOXmHiTPrARmJfckJjCRa7EUvOazjCRPNWM",
+   "title": "सोना",
+   "traffic": 5000,
+   "startedAt": 1798712400000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDExu3RIjbM_4gFpfsWPpi6TGgZkNQ-GoPRbMIuVkQhj0gE6YefazbUBQZW-A",
    "news": [
     {
-     "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (31/12/2026)",
-     "url": "https://www.eenadu.net/telugu-news/india/daily-horoscope-for-december-31st-2026-thursday-in-telugu/0701/126238914",
-     "source": "Eenadu"
-    },
-    {
-     "title": "రాశిఫలాలు 31 డిసెంబర్ 2026: శోభన యోగం వేళ ధనస్సు, మకరం సహా ఈ 5 రాశులకు ఆర్థిక ప్రయోజనాలు కలిగే అవకాశం!",
-     "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-31-december-2026-telugu-rasi-phalalu-shobhana-yoga-may-bring-financial-benefits-to-these-zodiac-signs/articleshow/137176388.cms",
-     "source": "Samayam Telugu"
-    },
-    {
-     "title": "Today Rasi Phalalu: ఈ ఏడాది చివరి రోజున ఏ రాశివారికి ఎలా ఉందో తెలుసా..?",
-     "url": "https://telugu.asianetnews.com/gallery/astrology/daily-horoscope-for-31-december-2026-complete-astrology-predictions-for-all-zodiac-signs-c8tlk2i",
-     "source": "Asianet News Telugu"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "चंद्र",
-   "traffic": 500,
-   "startedAt": 1798683600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9NuRrQ6ra0dsoCYp2G1N_WpRv4iB9acgdNaQFeJ0Xc2MIKKo35wEhIYcZRDw",
-   "news": [
-    {
-     "title": "नए परिसीमन आयोग का गठन... जस्टिस सतीश चंद्र शर्मा बने अध्यक्ष, CEC ज्ञानेश कुमार को भी मिली जिम्मेदारी",
-     "url": "https://www.aajtak.in/india/news/story/new-delimitation-commission-2026-formed-justice-satish-chandra-sharma-chairman-ntc-drmt-rptc-2735253-2026-12-31",
+     "title": "Gold Prediction: सोने में भूचाल, इसी साल के हाई से 70 हजार रुपये हुआ सस्ता, अब 1 लाख दूर नहीं?",
+     "url": "https://www.aajtak.in/business/utility/story/why-are-gold-prices-falling-down-over-36-per-cent-from-january-2026-peak-tuta-dskc-2735091-2026-12-30",
      "source": "AajTak"
     },
     {
-     "title": "कौन हैं SC के पूर्व जज सतीश चंद्र शर्मा? परिसीमन आयोग के अध्यक्ष बने",
-     "url": "https://www.abplive.com/news/india/delimitation-commission-who-is-former-sc-judge-satish-chandra-sharma-appointed-as-the-chairman-3233852",
+     "title": "गोल्ड में गिरावट, मजबूत डॉलर और फेड की ब्याज दरों में बढ़ोतरी की आशंका से दबाव द्वारा केडिया एडवाइजरी",
+     "url": "https://hi.investing.com/news/commodities-news/article-799645",
+     "source": "Investing.com भारत"
+    },
+    {
+     "title": "साल के आखिरी दिन कितना गिरा सोना? फटाफट चेक करें आज 10 ग्राम गोल्ड का रेट",
+     "url": "https://www.abplive.com/business/gold-silver-rate-today-on-31st-december-2027-check-24-carat-22-carat-and-18-carat-gold-latest-rate-in-mumbai-delhi-jaipur-kolkata-3233905",
      "source": "ABP News"
-    },
-    {
-     "title": "केंद्र सरकार ने परिसीमन आयोग का किया गठन, जस्टिस सतीश चंद्र शर्मा संभालेंगे कमान, CEC ज्ञानेश कुमार को भी म",
-     "url": "https://www.indiatv.in/india/national/central-government-constitutes-delimitation-commission-justice-satish-chandra-sharma-head-cec-gyanesh-kumar-member-2026-12-31-1262412",
-     "source": "India TV Hindi"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1000
+   "perHour": 7219
   },
   {
-   "title": "warriors vs rockets",
-   "traffic": 200,
-   "startedAt": 1798684200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI",
+   "title": "matthew spoors",
+   "traffic": 1000,
+   "startedAt": 1798712400000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVAOMgzSOdVFQXif1o8eYUDOubGLA0ZlHIuER24ffVB-JUUk4KtzMYSujg9iI",
    "news": [
     {
-     "title": "WATCH Golden State Warriors vs Houston Rockets LIVE, Score Updates, Stats and NBA Play-by-Play",
-     "url": "https://steady.page/en/allsportsneworks/posts/38c7124c-a703-4053-8e8f-462512b4a1c2",
-     "source": "Steady"
+     "title": "All-round Spoors powers Stars to the top of the table",
+     "url": "https://www.cricbuzz.com/cricket-news/141466/all-round-spoors-powers-stars-to-the-top-of-the-table-cricbuzzcom",
+     "source": "Cricbuzz"
     },
     {
-     "title": "Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30",
-     "url": "https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026",
-     "source": "FanDuel"
+     "title": "Hobart Hurricanes v Melbourne Stars | BBL|16",
+     "url": "https://www.cricket.com.au/videos/4629046/hobart-hurricanes-v-melbourne-stars-bbl16",
+     "source": "cricket.com.au"
     },
     {
-     "title": "Steph Curry’s Status Revealed in Warriors vs Rockets Injury Report",
-     "url": "https://roundtable.io/sports/nba/warriors/news/steph-curry-s-status-revealed-in-warriors-vs-rockets-injury-report",
-     "source": "roundtable.io"
+     "title": "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form",
+     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-17-and-18-dont-duck-donald-return-to-form-281226-194.html",
+     "source": "Betfair"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 1444
+  },
+  {
+   "title": "icc tournaments in 2027",
+   "traffic": 500,
+   "startedAt": 1798713000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWewHPiM76YHqIuzOGT_tYdCcThQ1JhJLPzaRrFzgeAP8U-D1Enuk2kf3TB4",
+   "news": [
+    {
+     "title": "Indian sport in 2027: From cricket World Cup to Neeraj Chopra’s comeback, what to watch",
+     "url": "https://indianexpress.com/article/explained/explained-sports/indian-sports-2027-odi-world-cup-gambhir-neeraj-chopra-olympics-11027471/",
+     "source": "The Indian Express"
+    },
+    {
+     "title": "Men's ODI World Cup To WTC Final: Full List Of ICC Events In 2027",
+     "url": "https://www.news18.com/cricket/mens-odi-world-cup-to-wtc-final-full-list-of-icc-events-in-2027-year-ws-l-10490485.html",
+     "source": "News18"
+    },
+    {
+     "title": "India's big 2027: World Cups, Olympic dreams and more",
+     "url": "https://www.rediff.com/cricket/report/indias-big-2027-world-cups-olympic-dreams-and-more/20261231.htm",
+     "source": "Rediff.com"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 951
+  },
+  {
+   "title": "બીબીસી",
+   "traffic": 500,
+   "startedAt": 1798711200000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqzhfV46pCHF7UK39s9DHSTyjCnzIHCKFTvJjTqGz_WT2V69UJgSeTRi6eTXE",
+   "news": [
+    {
+     "title": "તિબેટી બૌદ્ધોના આધ્યાત્મિક ગુરુ દલાઈ લામાએ 2023માં જાહેરમાં આ બાળકને બોગ્દ પરંપરાના 'નવા અવતાર' તરીકે માન્યતા આપી હતી. આ પછી વિવાદ કેમ થયો છે? - લિંક કૉમેન્ટમાં",
+     "url": "https://www.facebook.com/BBCnewsGujarati/posts/%E0%AA%A4%E0%AA%BF%E0%AA%AC%E0%AB%87%E0%AA%9F%E0%AB%80-%E0%AA%AC%E0%AB%8C%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AB%8B%E0%AA%A8%E0%AA%BE-%E0%AA%86%E0%AA%A7%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%AE%E0%AA%BF%E0%AA%95-%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81-%E0%AA%A6%E0%AA%B2%E0%AA%BE%E0%AA%88-%E0%AA%B2%E0%AA%BE%E0%AA%AE%E0%AA%BE%E0%AA%8F-2023%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%9C%E0%AA%BE%E0%AA%B9%E0%AB%87%E0%AA%B0%E0%AA%AE%E0%AA%BE%E0%AA%82-%E0%AA%86-%E0%AA%AC%E0%AA%BE%E0%AA%B3%E0%AA%95%E0%AA%A8%E0%AB%87-%E0%AA%AC%E0%AB%8B%E0%AA%97%E0%AB%8D%E0%AA%A6-%E0%AA%AA%E0%AA%B0%E0%AA%82%E0%AA%AA%E0%AA%B0/1621749359999441/",
+     "source": "Facebook"
+    },
+    {
+     "title": "11 વર્ષનો છોકરો મોંગોલિયાનો સર્વોચ્ચ બૌદ્ધ ધર્મગુરુ બનતાં ચીન કેમ ભડક્યું?",
+     "url": "https://www.bbc.com/gujarati/articles/cr933n3d55p0o",
+     "source": "BBC"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 487
+  },
+  {
+   "title": "પોલીસ",
+   "traffic": 200,
+   "startedAt": 1798713600000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_8MVHxSNUmbxpKUHtq9Dy3uO_GmVgBf65HdPwNyJBVAj1NLAWdB3l15A9go4",
+   "news": [
+    {
+     "title": "31 ડિસેમ્બરને લઈ પાદરા પોલીસે વાહન ચેકિંગ કર્યું: અલગ-અલગ પોઇન્ટ પર તપાસ; નશામાં વાહન ચલાવતા લોકો ઝડપાયા",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/vadodara/padra/news/padra-police-drunk-driving-check-new-year-eve-2026-140152896.html",
+     "source": "Divya Bhaskar"
+    },
+    {
+     "title": "ધોરાજીમાં 31 ડિસેમ્બર પહેલાં વાહન ચેકિંગ શરૂ: શહેરના પ્રવેશદ્વારે પોલીસ ટુ-વ્હીલર અને ફોર-વ્હીલરની તપાસ કરી",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/rajkot/dhoraji/news/dhoraji-police-vehicle-checking-new-year-celebration-security-140152557.html",
+     "source": "Divya Bhaskar"
+    },
+    {
+     "title": "Surendranagar Police Destroy Liquor Worth ₹7.84 Crore",
+     "url": "https://sandesh.com/gujarat/maru-saher-maru-gaam/news/surendranagar/police-destroy-liquor-worth-7-crore",
+     "source": "Sandesh"
     }
    ],
    "status": "new",
@@ -83,170 +130,134 @@
    "perHour": 400
   },
   {
-   "title": "ಸುದೀಪ್",
+   "title": "उमर अब्दुल्ला",
    "traffic": 200,
-   "startedAt": 1798683600000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUPMVJ7fwQiJgNwvtKqCeF8RH8i0LmYF9w4JUrw-5m22kp_ub_i2MwORscKCk",
+   "startedAt": 1798713000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSObPL5ZBwU_ffV6juHK33opLi86ebkt_Aua2cpBIIBgenqE2kw18SSya2SCtg",
    "news": [
     {
-     "title": "ತಾಂಡವ್‌ ರಾಮ್‌ಗೆ ಸುದೀಪ್‌ ಗಿಫ್ಟ್‌ : ವ್ಯಕ್ತಿತ್ವ ಮೆಚ್ಚಿ ಬಿಗ್‌ ಬಾಸ್‌ ವೇದಿಕೆ ಹಿಂದೆ ಬೆಲೆ ಬಾಳುವ ಬಟ್ಟೆ ಕೊಟ್ಟ ಕಿಚ್ಚ",
-     "url": "https://vijaykarnataka.com/tv/bigg-boss-kannada/a-gift-from-kichcha-sudeep-to-bigg-boss-tandav-ram/articleshow/137097920.cms",
-     "source": "Vijay Karnataka"
-    },
-    {
-     "title": "Sudeep Bigg Boss gifts: ಬಿಗ್‌ಬಾಸ್ ವೇದಿಕೆಯಲ್ಲಿ ಸುದೀಪ್ ಅವರಿಂದ ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸಿದ ಸ್ಪರ್ಧಿಗಳಿವರು",
-     "url": "https://www.prajavani.net/entertainment/tv/kiccha-sudeep-bigg-boss-contestants-gifts-list-4493926",
-     "source": "Prajavani"
-    },
-    {
-     "title": "Thandav Ram: ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವ ನನಗೆ ತುಂಬಾ ಇಷ್ಟ ಆಯ್ತು: ಸ್ಪರ್ಧಿ ಕುರಿತು ಸುದೀಪ್ ಮೆಚ್ಚುಗೆ",
-     "url": "https://www.prajavani.net/entertainment/tv/kiccha-sudeep-gift-to-thandav-ram-bigg-boss-kannada-4493706",
-     "source": "Prajavani"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "मध्य रेल्वे",
-   "traffic": 100,
-   "startedAt": 1798684200000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "बोर्ड परीक्षा",
-   "traffic": 100,
-   "startedAt": 1798684200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-FeKBuVmZeWauKrehHtXvIETAfMhzRSjPnUIs1i3EWLEsQShSX_reOlt57fo",
-   "news": [
-    {
-     "title": "परीक्षा तनाव नहीं, उत्सव है: आत्मविश्वास से गढ़ें सफलता की इबारत: डॉ. रघुवीर",
-     "url": "https://www.bhaskar.com/g/local/mp/sagar/news/exams-are-not-stress-they-are-celebrations-write-your-story-of-success-with-confidence-dr-raghuveer-dbp-140141132.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "बोर्ड परीक्षा में सफलता चाहें तो एक आदर्श अध्ययन योजना बनाएं... समय का सही प्रबंधन देगा सक्सेस",
-     "url": "https://www.jagran.com/uttar-pradesh/meerut-city-meerut-expert-tips-for-board-exam-success-study-plan-40486430.html",
-     "source": "Jagran"
-    },
-    {
-     "title": "Mirzapur News: अंकों के दबाव में न आएं, आत्मविश्वास से परीक्षा की तैयारी करें",
-     "url": "https://www.amarujala.com/uttar-pradesh/mirzapur/do-not-be-pressured-by-marks-prepare-for-the-exam-with-self-confidence-mirzapur-news-c-192-1-svns1034-167684-2026-12-31",
-     "source": "Amar Ujala"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "പോലീസ്",
-   "traffic": 100,
-   "startedAt": 1798684200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ-5h7TAO9cVjdKlbTidBhvwZffSDilYUzpR4YVpnAalpODXLG5SpL3_ZuK9c",
-   "news": [
-    {
-     "title": "പോലീസ് ചമഞ്ഞ് ലോഡ്ജിൽ അതിക്രമിച്ചുകയറി കവർച്ച; അഞ്ചുപേർ അറസ്റ്റിൽ | പോലീസ് ചമഞ്ഞ് ലോഡ്ജിൽ കവർച്ച; ശ്രീകാര്യത്ത് അഞ്ച് പേർ പിടിയിൽ",
-     "url": "https://www.mathrubhumi.com/thiruvananthapuram/news/five-arrested-for-robbing-lodge-impersonating-police-sreekaryam-local1ggyo1bn",
-     "source": "Mathrubhumi"
-    },
-    {
-     "title": "പോലീസ് ഉദ്യോഗസ്ഥര്‍ ചമഞ്ഞ് പണം തട്ടി; അഞ്ചുപേര്‍ പിടിയില്‍",
-     "url": "https://www.sirajlive.com/five-arrested-for-extorting-money-posing-as-police-officers-in-thumba-thiruvananthapuram.html",
-     "source": "Siraj Daily"
-    },
-    {
-     "title": "ഭീഷണിപ്പെടുത്തി 44,000 രൂപ കവർച്ച; അഞ്ചുപേർ അറസ്റ്റിൽ",
-     "url": "https://www.keralakaumudi.com/case-diary/kerala/arrest-1842809",
-     "source": "Kerala Kaumudi"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 200
-  },
-  {
-   "title": "चीता",
-   "traffic": 100,
-   "startedAt": 1798684200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQULyiYWAb0fPseT-YxhiZNGuB_yvmZcDyMyabcvdy2A2F63mUeCOrpbw4kA0",
-   "news": [
-    {
-     "title": "भारत में चीतों की आबादी 63 हुई, 2026 में रिकॉर्ड 36 शावकों का जन्म; एशिया में ईरान को पीछे छोड़ा",
-     "url": "https://www.aajtak.in/madhya-pradesh/story/india-cheetah-population-63-record-36-cubs-born-2026-lcln-dskc-2735212-2026-12-30",
+     "title": "'गुरेज में सड़क पर 8 फीट बर्फ, पहाड़ पर चढ़ा तब आया मोबाइल में नेटवर्क', JK में एवलांच पर ताजा अपडेट",
+     "url": "https://www.aajtak.in/india/jammu-kashmir/story/gurez-avalanche-news-massive-snow-strom-communication-cut-off-ntcppl-dskc-2735589-2026-12-31",
      "source": "AajTak"
     },
     {
-     "title": "मध्य प्रदेश में पांच महीने में 35 बाघों की मौत, संसद में सामने आया चौंकाने वाला आंकड़ा",
-     "url": "https://www.indiatv.in/india/national/madhya-pradesh-35-tigers-death-five-months-rajya-sabha-2026-12-29-1262111",
+     "title": "बांदीपोरा में भीषण हिमस्खलन, गांव ही बर्फ के नीचे दबा, सेना का बेस कैंप भी आया चपेट में, 60 से ज्यादा के मर",
+     "url": "https://www.indiatv.in/jammu-and-kashmir/massive-avalanche-in-bandipora-gg-sheikh-village-buried-under-snow-cm-abdullah-taking-situation-2026-12-31-1262485",
      "source": "India TV Hindi"
     },
     {
-     "title": "परियोजना चीता और रामसर स्थलों का विस्तार 2026 की प्रमुख उपलब्धियों में शामिल : पर्यावरण मंत्रालय",
-     "url": "https://hindi.theprint.in/india/project-cheetah-and-expansion-of-ramsar-sites-among-major-achievements-of-2026-environment-ministry/1114398/",
+     "title": "LIVE: कश्मीर में अब तक का सबसे बड़ा एवलांच, 65 से ज्यादा लोगों की मौत",
+     "url": "https://www.jagran.com/jammu-and-kashmir/srinagar-avalanche-hits-gund-gulshaik-village-at-tulail-valley-at-gurez-in-bandipora-more-than-60-people-feared-dead-many-missing-check-updates-lb-30000901.html",
+     "source": "Jagran"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 380
+  },
+  {
+   "title": "কোচ",
+   "traffic": 200,
+   "startedAt": 1798713000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1lbtFmxXcrzAFmb3BHk0B43CQarN3IsXMYI7rSlTpAbu7ELrpeyQnmrmat7o",
+   "news": [
+    {
+     "title": "ভারতে ঘূর্ণি উইকেট অপেক্ষা করছে, শুভমনদের সামলাতে অনিশ্চিত দুই ক্রিকেটারকে দলে চান অস্ট্রেলিয়ার কোচ",
+     "url": "https://www.anandabazar.com/sports/cricket/australia-coach-andrew-mcdonald-wants-steve-smith-to-play-in-india-dgtl/cid/1736667",
+     "source": "Anandabazar Patrika"
+    },
+    {
+     "title": "অবসর নয়, ভারত সফরে আসুন স্টিভ স্মিথ! বর্ডার-গাভাসকর ট্রফির আগে অনুরোধ অজি কোচের",
+     "url": "https://www.thewall.in/cricket/andrew-mcdonald-urges-steve-smith-india-tour-border-gavaskar-trophy-ajit-agarkar/tid/213198",
+     "source": "TheWall"
+    },
+    {
+     "title": "সিডনি টেস্টের পরই কি অবসর? ভারত সফরে আসবেন না অজি তারকা? স্টিভ স্মিথকে নিয়ে জল্পনা তুঙ্গে",
+     "url": "https://www.aajkaal.in/sports/australian-star-steve-smith-to-retire-before-border-gavaskar-trophy-2027-525653",
+     "source": "Aajkaal"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 380
+  },
+  {
+   "title": "मुद्रा",
+   "traffic": 200,
+   "startedAt": 1798711800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTasUF5KaupGqlvC-FxaiPqFnqpPBoHPndUCFCsvDSXNz0u9CacCrt67N5LEu0",
+   "news": [
+    {
+     "title": "रुपया एक महीने के निचले स्तर पर फिसला, डॉलर की मजबूत मांग से दबाव",
+     "url": "https://hi.investing.com/analysis/article-29453",
+     "source": "Investing.com भारत"
+    },
+    {
+     "title": "रुपया शुरुआती कारोबार में दो पैसे टूटकर 93.65 प्रति डॉलर पर",
+     "url": "https://hindi.theprint.in/india/economy/rupee-falls-2-paise-to-93-65-per-dollar-in-early-trade-2/1113288/",
      "source": "ThePrint Hindi"
+    },
+    {
+     "title": "एक महीने से ज़्यादा समय में सबसे कमज़ोर लेवल पर पहुंचा रुपया | पिछले 9 ट्रेडिंग सेशन में रुपया लगभग 2% गिरा | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%8F%E0%A4%95-%E0%A4%AE%E0%A4%B9-%E0%A4%A8--%E0%A4%B8--%E0%A4%9C--%E0%A4%AF-%E0%A4%A6--%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%AE---%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%95%E0%A4%AE%E0%A4%9C--%E0%A4%B0-%E0%A4%B2-%E0%A4%B5%E0%A4%B2-%E0%A4%AA%E0%A4%B0-%E0%A4%AA%E0%A4%B9--%E0%A4%9A--%E0%A4%B0-%E0%A4%AA%E0%A4%AF--1798532932306",
+     "source": "Inshorts"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 233
   },
   {
-   "title": "bulls vs celtics",
-   "traffic": 100,
-   "startedAt": 1798683600000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSvUKWfoisf_OmqO3M__DES-M2pGtXJnLCe3czr-7eYTRwDqRS1C8gB8JBMFA",
+   "title": "kiribati time",
+   "traffic": 200,
+   "startedAt": 1798711800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAPcIh_MgZwMUQs7rkodkcW7a7IXbx4mIURKBEFlcxQB3lKnZDuIzRX0vjPzc",
    "news": [
     {
-     "title": "Celtics vs. Bulls Most Popular Bets & Player Props: Preview & Injury Report",
-     "url": "https://news.bet365.com/en-us/article/celtics-vs-bulls-most-popular-bets-player-props-preview-injury-report/2026123021055806176",
-     "source": "bet365"
+     "title": "26 घंटे तक चलता है नए साल का स्वागत! कहीं सबसे पहले तो कहीं सबसे आखिर में मनता है जश्न",
+     "url": "https://www.aajtak.in/trending/story/first-country-to-celebrate-new-year-kiribati-time-zone-rttw-dskc-2735335-2026-12-31",
+     "source": "AajTak"
     },
     {
-     "title": "【NBA LIVE】++ Celtics vs Bulls: Live Basketball Coverage and Latest Scores",
-     "url": "https://steady.page/en/live-sports-tv/posts/12b056b2-6213-40e4-ac05-a7f666107049",
-     "source": "Steady"
+     "title": "दुनिया में कौनसे देश सबसे पहले और कौनसे देश सबसे आखिर में मनाते हैं नया साल? | अमेरिकी समोआ सबसे आखिर में नया साल मनाने वाला दूसरा देश | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%A6-%E0%A4%A8-%E0%A4%AF--%E0%A4%AE---%E0%A4%95-%E0%A4%A8%E0%A4%B8--%E0%A4%A6-%E0%A4%B6-%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%AA%E0%A4%B9%E0%A4%B2--%E0%A4%94%E0%A4%B0-%E0%A4%95-%E0%A4%A8%E0%A4%B8--%E0%A4%A6-%E0%A4%B6-%E0%A4%B8%E0%A4%AC%E0%A4%B8--%E0%A4%86%E0%A4%96-%E0%A4%B0-%E0%A4%AE---%E0%A4%AE%E0%A4%A8-%E0%A4%A4--%E0%A4%B9---%E0%A4%A8%E0%A4%AF--%E0%A4%B8-%E0%A4%B2--1798680600678",
+     "source": "Inshorts"
     },
     {
-     "title": "Chicago Bulls vs. Boston Celtics - 1st Quarter Highlights",
-     "url": "https://www.nba.com/watch/video/chicago-bulls-vs-boston-celtics-1st-quarter-highlights-2?plsrc=nba&collection=paul-george",
-     "source": "NBA.com"
+     "title": "New Year 2027: दुनिया का वह अनोखा देश, जहां सबसे पहले मनाया जाता है नया साल, भारत से 8 घंटे आगे है यह जगह",
+     "url": "https://www.jagranjosh.com/general-knowledge/which-country-first-celebrates-the-new-year-in-the-world-check-name-and-reasons-1820015431-2",
+     "source": "Jagran Josh"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 233
   },
   {
-   "title": "കെ. മുരളീധരന്",
-   "traffic": 100,
-   "startedAt": 1798683600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4e4ouXUYqUGobcIEXdZ1lqtk6vizrtyRIU0NDT7j634ChBbR0x6tI1u59Bgc",
+   "title": "haryana governor",
+   "traffic": 200,
+   "startedAt": 1798711800000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFK1C0-KSxKJt9S1RxPJL1IOGVJOmnSr4Dod6SXfUnVctkFjODxwkQoK9vyPo",
    "news": [
     {
-     "title": "‘നിയമനം ക്രമപ്രകാരമല്ല, അച്ചടക്ക നടപടി സ്വീകരിക്കും’: ആരോഗ്യമന്ത്രി ഇടപെട്ടു, ടി.വി.പ്രശാന്തിന്റെ നിയമനം റദ്ദാക്കി",
-     "url": "https://www.manoramaonline.com/news/latest-news/2026/12/30/tv-prasanth-kannur-medical-college-appointment-order-cancelled.html",
-     "source": "Manorama Online"
+     "title": "Gulab Chand Kataria appointed to discharge duties as Haryana Governor",
+     "url": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+     "source": "The Hindu"
     },
     {
-     "title": "മരിച്ച നിലയിൽ കണ്ടെത്തിയ എഡിഎം നവീൻ ബാബു കൈക്കൂലി വാങ്ങിയെന്നാരോപിച്ചയാൾക്ക് പരിയാരത്ത് സ്ഥിരജോലി",
-     "url": "https://malayalam.news18.com/news/kerala/prasanthan-who-accused-adm-naveen-babu-of-bribery-gets-permanent-job-at-pariyaram-mm-799976.html",
-     "source": "News18 Malayalam"
+     "title": "Haryana Governor Prof Ashim Kumar Ghosh ceases to hold office: Rashtrapati Bhavan",
+     "url": "https://theprint.in/india/haryana-governor-prof-ashim-kumar-ghosh-ceases-to-hold-office-rashtrapati-bhavan/3140961/",
+     "source": "ThePrint"
     },
     {
-     "title": "'സർക്കാരിന്‍റെ പ്രതിച്ഛായ മോശമാക്കാൻ ശ്രമം, പ്രശാന്തിനെ പിരിച്ചുവിടണം': ടി.ഒ. മോഹനൻ",
-     "url": "https://www.deepika.com/kerala/tv-prasanth/to-mohanan/attempt-to-tarnish-the-governments-image-prashanth-must-be-dismissed-t-o-mohanan-236239",
-     "source": "Deepika.com"
+     "title": "Punjab guv Gulab Chand Kataria takes additional charge as Haryana guv",
+     "url": "https://www.rediff.com/news/commentary/2026/dec/31/punjab-guv-gulab-chand-kataria-takes-additional-charge-as-haryana-guv/b93f6f1ddd983e518dd7ee05b5809eeb",
+     "source": "Rediff.com"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 233
   }
  ]
 }
