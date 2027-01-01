@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "adelaide strikers vs melbourne stars": {
-   "traffic": 20000,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "bts": {
-   "traffic": 500,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "happy new year wish for wife": {
-   "traffic": 200,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "aaj tak live": {
-   "traffic": 200,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "aqi": {
-   "traffic": 200,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "family": {
-   "traffic": 100,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741800000,
-   "status": "new",
-   "from": null
-  },
-  "date today": {
-   "traffic": 1000,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741200000,
-   "status": "new",
-   "from": null
-  },
-  "today": {
-   "traffic": 2000,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741200000,
-   "status": "new",
-   "from": null
-  },
-  "time countdown": {
-   "traffic": 500,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741200000,
-   "status": "new",
-   "from": null
-  },
-  "times": {
-   "traffic": 500,
-   "lastSeen": 1798742994192,
-   "grewAt": 1798741200000,
-   "status": "new",
-   "from": null
-  },
   "पेंशन": {
    "traffic": 200,
    "lastSeen": 1798764120176,
@@ -278,6 +208,76 @@
    "traffic": 200,
    "lastSeen": 1798824512829,
    "grewAt": 1798822200000,
+   "status": "new",
+   "from": null
+  },
+  "महंगाई भत्ता": {
+   "traffic": 500,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798845600000,
+   "status": "new",
+   "from": null
+  },
+  "women's super smash": {
+   "traffic": 200,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798845600000,
+   "status": "new",
+   "from": null
+  },
+  "छत्तीसगढ़": {
+   "traffic": 200,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798845600000,
+   "status": "new",
+   "from": null
+  },
+  "iran": {
+   "traffic": 500,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798842000000,
+   "status": "new",
+   "from": null
+  },
+  "wizards vs spurs": {
+   "traffic": 200,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798842000000,
+   "status": "new",
+   "from": null
+  },
+  "scout op kashvi breakup": {
+   "traffic": 2000,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798840800000,
+   "status": "new",
+   "from": null
+  },
+  "akshay kumar": {
+   "traffic": 100,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798837200000,
+   "status": "new",
+   "from": null
+  },
+  "robinio vaz hull city": {
+   "traffic": 200,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798835400000,
+   "status": "new",
+   "from": null
+  },
+  "indian cricket team": {
+   "traffic": 500,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798834800000,
+   "status": "new",
+   "from": null
+  },
+  "taylor swift": {
+   "traffic": 100,
+   "lastSeen": 1798846987785,
+   "grewAt": 1798834200000,
    "status": "new",
    "from": null
   }
