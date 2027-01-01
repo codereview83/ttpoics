@@ -1,211 +1,81 @@
 {
- "updatedAt": 1798742994192,
+ "updatedAt": 1798764120176,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "adelaide strikers vs melbourne stars",
-   "traffic": 20000,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYUekEcdueS2onqupwoZEXMpipx8VD8xj9Z-Fuydinn9rFLs5I32HrGx0btW0",
+   "title": "റിപ്പോര്ട്ടര്",
+   "traffic": 500,
+   "startedAt": 1798762800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5HEKlerOBKcm7AES_jzqe5OnrlDkjG2u0DCPwiVsnaVozeGsP-51DMokmi8g",
    "news": [
     {
-     "title": "Stokes, Rauf propel Strikers to the top with big win over Stars",
-     "url": "https://www.cricbuzz.com/cricket-news/141485/ben-stokes-haris-rauf-propel-adelaide-strikers-to-the-top-with-big-win-over-melbourne-stars",
-     "source": "Cricbuzz"
+     "title": "റിപ്പോർട്ടർ ചാനലിന്റെ സംപ്രേഷണ അനുമതി റദ്ദാക്കി | Reporter TV | Government of India",
+     "url": "https://www.manoramaonline.com/news/latest-news/2026/12/31/reporter-tv-license-cancelled-by-government-of-india.html",
+     "source": "Manorama Online"
     },
     {
-     "title": "Ball by Ball Commentary & Live Score - AS vs MS, 18th Match",
-     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/ball-by-ball-commentary",
-     "source": "Cricinfo"
+     "title": "കേന്ദ്രസർക്കാരിൻ്റെ പ്രതികാര നടപടി; റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേഷണാനുമതി നിഷേധിച്ചു",
+     "url": "https://www.reporterlive.com/topnews/kerala/2026/12/31/reporter-tv-broadcasting-permission-denied-by-central-government-india",
+     "source": "Reporter Tv"
     },
     {
-     "title": "Match Predictions: Big Bash League 2026-27 - 18th Match - Adelaide Strikers vs Melbourne Stars - December 31st",
-     "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-18th-match-adelaide-strikers-vs-melbourne-stars-december-31st/115021.htm",
-     "source": "Cricket World"
+     "title": "'ഈ പൂട്ടിന്റെ മേലേ നീ പൂട്ടിട്ട് പൂട്ടിയാല്‍.. നിന്നെ ഞാന്‍ പൂട്ടും...ഒടുക്കത്തെ പൂട്ട്'; പുതുവത്സര സമ്മാനമെന്ന് സാബു എം ജേക്കബ്",
+     "url": "https://www.samakalikamalayalam.com/news/kerala/this-victory-in-the-legal-battle-against-reporter-tv-is-a-new-year-gift-to-the-people-of-kerala-sabu-m-jacob",
+     "source": "Samakalika Malayalam"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 40000
+   "perHour": 1000
   },
   {
-   "title": "today",
-   "traffic": 2000,
-   "startedAt": 1798741200000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaG_Z7_DO9pVMiJZHbgL5vRrekz5Rn4qCK-ujrU21SDVoW9UL06dmoEXD_Mnw",
-   "news": [
-    {
-     "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
-     "url": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "Rural families in drought-hit Mandya taluks to get up to 175 days of employment",
-     "url": "https://www.thehindu.com/news/national/karnataka/rural-families-in-drought-hit-mandya-taluks-to-get-up-to-175-days-of-work/article71877037.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "March Deadline To Generate Employment Under VB-G Ram G Scheme",
-     "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/march-deadline-to-generate-employment-under-vb-g-ram-g-scheme-2018773",
-     "source": "Deccan Chronicle"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 4000
-  },
-  {
-   "title": "date today",
+   "title": "व्हाट्सएप",
    "traffic": 1000,
-   "startedAt": 1798741200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbshIvs7pY3OQQ7Djj0n3zN_xK_MvW_eGQ2UZdJNzRUiSj0lKe0hdWtXzAPq4",
+   "startedAt": 1798759200000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_kn9gHycIjL6LdfAz6a4Y0S8DnC3xwQ-U6CRFbmhxhfSCUjhb8lT0J2JGmY",
    "news": [
     {
-     "title": "GST Annual Return Extension Update: Taxpayers Hope for Deadline Relief",
-     "url": "https://www.caclubindia.com/articles/gst-annual-return-extension-update-taxpayers-hope-for-deadline-relief--57015.asp",
-     "source": "CAclubindia"
+     "title": "1 जनवरी, 2027 से बदलेंगे ये नियम, ऑनलाइन शॉपिंग से लेकर व्हाट्सऐप तक पड़ेगा असर",
+     "url": "https://www.bbc.com/hindi/articles/c6d77egp481qo",
+     "source": "BBC"
     },
     {
-     "title": "GST annual return deadline today: Will government extend GSTR-9, GSTR-9C filing date? What businesses should know",
-     "url": "https://www.livemint.com/money/personal-finance/gst-annual-return-deadline-today-will-government-extend-gstr-9-gstr-9c-filing-date-what-businesses-should-know-11798721353249.html",
-     "source": "Livemint"
-    },
-    {
-     "title": "GSTR-9 & GSTR-9C for FY 2025-26: Last-Minute Filing Checklist Before 31 December 2026",
-     "url": "https://taxguru.in/goods-and-service-tax/gstr-9-gstr-9c-fy-2025-26-minute-filing-checklist-31-december-2026.html",
-     "source": "TaxGuru"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 2000
-  },
-  {
-   "title": "bts",
-   "traffic": 500,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAbTfMXhBOf0nxVH1lvnjGmxWIofNkTqzVI9qqXRWI3R219E0UBYSOP3lEFSA",
-   "news": [
-    {
-     "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’ | Bollywood",
-     "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
-     "source": "Hindustan Times"
-    },
-    {
-     "title": "The Making Of The Monster Glimpse | Salman Khan | Nayanthara | Vamshi Paidipally | Dil Raju",
-     "url": "https://www.bollywoodhungama.com/videos/making-of-movies/the-making-of-the-monster-glimpse-salman-khan-nayanthara-vamshi-paidipally-dil-raju/",
-     "source": "Bollywood Hungama"
-    },
-    {
-     "title": "Salman Khan Films drops BTS video of Monster teaser, actor performs action stunts involving live fire:...",
-     "url": "https://www.moneycontrol.com/entertainment/salman-khan-films-drops-bts-video-of-monster-teaser-actor-performs-action-stunts-involving-live-fire-watch-article-14114557.html",
-     "source": "Moneycontrol.com"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "time countdown",
-   "traffic": 500,
-   "startedAt": 1798741200000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZmSiugXNVRmiFTcT7k9bCD5NokJ67w-tQeZb_wLc65044qzXrxkNuwjNBPZk",
-   "news": [
-    {
-     "title": "25 Years Later, The Lord of the Rings Officially Brings Back 5 Iconic Characters for a New Crossover",
-     "url": "https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/",
-     "source": "Collider"
-    },
-    {
-     "title": "Fortnite New Year’s 2027 Event countdown: Start time for all regions",
-     "url": "https://www.sportskeeda.com/fortnite/fortnite-new-year-s-2027-event-countdown-start-time-regions",
-     "source": "Sportskeeda"
-    },
-    {
-     "title": "Fortnite adds Sauron and The One Ring for New Year’s Eve: where to find him",
-     "url": "https://en.softonic.com/articles/fortnite-adds-sauron-and-the-one-ring-for-new-years-eve-where-to-find-him",
-     "source": "Softonic"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "times",
-   "traffic": 500,
-   "startedAt": 1798741200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSvGmxPMNL3ShcAjoWJ5nkNZV-NR2_cbzURnP-4SmYI0ihmUNcwn16HQl0YAo",
-   "news": [
-    {
-     "title": "As Americans Wait for Organs, Montefiore Strikes Deals With Foreign States",
-     "url": "https://lavocedinewyork.com/en/new-york/2026/12/30/as-americans-wait-for-organs-montefiore-struck-deals-with-foreign-states/",
-     "source": "La Voce di New York"
-    },
-    {
-     "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
-     "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Americans wait for organs as a hospital’s foreign deals draw scrutiny",
-     "url": "https://www.newsnationnow.com/health/organ-donation-foreign-patients-ways-and-means/",
-     "source": "NewsNation"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 1000
-  },
-  {
-   "title": "happy new year wish for wife",
-   "traffic": 200,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAb6AHgyWs_2c7kmzt0e3Or3Cy_mnW-oe5l4aSUACza4s09LCP3MTg09sbJDY",
-   "news": [
-    {
-     "title": "New Year 2027 Wishes: नवीन वर्षाच्या खास शुभेच्छा, मित्र अन् परिवाला द्या हटके मराठमोळ्या शुभेच्छा; पाहा एकापेक्षा एक सुंदर मेसेज",
-     "url": "https://www.loksatta.com/lifestyle/happy-new-year-2027-best-marathi-wishes-whatsapp-messages-hd-images-and-status-for-friends-and-family-sap-20-6356016/",
-     "source": "Loksatta"
-    },
-    {
-     "title": "New Year Wishes In Marathi : नवीन वर्षाच्या मराठमोळ्या शुभेच्छा..! नातेवाईकांना पाठवा या हटके शुभेच्छा, संदेश, मेसेज, नवीन वर्षाची सुरूवात करा या गोड Whatsapp, Instagram, Facebook स्टेटसने",
-     "url": "https://maharashtratimes.com/lifestyle-news/relationships/happy-new-year-wishes-in-marathi-quotes-messages-images-status-thoughts-navin-varshacha-shubhechcha-for-whatsapp-instagram-facebook/articleshow/137196328.cms",
-     "source": "Maharashtra Times"
-    },
-    {
-     "title": "New Year Wishes : शुभ नववर्ष ! नववर्षाच्या पहिल्या दिवशी मित्र-परिवाराला शेअर करा हे हृदयस्पर्शी संदेश",
-     "url": "https://agrowon.esakal.com/ampstories/web-stories/first-day-of-new-year-2027-special-messages-for-family-and-friends-aak11",
-     "source": "Agrowon - Agriculture News"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 400
-  },
-  {
-   "title": "aaj tak live",
-   "traffic": 200,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb4PP3cB6g0vGb0JvlWU0TXKoNnE8UxtwYBrqhgD6qAEnMaBq6e1hMIsuO01c",
-   "news": [
-    {
-     "title": "Werwulf India Ban: फिल्म में ऐसा क्या कि A सर्टिफिकेट के लायक भी नहीं, हुई भारत में बैन",
-     "url": "https://www.aajtak.in/entertainment/hollywood/story/werwulf-india-release-trouble-cbfc-refuses-certification-over-graphic-content-tmovg-dskc-2735724-2026-12-31",
+     "title": "Rule Change: 1 जनवरी से बदल जाएंगे टेक्नोलॉजी से जुड़े ये 6 नियम, WhatsApp-UPI पर भी असर!",
+     "url": "https://www.aajtak.in/technology/tech-news/story/technology-rules-changing-from-january-1-2027-prym-dskc-2735599-2026-12-31",
      "source": "AajTak"
     },
     {
-     "title": "वेरवूल्फ: क्या भारत में रिलीज होगी हॉलीवुड हॉरर फिल्म? नहीं मिला सर्टिफिकेशन; जानें क्या है वजह",
-     "url": "https://www.amarujala.com/entertainment/hollywood/hollywood-horror-film-werwulf-refused-certification-in-india-over-satanism-and-extreme-violence-2026-12-30",
+     "title": "New Banking Rules: बैंक में खाता है तो सावधान, 1 जनवरी से बदलेंगे ये 7 नियम, जरा सी चूक पड़ सकती है भारी",
+     "url": "https://navbharatlive.com/business/new-banking-rules-2027-rbi-digital-fraud-compensation-loan-recovery-tax-credit-card-aks03",
+     "source": "Navbharat Live"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 732
+  },
+  {
+   "title": "पेंशन",
+   "traffic": 200,
+   "startedAt": 1798762800000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLA32XRsKUV4XMZ8oSZgzELUNtQbW4F0Re4tjE32QbxSsMIfull-KeEg9iZK8",
+   "news": [
+    {
+     "title": "बहाल होगी ओल्ड पेंशन स्कीम? केंद्र सरकार ने संसद में स्पष्ट किया अपना स्टैंड",
+     "url": "https://www.aajtak.in/business/utility/story/central-government-rejects-ops-restoration-nps-fund-transfer-in-loksabha-cpim-mp-amra-ram-dpmx-smsr-2733816-2026-12-30",
+     "source": "AajTak"
+    },
+    {
+     "title": "लंबित मांगों पर छह को निर्णय न हुआ तो करेंगे कार्यबहिष्कार : शिक्षक संगठन",
+     "url": "https://www.amarujala.com/dehradun/teachers-union-will-boycott-work-if-no-decision-is-reached-on-pending-demands-by-the-6th-dehradun-news-c-5-drn1043-1144511-2027-01-01",
      "source": "Amar Ujala"
     },
     {
-     "title": "‘वेरवुल्फ’ को शैतानवाद और हिंसा के चलते प्रमाणन से इनकार",
-     "url": "https://www.hindi.awazthevoice.in/india-news/robert-eggers-werwulf-refused-certification-over-satanism-cannibalism-and-extreme-violence-sources-106571.html",
-     "source": "Awaz The Voice"
+     "title": "कानपुर में पुरानी पेंशन बहाली के लिए कर्मचारियों का प्रदर्शन: PM-CM को ज्ञापन भेजा, बोले- आठवें वेतन आयोग म...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/kanpur/news/kanpur-employees-teachers-protest-ops-demand-pm-cm-memorandum-140145664.html",
+     "source": "Dainik Bhaskar"
     }
    ],
    "status": "new",
@@ -213,56 +83,108 @@
    "perHour": 400
   },
   {
-   "title": "aqi",
+   "title": "எஸ். பி. வேலுமணி",
    "traffic": 200,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiZ0yJqnZLuv2plV2AQRXY7zzJWERIQXBLEziYGFz5Rem33sJUpTv0vjn7ww",
+   "startedAt": 1798761600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQci6n9RtZfo2Qv7Vgctc7pgVsbESJTEWNT_PE-74xNpKZYMwtWIktTZCF6KVE",
    "news": [
     {
-     "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data",
-     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece",
-     "source": "The Hindu"
+     "title": "பொதுச்செயலாளர் பதவியை இபிஎஸ் ராஜினாமா செய்ய எஸ்.பி.வேலுமணி வலியுறுத்தல்",
+     "url": "https://www.polimernews.com/justnownews/sp-velumani-criticizes-eps-aiadmk-general-council-12961089",
+     "source": "Polimer News"
     },
     {
-     "title": "Rain, wind improved Delhi’s air quality by 20% in Oct-Dec: CREA",
-     "url": "https://theprint.in/india/rain-wind-improved-delhis-air-quality-by-20-in-oct-dec-crea/3141289/",
-     "source": "ThePrint"
+     "title": "‘எடப்பாடி பழனிசாமி, பொதுச் செயலர் பதவியை ராஜிநாமா செய்ய வேண்டும்’ - எஸ்.பி. வேலுமணி",
+     "url": "https://www.dinamani.com/tamilnadu/2026/Dec/29/edappadi-palaniswami-should-take-responsibility-for-the-defeats-and-resign-sp-velumani",
+     "source": "DinaMani"
     },
     {
-     "title": "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years",
-     "url": "https://www.ndtv.com/india-news/delhi-breathes-a-little-easier-in-2026-records-second-best-aqi-in-11-years-12535589",
-     "source": "NDTV"
+     "title": "``அன்றே ஆட்சி கவிழ்ந்திருக்கும்; பொதுச் செயலாளர் பதவியை ராஜினாமா செய்யுங்கள்\" - வெடிக்கும் வேலுமணி",
+     "url": "https://www.vikatan.com/government-and-politics/sp-velumani-has-posted-an-aggressive-statement-against-edappadi-palaniswami",
+     "source": "Vikatan"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 400
+   "perHour": 286
   },
   {
-   "title": "family",
-   "traffic": 100,
-   "startedAt": 1798741800000,
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpxrVzSScCNYzV9shZ7lOeVEw6mxmcXF4TjBqvAPaI74iUT_JqxNSU7JCtKeQ",
+   "title": "ஜனவரி",
+   "traffic": 200,
+   "startedAt": 1798761600000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMWGIpYxd73Dc6dW7_uzI6bYKnb39eWrA9LVh2_7FbrffcQq6mNj_-btbG6E4",
    "news": [
     {
-     "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
-     "url": "https://people.com/katherine-schwarzenegger-shares-family-christmas-photos-with-parents-maria-shriver-arnold-12433033",
-     "source": "People.com"
+     "title": "பொங்கல் பரிசுத் தொகுப்புடன் ரூ.1,000: 2.26 கோடி அரிசி குடும்ப அட்டைதாரா்களுக்கு வழங்க உத்தரவு",
+     "url": "https://www.dinamani.com/tamilnadu/2026/Dec/30/tn-govt-announces-pongal-gift-amount",
+     "source": "DinaMani"
     },
     {
-     "title": "Joseph Baena Not In Photos From Schwarzenegger Christmas Celebration",
-     "url": "https://www.tmz.com/2026/12/31/joseph-baena-not-pictured-schwarzenegger-family-christmas-celebration/",
-     "source": "TMZ"
+     "title": "பொங்கல் பரிசாக ரூ.1,000 ரொக்கம்: முதல்வர் விஜய் அறிவிப்பு",
+     "url": "https://www.dinamalar.com/news/premium-news/pongal-gift-cm-vijay-announces-rs-1000-cash/4418136",
+     "source": "Dinamalar"
     },
     {
-     "title": "Arnold Schwarzenegger and ex-wife Maria Shriver reunite for family Christmas celebration",
-     "url": "https://ew.com/arnold-schwarzenegger-maria-shriver-reunite-for-family-christmas-photo-12433994",
-     "source": "Entertainment Weekly"
+     "title": "Pongal Parisu| CM Vijay| CM விஜய் அறிவிக்கும் `முதல்’ பொங்கல் பரிசு - எவ்வளவு தெரியுமா?",
+     "url": "https://www.thanthitv.com/news/breaking/cm-vijays-first-pongal-gift-announcement-how-much-will-it-be",
+     "source": "Thanthi TV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 200
+   "perHour": 286
+  },
+  {
+   "title": "ब्याज",
+   "traffic": 200,
+   "startedAt": 1798760400000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxPKTZ0Kw9blmdNa1bv2Ohkx52YdrTXINE9RDHaadhofI7bV8NrnAvZCsCVSY",
+   "news": [
+    {
+     "title": "नए साल पर स्मॉल सेविंग्स में निवेश करने वालों को झटका, सरकार ने ब्याज दरों में नहीं किया बदलाव | छोटी बचत योजनाओं की ब्याज दरों में आखिरी... | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%A8%E0%A4%8F-%E0%A4%B8-%E0%A4%B2-%E0%A4%AA%E0%A4%B0-%E0%A4%B8-%E0%A4%AE-%E0%A4%B2-%E0%A4%B8-%E0%A4%B5--%E0%A4%97-%E0%A4%B8-%E0%A4%AE---%E0%A4%A8-%E0%A4%B5-%E0%A4%B6-%E0%A4%95%E0%A4%B0%E0%A4%A8--%E0%A4%B5-%E0%A4%B2---%E0%A4%95--%E0%A4%9D%E0%A4%9F%E0%A4%95---%E0%A4%B8%E0%A4%B0%E0%A4%95-%E0%A4%B0-%E0%A4%A8--%E0%A4%AC-%E0%A4%AF-%E0%A4%9C-%E0%A4%A6%E0%A4%B0---%E0%A4%AE---%E0%A4%A8%E0%A4%B9---%E0%A4%95-%E0%A4%AF--%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%B5-1798733782779",
+     "source": "Inshorts"
+    },
+    {
+     "title": "सुकन्या में 8.2% और PPF पर 7.1% ब्याज मिलता रहेगा: स्मॉल सेविंग्स स्कीम्स की ब्याज दरों में 36 महीनों से बद...",
+     "url": "https://www.bhaskar.com/business/news/small-savings-schemes-interest-rates-ppf-sukanya-samriddhi-yojana-140157807.html",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "Kisan Vikas Patra: KVP निवेशकों को नए साल में भी 7.5% ब्याज, जानें कितने महीने में दोगुना होगा पैसा",
+     "url": "https://www.livemint.com/hindi/money/kisan-vikas-patra-interest-rate-january-march-2027-75-percent-unchanged-241798731549065.html",
+     "source": "Livemint"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 194
+  },
+  {
+   "title": "to",
+   "traffic": 100,
+   "startedAt": 1798758600000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR00IWJazMDdYje4x5ZIh3F4iRmYoKRrslPXbEEvgRJcKP8dASbrNHoWKXZgNI",
+   "news": [
+    {
+     "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price | CNN Business",
+     "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+     "source": "CNN"
+    },
+    {
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+     "source": "The New York Times"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 65
   }
  ]
 }
