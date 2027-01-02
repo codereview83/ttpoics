@@ -1,76 +1,6 @@
 {
  "geo": "IN",
  "topics": {
-  "jwala gutta": {
-   "traffic": 200,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798791000000,
-   "status": "new",
-   "from": null
-  },
-  "मिचेल स्टार्क": {
-   "traffic": 100,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798791000000,
-   "status": "new",
-   "from": null
-  },
-  "western sydney wanderers fc vs macarthur": {
-   "traffic": 200,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798790400000,
-   "status": "new",
-   "from": null
-  },
-  "hyundai": {
-   "traffic": 200,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798790400000,
-   "status": "new",
-   "from": null
-  },
-  "സൂര്യകുമാര് യാദവ്": {
-   "traffic": 100,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798790400000,
-   "status": "new",
-   "from": null
-  },
-  "lottery sambad": {
-   "traffic": 50000,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798789800000,
-   "status": "new",
-   "from": null
-  },
-  "hur vs hea": {
-   "traffic": 5000,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798789800000,
-   "status": "new",
-   "from": null
-  },
-  "bank of maharashtra": {
-   "traffic": 1000,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798789800000,
-   "status": "new",
-   "from": null
-  },
-  "మిచెల్ స్టార్క్": {
-   "traffic": 500,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798789800000,
-   "status": "new",
-   "from": null
-  },
-  "टैरो": {
-   "traffic": 500,
-   "lastSeen": 1798791966806,
-   "grewAt": 1798789800000,
-   "status": "new",
-   "from": null
-  },
   "burnley vs sheffield united": {
    "traffic": 200,
    "lastSeen": 1798824512829,
@@ -278,6 +208,76 @@
    "traffic": 1000,
    "lastSeen": 1798871190916,
    "grewAt": 1798866600000,
+   "status": "new",
+   "from": null
+  },
+  "arsenal vs ipswich town": {
+   "traffic": 2000,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798899000000,
+   "status": "new",
+   "from": null
+  },
+  "liverpool vs coventry": {
+   "traffic": 2000,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798899000000,
+   "status": "new",
+   "from": null
+  },
+  "brentford vs palace": {
+   "traffic": 200,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798899000000,
+   "status": "new",
+   "from": null
+  },
+  "torino vs venezia": {
+   "traffic": 200,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798899000000,
+   "status": "new",
+   "from": null
+  },
+  "nottm forest vs fulham": {
+   "traffic": 200,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798899000000,
+   "status": "new",
+   "from": null
+  },
+  "పెట్రోలియం": {
+   "traffic": 500,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798898400000,
+   "status": "new",
+   "from": null
+  },
+  "துபாய்": {
+   "traffic": 2000,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798898400000,
+   "status": "new",
+   "from": null
+  },
+  "घटना": {
+   "traffic": 200,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798898400000,
+   "status": "new",
+   "from": null
+  },
+  "बिहार": {
+   "traffic": 500,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798898400000,
+   "status": "new",
+   "from": null
+  },
+  "जनवरी": {
+   "traffic": 2000,
+   "lastSeen": 1798900356224,
+   "grewAt": 1798897800000,
    "status": "new",
    "from": null
   }

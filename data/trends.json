@@ -1,117 +1,185 @@
 {
- "updatedAt": 1798871190916,
+ "updatedAt": 1798900356224,
  "geo": "IN",
  "windowHours": 3,
  "checked": 10,
  "topics": [
   {
-   "title": "കലണ്ടര്",
-   "traffic": 500,
-   "startedAt": 1798869600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTscXR8fqwM2VoqbUWebWDv6GBtThp_5TdxtUryAS8pdnqOXVPvHOQJ_TDfu-U",
+   "title": "arsenal vs ipswich town",
+   "traffic": 2000,
+   "startedAt": 1798899000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWRJUiOMVAdBnhCLx9VJT17bWhE_SMxhwB4uZU-2gHCKO30cKr9LbNv1Ge7WE",
    "news": [
     {
-     "title": "‘ഇഎംഎസിന്റെ ജന്മദിനം കലണ്ടറിലില്ലേ? ഹിന്ദുക്കളുടെ വിശേഷദിനം ഉൾപ്പെടുത്തുന്നതിൽ CPM ഭ്രാന്തുപിടിക്കുന്നതെന്തിന്?’ | സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: നിലപാട് വ്യക്തമാക്കി ബിജ",
-     "url": "https://www.mathrubhumi.com/news/kerala/bjp-defends-ayodhya-pran-pratishtha-government-calendar-yewp7735",
-     "source": "Mathrubhumi"
+     "title": "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+     "source": "The Guardian"
     },
     {
-     "title": "പിശക് ആസൂത്രിതം, സർക്കാർ കലണ്ടർ പിൻവലിക്കണമെന്ന് കെ എം ഷാജി; 'ചന്ദ്രിക കലണ്ടർ സർക്കാർ കലണ്ടറിൽ നിന്നും കോപ്പി ചെയ്തതാകാം'",
-     "url": "https://www.asianetnews.com/kerala-news/error-in-government-calendar-deliberate-k-m-shaji-says-it-will-be-withdrawn-articleshow-aiph252",
-     "source": "Asianet News Malayalam"
+     "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+     "url": "https://www.espn.in/football/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+     "source": "ESPN India"
     },
     {
-     "title": "സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം- Kerala Chief Minister | Ayodhya",
-     "url": "https://www.manoramaonline.com/news/latest-news/2027/01/01/kerala-government-orders-probe-into-ayodhya-consecration-calendar-controversy.html",
-     "source": "Manorama Online"
+     "title": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta",
+     "url": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo",
+     "source": "BBC"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 1000
+   "perHour": 4000
   },
   {
-   "title": "बॉर्डर-गावस्कर ट्रॉफी",
-   "traffic": 1000,
-   "startedAt": 1798866600000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnRfgyMed18-UDPoGubxQWvgAizyfklsmhat7AnwEPj21N9t3_aRmLZBoiUms",
+   "title": "liverpool vs coventry",
+   "traffic": 2000,
+   "startedAt": 1798899000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_EsNAuw0insEa4asppTPgP8H4nwotqyjmNoG78ZefFwzYDgYZI7momRsZf1A",
    "news": [
     {
-     "title": "'AUS को हराने के लिए क्या लगेगा... याद है न', BGT से पहले टीम इंडिया को 'कोच' गावस्कर की 'क्लास', गंभीर कहां 'गायब'?",
-     "url": "https://www.aajtak.in/sports/cricket/story/team-india-bgt-preparation-sunil-gavaskar-coaching-class-gautam-gambhir-bmsp-dskc-2735497-2026-12-31",
-     "source": "AajTak"
+     "title": "Team news: Confirmed Liverpool line-up v Coventry City",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-coventry-city",
+     "source": "Liverpool FC"
     },
     {
-     "title": "बीजीटी टीम चयन से पहले तेज गेंदबाजी के आखिरी स्थान और रिजर्व बल्लेबाजों के चयन पर रहेगी नजर",
-     "url": "https://hindi.theprint.in/sports/the-final-pace-bowling-slot-and-reserve-batsmen-will-be-the-focus-of-selection-ahead-of-the-bgt-team-selection/1118402/",
-     "source": "ThePrint Hindi"
+     "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+     "url": "https://www.espn.in/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+     "source": "ESPN India"
     },
     {
-     "title": "भारत vs ऑस्ट्रेलिया: कंगारुओं पर 5-0 से जीत की कोशिश पड़ेगी भारी? इस पूर्व क्रिकेटर ने पिच को लेकर दी चेतावनी",
-     "url": "https://www.amarujala.com/cricket/india-vs-australia-aakash-chopra-warns-shubman-gill-s-team-against-5-0-whitewash-approach-2027-01-01",
-     "source": "Amar Ujala"
+     "title": "Liverpool vs Coventry LIVE! Premier League score updates, news, prediction and line-ups",
+     "url": "https://www.skysports.com/football/live-blog/13610894/liverpool-vs-coventry-live-premier-league-score-updates-news-prediction-and-line-ups",
+     "source": "Sky Sports"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 784
+   "perHour": 4000
   },
   {
-   "title": "ராசி பலன்",
-   "traffic": 500,
-   "startedAt": 1798867800000,
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv2oxAOoAkclQ3u85OAA-zc1Y0bNk_O-akWr1tXjy6vDRR1H8ju39TfW3bGAI",
+   "title": "துபாய்",
+   "traffic": 2000,
+   "startedAt": 1798898400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXZaTrwPdxl1ZrEbZGceVg6k1orTv4TrKwl35XTZ9iO8r91lsklEAxCClvwlY",
    "news": [
     {
-     "title": "மீனம் - இன்றைய ராசி பலன் (02.01.2027)",
-     "url": "https://www.dinamani.com/astrology/daily-predictions/2027/Jan/01/daily-predictions-4513",
-     "source": "DinaMani"
+     "title": "சென்னையில் இருந்து துபாய், குவைத், அபுதாபிக்கான விமானங்கள் ரத்து..!",
+     "url": "https://www.polimernews.com/indianews/flights-from-chennai-to-dubai-kuwait-and-abu-dhabi-cancelled-12979086",
+     "source": "Polimer News"
     },
     {
-     "title": "இன்றைய ராசிப்பலன் - 02.01.2027",
-     "url": "https://www.nakkheeran.in/360-news/today-rasi-palan-02012027-12977924",
-     "source": "Nakkheeran"
+     "title": "மேற்கு ஆசியாவில் மீண்டும் பதற்றம் அதிகரிப்பு; ஐக்கிய அரபு அமீரகத்தில் விமான சேவை தற்காலிக நிறுத்தம்",
+     "url": "https://www.dinamalar.com/news/world-tamil-news/tensions-rise-again-in-west-asia-flights-suspended-in-the-uae/4419857",
+     "source": "Dinamalar"
     },
     {
-     "title": "இன்றைய ராசிபலன் 02.01.2027 :பரிஜாத யோகம் 12 ராசிகளுக்கு கிடைக்கும் பலன்கள்",
-     "url": "https://tamil.samayam.com/astrology/daily-rasi-palan/today-horoscope-2-january-2027-the-effects-of-parijata-yoga-for-the-12-zodiac-signs/articleshow/137229541.cms",
-     "source": "Samayam Tamil"
+     "title": "விமான சேவைகள் ரத்து - போர் சூழலால் அடுத்தடுத்து வெளியாகும் அறிவிப்புகள்",
+     "url": "https://www.thanthitv.com/news/breaking/breaking-flight-services-cancelled-a-series-of-announcements-emerge-due-to-the-war-situation",
+     "source": "Thanthi TV"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 531
+   "perHour": 3681
   },
   {
-   "title": "केन्द्रीय अन्वेषण ब्यूरो",
-   "traffic": 500,
-   "startedAt": 1798867200000,
-   "picture": "",
-   "news": [],
-   "status": "new",
-   "from": null,
-   "perHour": 451
-  },
-  {
-   "title": "टेलीविजन चैनल",
-   "traffic": 200,
-   "startedAt": 1798870200000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXC2xDqZg5Pq-zrNX7bBLG8UfL3aApgeytF469poGJzXVK0IMyPgWWeflBSMw",
+   "title": "जनवरी",
+   "traffic": 2000,
+   "startedAt": 1798897800000,
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFGGdukN9lQKLVaCQNo3wsqYbPMhDg3gZqpsdBqvsqywCYqfGwT6joWoetCdg",
    "news": [
     {
-     "title": "सरकार ने बदले टीवी और रेडियो सेक्टर के नियम, अब एक ही फ्रेमवर्क में आएंगी कई ब्रॉडकास्टिंग सेवाएं",
-     "url": "https://www.indiatv.in/tech/tech-news/telecommunication-rules-2026-tv-radio-broadcasting-new-rules-2027-01-01-1262650",
+     "title": "3 जनवरी को नीच राशि में गोचर करेंगे चंद्रमा, मिथुन-धनु सहित 4 राशियों को रहना होगा संभलकर",
+     "url": "https://www.indiatv.in/religion/news-chandra-gochar-3-january-2027-mithun-dhanu-sahit-4-rashiyon-ko-rahna-hoga-sambhalkar-2027-01-01-1262679",
      "source": "India TV Hindi"
     },
     {
-     "title": "ब्रॉडकास्टिंग सेक्टर को केंद्र की बड़ी राहत: आवेदन से मंजूरी तक सब कुछ डिजिटल, कई सेवाओं के लिए अवधि दोगुनी",
-     "url": "https://www.amarujala.com/india-news/govt-notifies-simplified-regulatory-framework-to-enhance-ease-of-doing-business-in-tv-radio-broadcasting-se-2027-01-01",
+     "title": "Kal Ka Rashifal 3 January 2027: कल 5 राशियों को मिलेगी बड़ी खुशखबरी, करियर और कारोबार में बनेंगे तरक्की के योग, पढ़ें राशिफल",
+     "url": "https://www.aajtak.in/religion/rashiphal/story/kal-ka-rashifal-3-january-2027-horoscope-for-tomorrow-12-zodiac-signs-mesh-to-meen-rashi-prediction-tviss-dskc-2736967-2027-01-02",
+     "source": "AajTak"
+    },
+    {
+     "title": "साप्ताहिक राशिफल: 04 से 10 जनवरी तक इन राशियों को मिल सकती है बड़ी खुशखबरी, कुछ को रहना होगा सतर्क",
+     "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/weekly-horoscope-4-january-2027-to-10-january-2027-saptahik-rashifal-in-hindi-2027-01-01",
      "source": "Amar Ujala"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 2817
+  },
+  {
+   "title": "పెట్రోలియం",
+   "traffic": 500,
+   "startedAt": 1798898400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCzceiR9wkoG4Mz5D9esa3Oj1kblQlfKkuXDSIkK-5aEFFH9lCyJES_jSpptM",
+   "news": [
+    {
+     "title": "పెట్రోలియం ఉత్పత్తులకు ప్రత్యేక ఎక్స్ఛేంజీ",
+     "url": "https://www.eenadu.net/telugu-news/business/general/0199/127000712",
+     "source": "Eenadu"
     },
     {
-     "title": "सरकार ने दूरसंचार (टेलीविजन, रेडियो और संबंधित सेवाएं) नियम, 2026 अधिसूचित किए",
-     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358087",
-     "source": "pib.gov.in"
+     "title": "విమానయాన సంస్థలకు ఊరట",
+     "url": "https://www.eenadu.net/telugu-news/business/general/0199/127000716",
+     "source": "Eenadu"
+    },
+    {
+     "title": "లీటరుకు రూ.19.68 తగ్గిన ATF ధర.. స్థిరంగా LPG సిలిండర్ ధరలు.. నేటి రేట్లు ఇవే!",
+     "url": "https://telugu.samayam.com/business/petrol-price-diesel-price-today/atf-price-cut-by-rs-19-68-january-2027-lpg-petrol-diesel-rates-unchanged-check-list-here/articleshow/137219091.cms",
+     "source": "Samayam Telugu"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 920
+  },
+  {
+   "title": "बिहार",
+   "traffic": 500,
+   "startedAt": 1798898400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsQgx8w88E-QgF7Huj1QxqBO9PvrYo1KPGlkCjwq8Nk1qDvwezYnzZHM0Nz6k",
+   "news": [
+    {
+     "title": "ब‍िहार में 15 जनवरी तक कई रंग दिखाएगा मौसम: 8 को बारिश के आसार, जानें कब बढ़ेगी कनकनी और कब छाएगा घना कोहरा",
+     "url": "https://www.jagran.com/bihar/bhagalpur-bihar-weather-rain-expected-jan-8-fog-cold-till-jan-15-40488947.html",
+     "source": "Jagran"
+    },
+    {
+     "title": "ठंड-कोहरे के साथ नववर्ष का आगाज: 3 डिग्री तक गिरेगा तापमान, दिन में धूप निकलने के बाद भी राहत मिलने की उम्म...",
+     "url": "https://www.bhaskar.com/g/local/bihar/patna/news/new-year-begins-with-cold-and-foggy-weather-dbp-140159486.html",
+     "source": "Dainik Bhaskar"
+    },
+    {
+     "title": "Bihar Mausam: मुजफ्फरपुर समेत 19 जिलों में आज कोहरा, पछुआ हवा से बढ़ेगी कनकनी; 48 घंटे में तापमान गिरने के ...",
+     "url": "https://hindi.news18.com/news/bihar/patna-bihar-aaj-ka-mausam-2-january-cold-and-fog-alert-issued-in-19-districts-including-muzaffarpur-darbhanga-bihar-weather-local18-ws-l-11101230.html",
+     "source": "News18 Hindi"
+    }
+   ],
+   "status": "new",
+   "from": null,
+   "perHour": 920
+  },
+  {
+   "title": "brentford vs palace",
+   "traffic": 200,
+   "startedAt": 1798899000000,
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlu4n5IB-W7OKF5393fKWlMzYNHPl85AvSqP-vAFhUtUE1Jc-hG55LHbnd__E",
+   "news": [
+    {
+     "title": "Brentford vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwx22glmj04dt",
+     "source": "BBC"
+    },
+    {
+     "title": "Preview: Brentford vs Crystal Palace - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+     "source": "Sports Mole"
+    },
+    {
+     "title": "Frank targeting defensive improvements ahead of return to Brentford",
+     "url": "https://www.fotmob.com/news/p7b88dfgf6y718fx1vdewlt2w-frank-targeting-defensive-improvements-ahead-return-brentford",
+     "source": "FotMob"
     }
    ],
    "status": "new",
@@ -119,25 +187,25 @@
    "perHour": 400
   },
   {
-   "title": "விமானம்",
+   "title": "torino vs venezia",
    "traffic": 200,
-   "startedAt": 1798869600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzu51WTcA0gCU3K3GaH2iBOvOZPv0pJGmpb7PT1_MnvVN9xP2X0vfGEXvlNx0",
+   "startedAt": 1798899000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1Z_S0Uq4QDGg7afUOadTvl9oZOH7d6MUz8Yf1OVHDnErBtudmd-0qPFWktVM",
    "news": [
     {
-     "title": "துபை மீது வான்வழித் தாக்குதல்! இந்தியர் பலி; இருவர் காயம்!",
-     "url": "https://www.dinamani.com/world/2027/Jan/02/airstrike-on-dubai-indian-killed-two-injured",
-     "source": "DinaMani"
+     "title": "Torino-Venezia: Formazioni ufficiali e Cronaca in diretta",
+     "url": "https://www.virgilio.it/sport/dirette/live/serie-a/2-1-2027/torino-venezia/2638290/",
+     "source": "Virgilio"
     },
     {
-     "title": "2027 தொடங்கியதுமே ரத்தவெறி.. டிரம்பின் நெஞ்சுக்குள் குத்திய அந்த `முள்’ இதுவா?",
-     "url": "https://www.thanthitv.com/news/world/iran-usa-war-bloodshed-at-the-start-of-2027-is-this-the-thorn-that-has-been-poking-trump",
-     "source": "Thanthi TV"
+     "title": "Torino: Zapata non recupera, è out per il Venezia",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/torino-zapata-non-recupera-e-out-per-il-venezia_6b7db9c1-b555-48cd-8145-c1223d2e33af.html",
+     "source": "ANSA"
     },
     {
-     "title": "வரலாற்றுச் சிறப்புமிக்க மற்றும் மறக்க முடியாத பாடம் புகட்டுவோம்: பதிலடிக்கு தயாரான ஈரான்",
-     "url": "https://www.maalaimalar.com/news/topnews/iran-vows-unforgettable-response-to-us-israel-attacks",
-     "source": "Maalai Malar"
+     "title": "Torino-Venezia, le formazioni ufficiali",
+     "url": "https://www.torinofc.it/news/02/01/2027/torino-venezia-le-formazioni-ufficiali_46571",
+     "source": "TORINO FC 1906"
     }
    ],
    "status": "new",
@@ -145,25 +213,25 @@
    "perHour": 400
   },
   {
-   "title": "தனியார் நிறுவனம்",
+   "title": "nottm forest vs fulham",
    "traffic": 200,
-   "startedAt": 1798869600000,
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMxqtThEUp0sdjm7-4moCVMTHigF1itlH-WS1WIe-X5UWxVzZT-0LgiQS31Nk",
+   "startedAt": 1798899000000,
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvBTPfxOJ6TJZw5czxVDfBUltGbhVlSJZ_Ut9MKdJ6tun-rNMXQphn021EhtY",
    "news": [
     {
-     "title": "21-ஆவது வேலைவாய்ப்பு முகாம்:\nரூ.3,900 கோடி ஊக்கத்தொகையை விடுவிக்கும் பிரதமா் மோடி",
-     "url": "https://www.dinamani.com/india/2026/Dec/30/pm-modi-to-disburse-rs-3900-cr-incentives-at-rozgar-mela",
-     "source": "DinaMani"
+     "title": "Nottingham Forest vs Fulham: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwz003m594g5t",
+     "source": "BBC"
     },
     {
-     "title": "71,000-க்கும் மேற்பட்ட புதிய பணியாளர்களுக்கு இன்று பணி நியமன ஆணைகளை வழங்கும் பிரதமர் மோடி",
-     "url": "https://www.maalaimalar.com/news/national/pm-modi-to-distribute-appointment-letters-to-over-71000-recruits-today",
-     "source": "Maalai Malar"
+     "title": "LATEST INJURY NEWS: NDOYE SET FOR SPELL ON SIDELINES",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/31/latest-injury-news--ndoye-set-for-spell-on-sidelines/",
+     "source": "Nottingham Forest FC"
     },
     {
-     "title": "புத்தாண்டில் சூப்பர் செய்தி; 71,000 இளைஞர்களுக்கு அரசுப் பணி! நியமனக் கடிதங்களை வழங்கும் பிரதமர் மோடி",
-     "url": "https://tamil.news18.com/photogallery/national/prime-minister-to-issue-appointment-letters-for-seventy-one-thousand-government-jobs-azt-ws-e-2287778.html",
-     "source": "News18 Tamil"
+     "title": "Watch Nottingham Forest vs Fulham live today: Who is broadcasting the match on TV and via live stream?",
+     "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-nottingham-forest-v-fulham/bltd0984033e3f8deda",
+     "source": "Goal.com"
     }
    ],
    "status": "new",
@@ -171,82 +239,30 @@
    "perHour": 400
   },
   {
-   "title": "michael schumacher",
+   "title": "घटना",
    "traffic": 200,
-   "startedAt": 1798869000000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc6-k4JRyMVBqfyA9Zk7XaKhfCVUPBLsomll9nvWgWVv-oZZR2gs87SOCuy0c",
+   "startedAt": 1798898400000,
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQNRpwMXz6UzxpUKY2uGpgh_bWfDla78yr1hxZRqd0ZEvi59TJg9z2jbKPBVM",
    "news": [
     {
-     "title": "Formula 1 great Michael Schumacher ‘no longer bedridden’ in major health update",
-     "url": "https://www.news24.com.au/lifestyle/celebrity-life/formula-1-great-michael-schumacher-no-longer-bedridden-in-major-health-update-years-after-his-tragic-skiing-accident-in-the-french-alps/news-story/54031a3b5d2ba9c90f320c2a7ad4d4f2",
-     "source": "News24"
+     "title": "CCSU कैंपस में दिल दहलाने वाली वारदात: तीन साल की बच्ची की दुष्कर्म के बाद हत्या, छात्रों का हंगामा",
+     "url": "https://www.jagran.com/uttar-pradesh/meerut-city-3yearold-girl-raped-murdered-at-ccsu-campus-meerut-40489330.html",
+     "source": "Jagran"
     },
     {
-     "title": "How Mercedes beat the December blues by signing Michael Schumacher",
-     "url": "https://www.motorsportweek.com/2026/12/29/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/",
-     "source": "Motorsport Week"
+     "title": "मेरठ यूनिवर्सिटी में 3 साल की बच्ची से रेप, मौत: बहला-फुसलाकर एग्जाम हॉल में ले गया था, छात्रों की एसपी सिट...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/news/meerut-university-cctv-footage-minor-girl-rape-murder-case-140175779.html",
+     "source": "Dainik Bhaskar"
     },
     {
-     "title": "Michael Schumacher, 13 years after the crash: Why his family guards his privacy",
-     "url": "https://www.turkiyetoday.com/sports/michael-schumacher-13-years-on-why-his-family-keeps-his-life-private-3235576",
-     "source": "Türkiye Today"
+     "title": "यूनिवर्सिटी के क्लासरूम में 3 साल की बच्ची का रेप, CCTV कैमरे में हुआ कैद | आरोपित की तलाश की जा रही है: पुलिस | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%AF-%E0%A4%A8-%E0%A4%B5%E0%A4%B0-%E0%A4%B8-%E0%A4%9F--%E0%A4%95--%E0%A4%95-%E0%A4%B2-%E0%A4%B8%E0%A4%B0-%E0%A4%AE-%E0%A4%AE---3-%E0%A4%B8-%E0%A4%B2-%E0%A4%95--%E0%A4%AC%E0%A4%9A-%E0%A4%9A--%E0%A4%95--%E0%A4%B0-%E0%A4%AA--cctv-%E0%A4%95-%E0%A4%AE%E0%A4%B0--%E0%A4%AE---%E0%A4%B9-%E0%A4%86-%E0%A4%95-%E0%A4%A6-1798896578897",
+     "source": "Inshorts"
     }
    ],
    "status": "new",
    "from": null,
-   "perHour": 329
-  },
-  {
-   "title": "kurnool news",
-   "traffic": 200,
-   "startedAt": 1798868400000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFgfky_6s3ufy4UXfOLR-7ntDmiEgBSfj9N4K6Q-68HOwhTKoGcN0B5Idaa-o",
-   "news": [
-    {
-     "title": "Tragic Accident In Andhra Pradesh: Six Cricket Players Killed, 10 Injured After Lorry Rams Into Their Toofan Vehicle",
-     "url": "https://www.ndtvprofit.com/india/andhra-pradesh-accident-in-kurnool-six-cricket-players-killed-ten-injured-after-lorry-rams-into-their-toofan-vehicle-12519970",
-     "source": "NDTV Profit"
-    },
-    {
-     "title": "Injuries Claim Another Young Cricketer",
-     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/injuries-claim-another-young-cricketer-2019246",
-     "source": "Deccan Chronicle"
-    },
-    {
-     "title": "On way back from Karnataka after lifting trophy, 6 Andhra cricketers killed in highway collision",
-     "url": "https://theprint.in/india/on-way-back-from-karnataka-after-lifting-trophy-6-andhra-cricketers-killed-in-highway-collision/3138392/",
-     "source": "ThePrint"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 258
-  },
-  {
-   "title": "ppc",
-   "traffic": 200,
-   "startedAt": 1798867200000,
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGkrOfPVbDLtfkcg7AVyIJ-RcVweS6pEBuLCYpOUOY__pyuUtu6qHJXotKfO4",
-   "news": [
-    {
-     "title": "Registrations open for 10th edition of ‘Pariksha Pe Charcha’ 2027; deadline Jan 23",
-     "url": "https://www.thehindu.com/news/national/registrations-open-for-10th-edition-of-pariksha-pe-charcha-2027-deadline-jan-23/article71879824.ece",
-     "source": "The Hindu"
-    },
-    {
-     "title": "PM Modi's annual student interaction enters 10th year amid exam concerns",
-     "url": "https://www.business-standard.com/india-news/pariksha-pe-charcha-2027-registration-january-23-students-parents-teachers-127010100592_1.html",
-     "source": "Business Standard"
-    },
-    {
-     "title": "Pariksha Pe Charcha 2027: Registration link online, last date, eligibility and how to apply for PPC this y",
-     "url": "https://m.economictimes.com/news/new-updates/pariksha-pe-charcha-2027-registration-link-online-last-date-eligibility-and-how-to-apply-for-ppc-this-year/articleshow/137160897.cms",
-     "source": "The Economic Times"
-    }
-   ],
-   "status": "new",
-   "from": null,
-   "perHour": 180
+   "perHour": 368
   }
  ]
 }
